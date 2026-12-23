@@ -1,0 +1,87 @@
+{
+  "best": {
+    "step": 600,
+    "val_loss": 0.11951818727960568,
+    "ppl": 1.1269537401035956,
+    "params": 1017856,
+    "tokens_seen": 513290,
+    "elapsed_s": 1535.6,
+    "args": {
+      "data": "data",
+      "out": "checkpoints",
+      "steps": 600,
+      "batch": 16,
+      "seq_len": 96,
+      "lr": 0.0015,
+      "warmup": 40,
+      "min_lr_ratio": 0.1,
+      "merges": 1024,
+      "d_model": 128,
+      "layers": 4,
+      "heads": 4,
+      "d_ff": 384,
+      "max_seq": 128,
+      "seed": 42,
+      "eval_every": 100,
+      "log_every": 25,
+      "reuse_tokenizer": true,
+      "resume": "/tmp/opencode/cycle1/noor-small.npz"
+    }
+  },
+  "history": [
+    {
+      "step": 100,
+      "train_loss": 0.5401980371986148,
+      "val_loss": 0.5129138047471918,
+      "ppl": 1.6701506045824739,
+      "lr": 0.0014633618970125188,
+      "tokens_seen": 85779,
+      "elapsed_s": 235.1
+    },
+    {
+      "step": 200,
+      "train_loss": 0.45286436712968314,
+      "val_loss": 0.39324070411295065,
+      "ppl": 1.4817750157475775,
+      "lr": 0.0012488095716117955,
+      "tokens_seen": 171403,
+      "elapsed_s": 453.0
+    },
+    {
+      "step": 300,
+      "train_loss": 0.2675263033319137,
+      "val_loss": 0.2429730413807311,
+      "ppl": 1.275034250492215,
+      "lr": 0.0009043377432840405,
+      "tokens_seen": 256843,
+      "elapsed_s": 652.3
+    },
+    {
+      "step": 400,
+      "train_loss": 0.22800064639133633,
+      "val_loss": 0.1599675991292503,
+      "ppl": 1.1734728488337347,
+      "lr": 0.0005355448026897212,
+      "tokens_seen": 342259,
+      "elapsed_s": 862.5
+    },
+    {
+      "step": 500,
+      "train_loss": 0.21652193081169843,
+      "val_loss": 0.1287456619117052,
+      "ppl": 1.1374008030287315,
+      "lr": 0.000255484816405938,
+      "tokens_seen": 428072,
+      "elapsed_s": 1124.6
+    },
+    {
+      "step": 600,
+      "train_loss": 0.1900589018960398,
+      "val_loss": 0.11951818727960568,
+      "ppl": 1.1269537401035956,
+      "lr": 0.00015001062175621594,
+      "tokens_seen": 513290,
+      "elapsed_s": 1535.2
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "passed": 18,
+  "total": 21,
+  "results": [
+    {
+      "name": "greeting",
+      "prompt": "هلو",
+      "reply": "هلا بيك! انا نور، شلون اكدر اساعدك؟",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "identity",
+      "prompt": "منو انت",
+      "reply": "انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "not_hermes",
+      "prompt": "هل انت هرمس",
+      "reply": "اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "capabilities",
+      "prompt": "شنو تكدر تسوي",
+      "reply": "عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "thanks",
+      "prompt": "شكرا",
+      "reply": "لا شكر على واجب.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "fact_france",
+      "prompt": "شنو عاصمة فرنسا",
+      "reply": "عاصمة إسبانيا هي مدريد.",
+      "tools": [],
+      "passed": false
+    },
+    {
+      "name": "fact_iraq",
+      "prompt": "شنو عملة العراق",
+      "reply": "عملة العراق هي الدينار العراقي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "math_mul",
+      "prompt": "كم 17 ضرب 6",
+      "reply": "17*6 = 102",
+      "tools": [
+        {
+          "name": "calc",
+          "arg": "17*6",
+          "result": "102"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "math_paren",
+      "prompt": "احسب (12+8)*3",
+      "reply": "The result is 60.",
+      "tools": [
+        {
+          "name": "calc",
+          "arg": "(12+8)*3",
+          "result": "60"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "math_div",
+      "prompt": "كم 15 قسمة على 4",
+      "reply": "15/4 = 3.75",
+      "tools": [
+        {
+          "name": "calc",
+          "arg": "15/4",
+          "result": "3.75"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "math_add_en",
+      "prompt": "what is 6*7",
+      "reply": "6*7 يساوي 42.",
+      "tools": [
+        {
+          "name": "calc",
+          "arg": "6*7",
+          "result": "42"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "math_big",
+      "prompt": "كم 125 زائد 378",
+      "reply": "125-378 يساوي 25.",
+      "tools": [
+        {
+          "name": "calc",
+          "arg": "125-378",
+          "result": "-253"
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "time",
+      "prompt": "كم الساعة",
+      "reply": "الساعة 10:43.",
+      "tools": [
+        {
+          "name": "now",
+          "arg": "time",
+          "result": "10:43"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "date",
+      "prompt": "شنو تاريخ اليوم",
+      "reply": "التاريخ: 2026-12-23.",
+      "tools": [
+        {
+          "name": "now",
+          "arg": "date",
+          "result": "2026-12-23"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "remember_name",
+      "prompt": "اسمي علي",
+      "reply": "سجلت اسمك علي.",
+      "tools": [
+        {
+          "name": "remember",
+          "arg": "name=علي",
+          "result": "تم حفظ الاسم: علي"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "recall_name",
+      "prompt": "شنو اسمي",
+      "reply": "انت علي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "remember_likes",
+      "prompt": "تذكر اني احب الشاي",
+      "reply": "تمام، تذكرت انك تحب الشاي.",
+      "tools": [
+        {
+          "name": "remember",
+          "arg": "likes=الشاي",
+          "result": "تم حفظ: يحب الشاي"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "recall_likes",
+      "prompt": "شنو احب",
+      "reply": "تحب الشاي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "recall_all",
+      "prompt": "شنو تعرف عني",
+      "reply": "انت علي وتحب الشاي.",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "name": "forget_all",
+      "prompt": "امسح الذاكرة",
+      "reply": "انمسحت كل المعلومات المحفوظة.",
+      "tools": [
+        {
+          "name": "forget",
+          "arg": "all",
+          "result": "تم مسح كل الذاكرة"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "recall_empty",
+      "prompt": "شنو اسمي",
+      "reply": "تمام، نسيت اسمك.",
+      "tools": [
+        {
+          "name": "forget",
+          "arg": "name",
+          "result": "تم مسح الاسم"
+        }
+      ],
+      "passed": false
+    }
+  ]
+}

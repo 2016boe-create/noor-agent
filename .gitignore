@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+noor_memory.json
+memory.json
+train.log
+checkpoints_smoke/
+*.egg-info/
+.venv/
