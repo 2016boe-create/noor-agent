@@ -97,6 +97,8 @@ def main():
     ap.add_argument("--log-every", type=int, default=20)
     ap.add_argument("--reuse-tokenizer", action="store_true")
     ap.add_argument("--resume", default=None, help="checkpoint .npz to continue from")
+    ap.add_argument("--init-best", type=float, default=float("inf"),
+                    help="only save a new checkpoint once val_loss beats this (use previous best on resume)")
     args = ap.parse_args()
 
     os.makedirs(args.out, exist_ok=True)
@@ -154,7 +156,7 @@ def main():
     opt = AdamW(model.params)
 
     history = []
-    best_val = float("inf")
+    best_val = args.init_best
     ckpt_path = os.path.join(args.out, "noor-small.npz")
     tokens_per_step = args.batch * T_train
     tokens_seen = 0

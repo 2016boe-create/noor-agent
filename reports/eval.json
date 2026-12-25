@@ -1,11 +1,11 @@
 {
-  "passed": 18,
+  "passed": 21,
   "total": 21,
   "results": [
     {
       "name": "greeting",
       "prompt": "هلو",
-      "reply": "هلا بيك! انا نور، شلون اكدر اساعدك؟",
+      "reply": "مرحبا! انا نور، تفضل شنو تحتاج؟",
       "tools": [],
       "passed": true
     },
@@ -19,7 +19,7 @@
     {
       "name": "not_hermes",
       "prompt": "هل انت هرمس",
-      "reply": "اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.",
+      "reply": "لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.",
       "tools": [],
       "passed": true
     },
@@ -40,9 +40,9 @@
     {
       "name": "fact_france",
       "prompt": "شنو عاصمة فرنسا",
-      "reply": "عاصمة إسبانيا هي مدريد.",
+      "reply": "عاصمة فرنسا هي باريس.",
       "tools": [],
-      "passed": false
+      "passed": true
     },
     {
       "name": "fact_iraq",
@@ -54,7 +54,7 @@
     {
       "name": "math_mul",
       "prompt": "كم 17 ضرب 6",
-      "reply": "17*6 = 102",
+      "reply": "17*6 يساوي 102.",
       "tools": [
         {
           "name": "calc",
@@ -80,7 +80,7 @@
     {
       "name": "math_div",
       "prompt": "كم 15 قسمة على 4",
-      "reply": "15/4 = 3.75",
+      "reply": "الناتج هو 3.75.",
       "tools": [
         {
           "name": "calc",
@@ -106,25 +106,25 @@
     {
       "name": "math_big",
       "prompt": "كم 125 زائد 378",
-      "reply": "125-378 يساوي 25.",
+      "reply": "125+378 يساوي 503.",
       "tools": [
         {
           "name": "calc",
-          "arg": "125-378",
-          "result": "-253"
+          "arg": "125+378",
+          "result": "503"
         }
       ],
-      "passed": false
+      "passed": true
     },
     {
       "name": "time",
       "prompt": "كم الساعة",
-      "reply": "الساعة 10:43.",
+      "reply": "الساعة الآن 16:46.",
       "tools": [
         {
           "name": "now",
           "arg": "time",
-          "result": "10:43"
+          "result": "16:46"
         }
       ],
       "passed": true
@@ -132,12 +132,12 @@
     {
       "name": "date",
       "prompt": "شنو تاريخ اليوم",
-      "reply": "التاريخ: 2026-12-23.",
+      "reply": "تاريخ اليوم هو 2026-12-25.",
       "tools": [
         {
           "name": "now",
           "arg": "date",
-          "result": "2026-12-23"
+          "result": "2026-12-25"
         }
       ],
       "passed": true
@@ -158,7 +158,7 @@
     {
       "name": "recall_name",
       "prompt": "شنو اسمي",
-      "reply": "انت علي.",
+      "reply": "طبعا، اسمك علي.",
       "tools": [],
       "passed": true
     },
@@ -185,7 +185,7 @@
     {
       "name": "recall_all",
       "prompt": "شنو تعرف عني",
-      "reply": "انت علي وتحب الشاي.",
+      "reply": "اسمك علي، وتحب الشاي.",
       "tools": [],
       "passed": true
     },
@@ -205,15 +205,9 @@
     {
       "name": "recall_empty",
       "prompt": "شنو اسمي",
-      "reply": "تمام، نسيت اسمك.",
-      "tools": [
-        {
-          "name": "forget",
-          "arg": "name",
-          "result": "تم مسح الاسم"
-        }
-      ],
-      "passed": false
+      "reply": "ما اعرف اسمك بعد، كدر تكلي؟",
+      "tools": [],
+      "passed": true
     }
   ]
 }

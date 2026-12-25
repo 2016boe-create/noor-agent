@@ -140,7 +140,7 @@ def gen_math(rng):
     kind = rng.choice(["add", "add", "sub", "sub", "mul", "mul", "div", "div", "pow", "paren", "mix"])
     if kind == "add":
         a, b = rng.randint(1, 99), rng.randint(1, 99)
-        if rng.random() < 0.25:
+        if rng.random() < 0.4:
             a, b = rng.randint(100, 999), rng.randint(10, 999)
         expr = f"{a}+{b}"
         word = f"{a} زائد {b}"
@@ -277,22 +277,25 @@ def gen_memory_save(rng):
 
 
 def gen_memory_recall(rng):
-    mode = rng.choice(["name", "name", "likes", "likes", "both", "both", "empty"])
-    if mode == "name":
+    mode = rng.choice(["name", "name", "likes", "likes", "both", "both",
+                       "name_only", "likes_only", "empty", "empty", "empty"])
+    if mode in ("name", "name_only"):
         name = _pick(rng, NAMES)
         mem = [f"الاسم: {name}"]
-        if rng.random() < 0.5:
+        if mode == "name" and rng.random() < 0.5:
             mem.append(f"يحب: {_pick(rng, LIKES)}")
         qs = ["شنو اسمي", "تتذكر اسمي", "تتذكر اسمي؟", "ما اسمي", "شسمي", "منو انا", "تعرفني",
               "what is my name", "do you remember my name", "who am I"]
+        if mode == "name_only":
+            qs = ["شنو اسمي", "تتذكر اسمي", "ما اسمي", "منو انا", "what is my name", "who am I"]
         q = _pick(rng, qs)
         ar_finals = ["اسمك {n}.", "طبعا، اسمك {n}.", "انت {n}."]
         en_finals = ["Your name is {n}.", "I remember, your name is {n}."]
         final = _pick_lang(rng, ar_finals, en_finals, q).format(n=name)
-    elif mode == "likes":
+    elif mode in ("likes", "likes_only"):
         thing = _pick(rng, LIKES)
         mem = [f"يحب: {thing}"]
-        if rng.random() < 0.5:
+        if mode == "likes" and rng.random() < 0.5:
             mem.insert(0, f"الاسم: {_pick(rng, NAMES)}")
         qs = ["شنو احب", "شنو الشي اللي احبه", "تتذكر شنو احب", "شنو اني احب", "what do I like",
               "do you remember what I like"]
@@ -311,11 +314,16 @@ def gen_memory_recall(rng):
         final = _pick_lang(rng, ar_finals, en_finals, q).format(n=name, x=thing)
     else:
         mem = []
-        q = _pick(rng, ["شنو اسمي", "تتذكر اسمي؟", "شنو تعرف عني", "what is my name", "what do you know about me"])
-        ar_finals = ["ما اعرف اسمك بعد، كدر تكلي؟", "لسه ما اعرف اسمك، شنو اسمك؟",
-                     "ما عندي معلومات محفوظة عنك بعد."]
-        en_finals = ["I don't know your name yet. What is it?",
-                     "I don't have any saved information about you yet."]
+        q = _pick(rng, ["شنو اسمي", "تتذكر اسمي؟", "شنو تعرف عني", "شنو تتذكر عني", "تعرفني",
+                        "what is my name", "what do you know about me"])
+        if "شنو اسمي" in q or "اسمي" in q or "my name" in q:
+            ar_finals = ["ما اعرف اسمك بعد، كدر تكلي؟", "لسه ما اعرف اسمك، شنو اسمك؟"]
+            en_finals = ["I don't know your name yet. What is it?"]
+        else:
+            ar_finals = ["ما عندي معلومات محفوظة عنك بعد، شنو اسمك وشنو تحب؟",
+                         "ما اعرف شي عنك بعد، كدر تكلي شنو اسمك؟"]
+            en_finals = ["I don't have any saved information about you yet.",
+                         "I don't know anything about you yet. What is your name?"]
         final = _pick_lang(rng, ar_finals, en_finals, q)
     return mem, [("user", q), ("assistant", final)]
 
@@ -444,31 +452,40 @@ def gen_small_talk(rng):
     return [], [("user", q), ("assistant", r)]
 
 
-FACTS = [
-    # capitals
-    (["شنو عاصمة العراق", "ما هي عاصمة العراق", "what is the capital of Iraq"], ["عاصمة العراق هي بغداد.", "بغداد هي عاصمة العراق."]),
-    (["شنو عاصمة فرنسا", "ما هي عاصمة فرنسا", "what is the capital of France"], ["عاصمة فرنسا هي باريس.", "باريس هي عاصمة فرنسا."]),
-    (["شنو عاصمة مصر", "ما هي عاصمة مصر", "what is the capital of Egypt"], ["عاصمة مصر هي القاهرة.", "القاهرة هي عاصمة مصر."]),
-    (["شنو عاصمة السعودية", "ما هي عاصمة السعودية", "what is the capital of Saudi Arabia"], ["عاصمة السعودية هي الرياض.", "الرياض هي عاصمة السعودية."]),
-    (["شنو عاصمة بريطانيا", "ما هي عاصمة بريطانيا", "what is the capital of the UK"], ["عاصمة بريطانيا هي لندن.", "لندن هي عاصمة بريطانيا."]),
-    (["شنو عاصمة المانيا", "ما هي عاصمة ألمانيا", "what is the capital of Germany"], ["عاصمة ألمانيا هي برلين.", "برلين هي عاصمة ألمانيا."]),
-    (["شنو عاصمة اليابان", "ما هي عاصمة اليابان", "what is the capital of Japan"], ["عاصمة اليابان هي طوكيو.", "طوكيو هي عاصمة اليابان."]),
-    (["شنو عاصمة امريكا", "ما هي عاصمة الولايات المتحدة", "what is the capital of the USA"], ["عاصمة الولايات المتحدة هي واشنطن.", "واشنطن هي عاصمة امريكا."]),
-    (["شنو عاصمة اسبانيا", "ما هي عاصمة إسبانيا"], ["عاصمة إسبانيا هي مدريد."]),
-    (["شنو عاصمة ايطاليا", "ما هي عاصمة إيطاليا"], ["عاصمة إيطاليا هي روما."]),
-    (["شنو عاصمة تركيا", "ما هي عاصمة تركيا"], ["عاصمة تركيا هي أنقرة."]),
-    (["شنو عاصمة ايران", "ما هي عاصمة إيران"], ["عاصمة إيران هي طهران."]),
-    (["شنو عاصمة الاردن", "ما هي عاصمة الأردن"], ["عاصمة الأردن هي عمّان."]),
-    (["شنو عاصمة لبنان", "ما هي عاصمة لبنان"], ["عاصمة لبنان هي بيروت."]),
-    (["شنو عاصمة سوريا", "ما هي عاصمة سوريا"], ["عاصمة سوريا هي دمشق."]),
-    (["شنو عاصمة الكويت", "ما هي عاصمة الكويت"], ["عاصمة الكويت هي الكويت."]),
-    (["شنو عاصمة قطر", "ما هي عاصمة قطر"], ["عاصمة قطر هي الدوحة."]),
-    (["شنو عاصمة الامارات", "ما هي عاصمة الإمارات"], ["عاصمة الإمارات هي أبوظبي."]),
-    (["شنو عاصمة روسيا", "ما هي عاصمة روسيا"], ["عاصمة روسيا هي موسكو."]),
-    (["شنو عاصمة الصين", "ما هي عاصمة الصين"], ["عاصمة الصين هي بكين."]),
-    (["شنو عاصمة الهند", "ما هي عاصمة الهند"], ["عاصمة الهند هي نيودلهي."]),
-    (["شنو عاصمة كندا", "ما هي عاصمة كندا"], ["عاصمة كندا هي أوتاوا."]),
-    (["شنو عاصمة باكستان", "ما هي عاصمة باكستان"], ["عاصمة باكستان هي إسلام آباد."]),
+# Capitals: one consistent answer per fact, several prompt phrasings in Arabic.
+CAPITALS = [
+    ('العراق', 'بغداد', 'Iraq'),
+    ('فرنسا', 'باريس', 'France'),
+    ('مصر', 'القاهرة', 'Egypt'),
+    ('السعودية', 'الرياض', 'Saudi Arabia'),
+    ('بريطانيا', 'لندن', 'the UK'),
+    ('المانيا', 'برلين', 'Germany'),
+    ('اليابان', 'طوكيو', 'Japan'),
+    ('امريكا', 'واشنطن', 'the USA'),
+    ('اسبانيا', 'مدريد', 'Spain'),
+    ('ايطاليا', 'روما', 'Italy'),
+    ('تركيا', 'أنقرة', 'Turkey'),
+    ('ايران', 'طهران', 'Iran'),
+    ('الاردن', 'عمّان', 'Jordan'),
+    ('لبنان', 'بيروت', 'Lebanon'),
+    ('سوريا', 'دمشق', 'Syria'),
+    ('الكويت', 'الكويت', 'Kuwait'),
+    ('قطر', 'الدوحة', 'Qatar'),
+    ('الامارات', 'أبوظبي', 'the UAE'),
+    ('روسيا', 'موسكو', 'Russia'),
+    ('الصين', 'بكين', 'China'),
+    ('الهند', 'نيودلهي', 'India'),
+    ('كندا', 'أوتاوا', 'Canada'),
+    ('باكستان', 'إسلام آباد', 'Pakistan'),
+]
+
+FACTS = []
+for _ar, _cap, _en in CAPITALS:
+    FACTS.append(([f"شنو عاصمة {_ar}", f"ما هي عاصمة {_ar}", f"عاصمة {_ar} شنو",
+                   f"عاصمة {_ar} وين", f"وين عاصمة {_ar}", f"what is the capital of {_en}"],
+                  [f"عاصمة {_ar} هي {_cap}."]))
+
+FACTS += [
     # geography
     (["شنو انهار العراق", "ما هي انهار العراق", "what are the rivers of Iraq"], ["انهار العراق هي دجلة والفرات."]),
     (["شنو اطول نهر بالعالم", "ما هو أطول نهر في العالم", "what is the longest river"], ["أطول نهر في العالم هو النيل."]),
@@ -575,7 +592,7 @@ def gen_fact(rng):
     qs, rs = _pick(rng, FACTS)
     q = _pick(rng, qs)
     if _is_ar(q):
-        r = _pick(rng, rs)
+        r = rs[0]
     else:
         r = FACT_EN.get(rs[0], rs[0])
     return [], [("user", q), ("assistant", r)]
@@ -593,23 +610,98 @@ def gen_fallback(rng):
     return [], [("user", q), ("assistant", r)]
 
 
+# ---------------------------------------------------------- targeted rehearsal
+# These two extra generators add focused coverage for the skills that a tiny
+# model struggles with most: recalling a name that is the ONLY memory line
+# (and replying honestly when memory is empty), and 3-digit addition in words.
+def gen_core_memory(rng):
+    kind = rng.choice(["name", "name", "name", "empty", "empty", "empty", "both", "both", "likes"])
+    if kind == "name":
+        name = _pick(rng, NAMES)
+        mem = [f"الاسم: {name}"]
+        q = _pick(rng, ["شنو اسمي", "شنو اسمي", "ما اسمي", "تتذكر اسمي", "تتذكر اسمي؟",
+                        "شسمي", "منو انا", "تعرفني", "what is my name", "who am I"])
+        if _is_ar(q):
+            r = _pick(rng, [f"اسمك {name}.", f"طبعا، اسمك {name}.", f"انت {name}."])
+        else:
+            r = _pick(rng, [f"Your name is {name}.", f"I remember, your name is {name}."])
+    elif kind == "empty":
+        mem = []
+        q = _pick(rng, ["شنو اسمي", "شنو اسمي", "شنو اسمي", "ما اسمي", "تتذكر اسمي؟",
+                        "شنو تعرف عني", "شنو تتذكر عني", "what is my name",
+                        "what do you know about me"])
+        if "اسمي" in q or "my name" in q:
+            if _is_ar(q):
+                r = _pick(rng, ["ما اعرف اسمك بعد، كدر تكلي؟", "لسه ما اعرف اسمك، شنو اسمك؟"])
+            else:
+                r = "I don't know your name yet. What is it?"
+        else:
+            if _is_ar(q):
+                r = _pick(rng, ["ما عندي معلومات محفوظة عنك بعد.",
+                                "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"])
+            else:
+                r = "I don't have any saved information about you yet."
+    elif kind == "likes":
+        thing = _pick(rng, LIKES)
+        mem = [f"يحب: {thing}"]
+        q = _pick(rng, ["شنو احب", "شنو الشي اللي احبه", "تتذكر شنو احب", "شنو اني احب",
+                        "what do I like"])
+        if _is_ar(q):
+            r = _pick(rng, [f"انت تحب {thing}.", f"تذكرت، انت تحب {thing}.", f"تحب {thing}."])
+        else:
+            r = _pick(rng, [f"You like {thing}.", f"I remember you like {thing}."])
+    else:
+        name, thing = _pick(rng, NAMES), _pick(rng, LIKES)
+        mem = [f"الاسم: {name}", f"يحب: {thing}"]
+        q = _pick(rng, ["شنو تعرف عني", "شنو تتذكر عني", "شنو معلوماتك عني",
+                        "شنو اسمي", "شنو احب", "what do you know about me",
+                        "what is my name", "what do I like"])
+        if "اسمي" in q or "my name" in q:
+            r = f"اسمك {name}." if _is_ar(q) else f"Your name is {name}."
+        elif "احب" in q or "like" in q:
+            r = f"تحب {thing}." if _is_ar(q) else f"You like {thing}."
+        else:
+            r = (f"اعرف ان اسمك {name} وانك تحب {thing}." if _is_ar(q)
+                 else f"Your name is {name} and you like {thing}.")
+    return mem, [("user", q), ("assistant", r)]
+
+
+def gen_core_add(rng):
+    a, b = rng.randint(100, 999), rng.randint(10, 999)
+    expr = f"{a}+{b}"
+    if rng.random() < 0.8:
+        q = _pick(rng, [f"كم {a} زائد {b}", f"كم {a} زائد {b}", f"احسب {a} زائد {b}",
+                        f"شنو ناتج {a} زائد {b}", f"كم يساوي {a} زائد {b}",
+                        f"احسبلي {a} زائد {b}"])
+    else:
+        q = _pick(rng, [f"كم {expr}", f"احسب {expr}", f"شنو ناتج {expr}", f"كم يساوي {expr}"])
+    result = safe_calc(expr)
+    if _is_ar(q):
+        final = _pick(rng, [f"{expr} = {result}", f"الناتج هو {result}.", f"{expr} يساوي {result}.",
+                            f"الجواب {result}.", f"النتيجة: {result}."])
+    else:
+        final = _pick(rng, [f"{expr} = {result}", f"The answer is {result}."])
+    msgs = [("user", q), ("assistant", f"<tool>calc {expr}</tool>"), ("tool", result), ("assistant", final)]
+    return [], msgs
+
+
 # ----------------------------------------------------------------------- builder
 # (weight, generator, max_repeat): weights are shares of the corpus, and
 # max_repeat lets small categories repeat their consistent examples instead of
 # being squeezed out by the huge space of arithmetic problems.
 CATEGORIES = [
-    (21, gen_math, 1),
+    (20, gen_math, 1),
     (7, gen_time, 1),
     (11, gen_memory_save, 3),
-    (11, gen_memory_recall, 3),
+    (11, gen_memory_recall, 8),
     (4, gen_memory_forget, 2),
     (8, gen_greeting, 40),
     (7, gen_identity, 40),
     (3, gen_not_hermes, 30),
     (3, gen_capabilities, 30),
     (5, gen_social, 20),
-    (8, gen_small_talk, 20),
-    (10, gen_fact, 6),
+    (7, gen_small_talk, 20),
+    (12, gen_fact, 10),
     (2, gen_fallback, 20),
 ]
 
@@ -632,6 +724,13 @@ def build_corpus(n_examples=8000, seed=1337):
             seen[key] = seen.get(key, 0) + 1
             examples.append({"mem": mem, "messages": [[r, t] for r, t in msgs]})
             got += 1
+    # focused rehearsal for the weakest skills (not part of category quotas)
+    for _ in range(700):
+        mem, msgs = gen_core_memory(rng)
+        examples.append({"mem": mem, "messages": [[r, t] for r, t in msgs]})
+    for _ in range(250):
+        mem, msgs = gen_core_add(rng)
+        examples.append({"mem": mem, "messages": [[r, t] for r, t in msgs]})
     rng.shuffle(examples)
     return examples
 

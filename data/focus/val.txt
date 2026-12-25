@@ -1,0 +1,1857 @@
+<mem>
+</mem>
+<user>احفظ اني احب البرمجة
+<assistant><tool>remember likes=البرمجة</tool>
+<tool>تم حفظ: يحب البرمجة
+<assistant>تمام، تذكرت انك تحب البرمجة.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>اسمي زينب
+<assistant><tool>remember name=زينب</tool>
+<tool>تم حفظ الاسم: زينب
+<assistant>سجلت اسمك زينب.
+<end>
+<mem>
+</mem>
+<user>my name is Layla
+<assistant><tool>remember name=Layla</tool>
+<tool>تم حفظ الاسم: Layla
+<assistant>Nice to meet you, Layla! I will remember your name.
+<end>
+<mem>
+الاسم: عبدالله
+</mem>
+<user>شنو اسمي
+<assistant>انت عبدالله.
+<end>
+<mem>
+الاسم: علي
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك علي.
+<end>
+<mem>
+</mem>
+<user>I like chocolate
+<assistant><tool>remember likes=chocolate</tool>
+<tool>تم حفظ: يحب chocolate
+<assistant>Noted! You like chocolate.
+<end>
+<mem>
+الاسم: كرار
+يحب: الشطرنج
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت كرار وتحب الشطرنج.
+<end>
+<mem>
+الاسم: Lina
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك Lina.
+<end>
+<mem>
+</mem>
+<user>نادني غدير
+<assistant><tool>remember name=غدير</tool>
+<tool>تم حفظ الاسم: غدير
+<assistant>تذكرت اسمك غدير.
+<end>
+<mem>
+الاسم: رضا
+يحب: music
+</mem>
+<user>شنو اسمي
+<assistant>اسمك رضا.
+<end>
+<mem>
+الاسم: رقية
+</mem>
+<user>منو انا
+<assistant>انت رقية.
+<end>
+<mem>
+</mem>
+<user>remember that I like travel
+<assistant><tool>remember likes=travel</tool>
+<tool>تم حفظ: يحب travel
+<assistant>Noted! You like travel.
+<end>
+<mem>
+الاسم: Adam
+</mem>
+<user>منو انا
+<assistant>انت Adam.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 776 زائد 177
+<assistant><tool>calc 776+177</tool>
+<tool>953
+<assistant>النتيجة: 953.
+<end>
+<mem>
+الاسم: أحمد
+</mem>
+<user>شسمي
+<assistant>اسمك أحمد.
+<end>
+<mem>
+</mem>
+<user>who trained you
+<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
+<end>
+<mem>
+</mem>
+<user>اني اسمي جعفر
+<assistant><tool>remember name=جعفر</tool>
+<tool>تم حفظ الاسم: جعفر
+<assistant>تمام، اسمك جعفر، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب الآيس كريم
+<assistant><tool>remember likes=الآيس كريم</tool>
+<tool>تم حفظ: يحب الآيس كريم
+<assistant>سجلت انك تحب الآيس كريم.
+<end>
+<mem>
+الاسم: هدى
+</mem>
+<user>شسمي
+<assistant>طبعا، اسمك هدى.
+<end>
+<mem>
+الاسم: يوسف
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك يوسف.
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي فاطمة
+<assistant><tool>remember name=فاطمة</tool>
+<tool>تم حفظ الاسم: فاطمة
+<assistant>تذكرت اسمك فاطمة.
+<end>
+<mem>
+الاسم: كرار
+يحب: التمر
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك كرار، وتحب التمر.
+<end>
+<mem>
+الاسم: علي
+</mem>
+<user>شنو اسمي
+<assistant>انت علي.
+<end>
+<mem>
+الاسم: Sara
+يحب: الفواكه
+</mem>
+<user>شنو احب
+<assistant>تحب الفواكه.
+<end>
+<mem>
+</mem>
+<user>how many months in a year
+<assistant>There are 12 months in a year.
+<end>
+<mem>
+الاسم: غدير
+</mem>
+<user>تتذكر اسمي
+<assistant>انت غدير.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب الحلويات
+<assistant><tool>remember likes=الحلويات</tool>
+<tool>تم حفظ: يحب الحلويات
+<assistant>سجلت انك تحب الحلويات.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب المانجو
+<assistant><tool>remember likes=المانجو</tool>
+<tool>تم حفظ: يحب المانجو
+<assistant>تذكرت! انت تحب المانجو.
+<end>
+<mem>
+الاسم: رضا
+يحب: cats
+</mem>
+<user>شنو تتذكر عني
+<assistant>اعرف ان اسمك رضا وانك تحب cats.
+<end>
+<mem>
+الاسم: Salma
+</mem>
+<user>شنو اسمي
+<assistant>انت Salma.
+<end>
+<mem>
+</mem>
+<user>I like football
+<assistant><tool>remember likes=football</tool>
+<tool>تم حفظ: يحب football
+<assistant>Got it, I will remember that you like football.
+<end>
+<mem>
+الاسم: حيدر
+يحب: البطيخ
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك حيدر، وتحب البطيخ.
+<end>
+<mem>
+الاسم: جعفر
+</mem>
+<user>تعرفني
+<assistant>اسمك جعفر.
+<end>
+<mem>
+الاسم: Salma
+</mem>
+<user>تعرفني
+<assistant>انت Salma.
+<end>
+<mem>
+الاسم: حسين
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت حسين.
+<end>
+<mem>
+الاسم: Ahmed
+يحب: الطبخ
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك Ahmed، وتحب الطبخ.
+<end>
+<mem>
+الاسم: Adam
+</mem>
+<user>تتذكر اسمي
+<assistant>انت Adam.
+<end>
+<mem>
+الاسم: عمر
+</mem>
+<user>شنو اسمي
+<assistant>انت عمر.
+<end>
+<mem>
+يحب: المانجو
+</mem>
+<user>امسح معلومة الاحب
+<assistant><tool>forget likes</tool>
+<tool>تم مسح: يحب
+<assistant>تمام، نسيت شنو تحب.
+<end>
+<mem>
+</mem>
+<user>احسب 306 زائد 676
+<assistant><tool>calc 306+676</tool>
+<tool>982
+<assistant>الجواب 982.
+<end>
+<mem>
+</mem>
+<user>احسب 245 زائد 672
+<assistant><tool>calc 245+672</tool>
+<tool>917
+<assistant>النتيجة: 917.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+الاسم: حيدر
+</mem>
+<user>تعرفني
+<assistant>طبعا، اسمك حيدر.
+<end>
+<mem>
+</mem>
+<user>remember my name is Omar
+<assistant><tool>remember name=Omar</tool>
+<tool>تم حفظ الاسم: Omar
+<assistant>Got it, Omar. I will remember your name.
+<end>
+<mem>
+الاسم: رقية
+يحب: السباحة
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت رقية وتحب السباحة.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: Yusuf
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Yusuf.
+<end>
+<mem>
+الاسم: عمر
+</mem>
+<user>تتذكر اسمي
+<assistant>انت عمر.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>من صنعك
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+الاسم: زينب
+</mem>
+<user>تتذكر اسمي
+<assistant>انت زينب.
+<end>
+<mem>
+الاسم: زينب
+</mem>
+<user>شنو اسمي
+<assistant>انت زينب.
+<end>
+<mem>
+الاسم: مصطفى
+يحب: الشاي العراقي
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك مصطفى وانك تحب الشاي العراقي.
+<end>
+<mem>
+</mem>
+<user>شنو HTTP
+<assistant>HTTP هو البروتوكول الذي تستخدمه المواقع لنقل البيانات.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+الاسم: عباس
+</mem>
+<user>تعرفني
+<assistant>انت عباس.
+<end>
+<mem>
+</mem>
+<user>كم 194 زائد 716
+<assistant><tool>calc 194+716</tool>
+<tool>910
+<assistant>194+716 = 910
+<end>
+<mem>
+</mem>
+<user>اسمي حسن
+<assistant><tool>remember name=حسن</tool>
+<tool>تم حفظ الاسم: حسن
+<assistant>سجلت اسمك حسن.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: Omar
+يحب: البيتزا
+</mem>
+<user>شنو تعرف عني
+<assistant>انت Omar وتحب البيتزا.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>my name is Khalid
+<assistant><tool>remember name=Khalid</tool>
+<tool>تم حفظ الاسم: Khalid
+<assistant>Nice to meet you, Khalid! I will remember your name.
+<end>
+<mem>
+</mem>
+<user>remember that I like cats
+<assistant><tool>remember likes=cats</tool>
+<tool>تم حفظ: يحب cats
+<assistant>Got it, I will remember that you like cats.
+<end>
+<mem>
+الاسم: كاظم
+يحب: السفر
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت كاظم وتحب السفر.
+<end>
+<mem>
+الاسم: Mustafa
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك Mustafa.
+<end>
+<mem>
+</mem>
+<user>I like travel
+<assistant><tool>remember likes=travel</tool>
+<tool>تم حفظ: يحب travel
+<assistant>Noted! You like travel.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+الاسم: مصطفى
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك مصطفى.
+<end>
+<mem>
+الاسم: عباس
+يحب: الفواكه
+</mem>
+<user>شنو تعرف عني
+<assistant>اعرف ان اسمك عباس وانك تحب الفواكه.
+<end>
+<mem>
+الاسم: فاطمة
+يحب: مشاهدة الأفلام
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت فاطمة وتحب مشاهدة الأفلام.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>احسبلي 228 زائد 695
+<assistant><tool>calc 228+695</tool>
+<tool>923
+<assistant>الجواب 923.
+<end>
+<mem>
+</mem>
+<user>تذكر اني احب السباحة
+<assistant><tool>remember likes=السباحة</tool>
+<tool>تم حفظ: يحب السباحة
+<assistant>سجلت انك تحب السباحة.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>كم يساوي 312 زائد 706
+<assistant><tool>calc 312+706</tool>
+<tool>1018
+<assistant>الجواب 1018.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: محمد
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك محمد.
+<end>
+<mem>
+الاسم: جعفر
+يحب: pizza
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت جعفر وتحب pizza.
+<end>
+<mem>
+</mem>
+<user>what is 89/8 =
+<assistant><tool>calc 89/8</tool>
+<tool>11.125
+<assistant>The answer is 11.125.
+<end>
+<mem>
+</mem>
+<user>I like chocolate
+<assistant><tool>remember likes=chocolate</tool>
+<tool>تم حفظ: يحب chocolate
+<assistant>Got it, I will remember that you like chocolate.
+<end>
+<mem>
+الاسم: مريم
+يحب: القراءة
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك مريم، وتحب القراءة.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: محمد
+</mem>
+<user>شسمي
+<assistant>اسمك محمد.
+<end>
+<mem>
+</mem>
+<user>كم يساوي 515 زائد 425
+<assistant><tool>calc 515+425</tool>
+<tool>940
+<assistant>الناتج هو 940.
+<end>
+<mem>
+</mem>
+<user>كم 973 زائد 741
+<assistant><tool>calc 973+741</tool>
+<tool>1714
+<assistant>973+741 = 1714
+<end>
+<mem>
+الاسم: Ahmed
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Ahmed.
+<end>
+<mem>
+الاسم: نور
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك نور.
+<end>
+<mem>
+الاسم: عبدالله
+</mem>
+<user>شسمي
+<assistant>اسمك عبدالله.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: رنا
+يحب: الشاي
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك رنا، وتحب الشاي.
+<end>
+<mem>
+الاسم: ليلى
+</mem>
+<user>شنو اسمي
+<assistant>انت ليلى.
+<end>
+<mem>
+</mem>
+<user>my name is Noor
+<assistant><tool>remember name=Noor</tool>
+<tool>تم حفظ الاسم: Noor
+<assistant>Got it, Noor. I will remember your name.
+<end>
+<mem>
+الاسم: مريم
+يحب: الآيس كريم
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت مريم وتحب الآيس كريم.
+<end>
+<mem>
+الاسم: Ali
+</mem>
+<user>تتذكر اسمي؟
+<assistant>طبعا، اسمك Ali.
+<end>
+<mem>
+الاسم: فاطمة
+يحب: التصوير
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت فاطمة وتحب التصوير.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>نادني بتول
+<assistant><tool>remember name=بتول</tool>
+<tool>تم حفظ الاسم: بتول
+<assistant>سجلت اسمك بتول.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: رضا
+</mem>
+<user>شنو اسمي
+<assistant>اسمك رضا.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>كم يساوي 677+839
+<assistant><tool>calc 677+839</tool>
+<tool>1516
+<assistant>الناتج هو 1516.
+<end>
+<mem>
+الاسم: رضا
+يحب: الرسم
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت رضا وتحب الرسم.
+<end>
+<mem>
+</mem>
+<user>كم 214 زائد 267
+<assistant><tool>calc 214+267</tool>
+<tool>481
+<assistant>214+267 يساوي 481.
+<end>
+<mem>
+الاسم: Sara
+</mem>
+<user>شنو اسمي
+<assistant>انت Sara.
+<end>
+<mem>
+</mem>
+<user>my name is Noor
+<assistant><tool>remember name=Noor</tool>
+<tool>تم حفظ الاسم: Noor
+<assistant>Nice to meet you, Noor! I will remember your name.
+<end>
+<mem>
+الاسم: مريم
+</mem>
+<user>ما اسمي
+<assistant>انت مريم.
+<end>
+<mem>
+الاسم: سارة
+يحب: الرسم
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك سارة وانك تحب الرسم.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب الآيس كريم
+<assistant><tool>remember likes=الآيس كريم</tool>
+<tool>تم حفظ: يحب الآيس كريم
+<assistant>سجلت انك تحب الآيس كريم.
+<end>
+<mem>
+الاسم: Yusuf
+يحب: الآيس كريم
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك Yusuf وانك تحب الآيس كريم.
+<end>
+<mem>
+</mem>
+<user>my name is Zainab
+<assistant><tool>remember name=Zainab</tool>
+<tool>تم حفظ الاسم: Zainab
+<assistant>Nice to meet you, Zainab! I will remember your name.
+<end>
+<mem>
+الاسم: ملاك
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك ملاك.
+<end>
+<mem>
+الاسم: فاطمة
+</mem>
+<user>تعرفني
+<assistant>اسمك فاطمة.
+<end>
+<mem>
+الاسم: حسين
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت حسين.
+<end>
+<mem>
+الاسم: Yusuf
+</mem>
+<user>شنو اسمي
+<assistant>انت Yusuf.
+<end>
+<mem>
+</mem>
+<user>احسبلي 375 زائد 495
+<assistant><tool>calc 375+495</tool>
+<tool>870
+<assistant>375+495 = 870
+<end>
+<mem>
+</mem>
+<user>تذكر: احب التمر
+<assistant><tool>remember likes=التمر</tool>
+<tool>تم حفظ: يحب التمر
+<assistant>تمام، تذكرت انك تحب التمر.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: Salma
+</mem>
+<user>ما اسمي
+<assistant>اسمك Salma.
+<end>
+<mem>
+الاسم: خالد
+</mem>
+<user>ما اسمي
+<assistant>طبعا، اسمك خالد.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: عمر
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك عمر.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: غدير
+</mem>
+<user>شنو اسمي
+<assistant>اسمك غدير.
+<end>
+<mem>
+الاسم: إسراء
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك إسراء.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>hi there
+<assistant>Hello! I am Noor, how can I help you?
+<end>
+<mem>
+الاسم: كاظم
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت كاظم.
+<end>
+<mem>
+الاسم: Adam
+يحب: العصير
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Adam.
+<end>
+<mem>
+</mem>
+<user>ما اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>I like tea
+<assistant><tool>remember likes=tea</tool>
+<tool>تم حفظ: يحب tea
+<assistant>Got it, I will remember that you like tea.
+<end>
+<mem>
+الاسم: سارة
+يحب: coffee
+</mem>
+<user>شنو اسمي
+<assistant>اسمك سارة.
+<end>
+<mem>
+الاسم: خالد
+يحب: الفواكه
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت خالد وتحب الفواكه.
+<end>
+<mem>
+الاسم: عباس
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك عباس.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+الاسم: خالد
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك خالد.
+<end>
+<mem>
+الاسم: حوراء
+</mem>
+<user>منو انا
+<assistant>انت حوراء.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: رضا
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت رضا.
+<end>
+<mem>
+</mem>
+<user>كم 497 زائد 321
+<assistant><tool>calc 497+321</tool>
+<tool>818
+<assistant>497+321 يساوي 818.
+<end>
+<mem>
+</mem>
+<user>اني اسمي علي
+<assistant><tool>remember name=علي</tool>
+<tool>تم حفظ الاسم: علي
+<assistant>تذكرت اسمك علي.
+<end>
+<mem>
+الاسم: حسين
+</mem>
+<user>تتذكر اسمي؟
+<assistant>اسمك حسين.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>اني اسمي سجاد
+<assistant><tool>remember name=سجاد</tool>
+<tool>تم حفظ الاسم: سجاد
+<assistant>تمام، اسمك سجاد، راح اتذكره.
+<end>
+<mem>
+الاسم: إسراء
+يحب: pizza
+</mem>
+<user>شنو اسمي
+<assistant>اسمك إسراء.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: Lina
+</mem>
+<user>شنو اسمي
+<assistant>انت Lina.
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي حسن
+<assistant><tool>remember name=حسن</tool>
+<tool>تم حفظ الاسم: حسن
+<assistant>تذكرت اسمك حسن.
+<end>
+<mem>
+الاسم: رقية
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك رقية.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+الاسم: Sara
+يحب: السفر
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك Sara، وتحب السفر.
+<end>
+<mem>
+الاسم: كرار
+</mem>
+<user>ما اسمي
+<assistant>انت كرار.
+<end>
+<mem>
+الاسم: حيدر
+يحب: الموسيقى
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك حيدر، وتحب الموسيقى.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: آية
+</mem>
+<user>شنو اسمي
+<assistant>انت آية.
+<end>
+<mem>
+الاسم: Mustafa
+</mem>
+<user>ما اسمي
+<assistant>اسمك Mustafa.
+<end>
+<mem>
+</mem>
+<user>اني اسمي سجاد
+<assistant><tool>remember name=سجاد</tool>
+<tool>تم حفظ الاسم: سجاد
+<assistant>تذكرت اسمك سجاد.
+<end>
+<mem>
+الاسم: جعفر
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك جعفر.
+<end>
+<mem>
+</mem>
+<user>اسمي مصطفى
+<assistant><tool>remember name=مصطفى</tool>
+<tool>تم حفظ الاسم: مصطفى
+<assistant>سجلت اسمك مصطفى.
+<end>
+<mem>
+الاسم: Sara
+</mem>
+<user>تعرفني
+<assistant>طبعا، اسمك Sara.
+<end>
+<mem>
+الاسم: Mustafa
+</mem>
+<user>ما اسمي
+<assistant>اسمك Mustafa.
+<end>
+<mem>
+</mem>
+<user>اني اسمي حسن
+<assistant><tool>remember name=حسن</tool>
+<tool>تم حفظ الاسم: حسن
+<assistant>سجلت اسمك حسن.
+<end>
+<mem>
+الاسم: سارة
+</mem>
+<user>تتذكر اسمي؟
+<assistant>طبعا، اسمك سارة.
+<end>
+<mem>
+</mem>
+<user>اسمي هو أمير
+<assistant><tool>remember name=أمير</tool>
+<tool>تم حفظ الاسم: أمير
+<assistant>تذكرت اسمك أمير.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>I like football
+<assistant><tool>remember likes=football</tool>
+<tool>تم حفظ: يحب football
+<assistant>Got it, I will remember that you like football.
+<end>
+<mem>
+</mem>
+<user>عاشت ايدك
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي نور
+<assistant><tool>remember name=نور</tool>
+<tool>تم حفظ الاسم: نور
+<assistant>تذكرت اسمك نور.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>ما اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: كرار
+</mem>
+<user>منو انا
+<assistant>اسمك كرار.
+<end>
+<mem>
+الاسم: Layla
+</mem>
+<user>شسمي
+<assistant>انت Layla.
+<end>
+<mem>
+الاسم: كاظم
+</mem>
+<user>شنو اسمي
+<assistant>اسمك كاظم.
+<end>
+<mem>
+الاسم: أحمد
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك أحمد.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب التصوير
+<assistant><tool>remember likes=التصوير</tool>
+<tool>تم حفظ: يحب التصوير
+<assistant>سجلت انك تحب التصوير.
+<end>
+<mem>
+الاسم: Maryam
+يحب: المانجو
+</mem>
+<user>شنو احب
+<assistant>تحب المانجو.
+<end>
+<mem>
+الاسم: إسراء
+</mem>
+<user>شنو اسمي
+<assistant>اسمك إسراء.
+<end>
+<mem>
+</mem>
+<user>اني اسمي سيف
+<assistant><tool>remember name=سيف</tool>
+<tool>تم حفظ الاسم: سيف
+<assistant>تمام، اسمك سيف، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>تذكر ان اسمي علي
+<assistant><tool>remember name=علي</tool>
+<tool>تم حفظ الاسم: علي
+<assistant>تذكرت اسمك علي.
+<end>
+<mem>
+الاسم: غدير
+</mem>
+<user>شسمي
+<assistant>اسمك غدير.
+<end>
+<mem>
+الاسم: غدير
+يحب: القهوة العربية
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت غدير وتحب القهوة العربية.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: إسراء
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك إسراء.
+<end>
+<mem>
+الاسم: Lina
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك Lina.
+<end>
+<mem>
+</mem>
+<user>نادني باسم
+<assistant><tool>remember name=باسم</tool>
+<tool>تم حفظ الاسم: باسم
+<assistant>تمام، اسمك باسم، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>تذكر ان اسمي سجاد
+<assistant><tool>remember name=سجاد</tool>
+<tool>تم حفظ الاسم: سجاد
+<assistant>تمام، اسمك سجاد، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>compute 6*18
+<assistant><tool>calc 6*18</tool>
+<tool>108
+<assistant>That equals 108.
+<end>
+<mem>
+الاسم: هدى
+يحب: السباحة
+</mem>
+<user>امسح الذاكرة
+<assistant><tool>forget all</tool>
+<tool>تم مسح كل الذاكرة
+<assistant>انمسحت كل المعلومات المحفوظة.
+<end>
+<mem>
+الاسم: سالم
+يحب: reading
+</mem>
+<user>شنو اسمي
+<assistant>اسمك سالم.
+<end>
+<mem>
+الاسم: Hussain
+</mem>
+<user>ما اسمي
+<assistant>اسمك Hussain.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب الرسم
+<assistant><tool>remember likes=الرسم</tool>
+<tool>تم حفظ: يحب الرسم
+<assistant>تذكرت! انت تحب الرسم.
+<end>
+<mem>
+</mem>
+<user>شنو الساعة هسه
+<assistant><tool>now time</tool>
+<tool>07:25
+<assistant>الساعة الآن 07:25.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 707 زائد 78
+<assistant><tool>calc 707+78</tool>
+<tool>785
+<assistant>707+78 = 785
+<end>
+<mem>
+الاسم: عباس
+</mem>
+<user>شنو اسمي
+<assistant>انت عباس.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>remember my name is Hassan
+<assistant><tool>remember name=Hassan</tool>
+<tool>تم حفظ الاسم: Hassan
+<assistant>Nice to meet you, Hassan! I will remember your name.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: آية
+يحب: القطط
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اسمك آية، وتحب القطط.
+<end>
+<mem>
+</mem>
+<user>نادني عمر
+<assistant><tool>remember name=عمر</tool>
+<tool>تم حفظ الاسم: عمر
+<assistant>تمام، اسمك عمر، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>my name is Adam
+<assistant><tool>remember name=Adam</tool>
+<tool>تم حفظ الاسم: Adam
+<assistant>Got it, Adam. I will remember your name.
+<end>
+<mem>
+</mem>
+<user>انا احب القهوة
+<assistant><tool>remember likes=القهوة</tool>
+<tool>تم حفظ: يحب القهوة
+<assistant>سجلت انك تحب القهوة.
+<end>
+<mem>
+الاسم: Khalid
+</mem>
+<user>تعرفني
+<assistant>طبعا، اسمك Khalid.
+<end>
+<mem>
+الاسم: Adam
+يحب: tea
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اسمك Adam، وتحب tea.
+<end>
+<mem>
+الاسم: عبدالله
+يحب: programming
+</mem>
+<user>شنو تتذكر عني
+<assistant>اعرف ان اسمك عبدالله وانك تحب programming.
+<end>
+<mem>
+</mem>
+<user>كم يساوي 381 زائد 89
+<assistant><tool>calc 381+89</tool>
+<tool>470
+<assistant>الناتج هو 470.
+<end>
+<mem>
+</mem>
+<user>اسمي هو سارة
+<assistant><tool>remember name=سارة</tool>
+<tool>تم حفظ الاسم: سارة
+<assistant>تذكرت اسمك سارة.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>remember my name is Omar
+<assistant><tool>remember name=Omar</tool>
+<tool>تم حفظ الاسم: Omar
+<assistant>Nice to meet you, Omar! I will remember your name.
+<end>
+<mem>
+الاسم: بتول
+يحب: القطط
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت بتول وتحب القطط.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: عمر
+</mem>
+<user>تتذكر اسمي؟
+<assistant>اسمك عمر.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>remember that I like cats
+<assistant><tool>remember likes=cats</tool>
+<tool>تم حفظ: يحب cats
+<assistant>Noted! You like cats.
+<end>
+<mem>
+</mem>
+<user>اسمي زهراء
+<assistant><tool>remember name=زهراء</tool>
+<tool>تم حفظ الاسم: زهراء
+<assistant>تذكرت اسمك زهراء.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: Zainab
+يحب: الآيس كريم
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت Zainab وتحب الآيس كريم.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>احفظ اني احب المانجو
+<assistant><tool>remember likes=المانجو</tool>
+<tool>تم حفظ: يحب المانجو
+<assistant>تمام، تذكرت انك تحب المانجو.
+<end>
+<mem>
+الاسم: Layla
+</mem>
+<user>ما اسمي
+<assistant>انت Layla.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+الاسم: رضا
+يحب: السباحة
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اسمك رضا، وتحب السباحة.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب البيتزا
+<assistant><tool>remember likes=البيتزا</tool>
+<tool>تم حفظ: يحب البيتزا
+<assistant>سجلت انك تحب البيتزا.
+<end>
+<mem>
+</mem>
+<user>ما اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: باسم
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك باسم.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: محمد
+يحب: التصوير
+</mem>
+<user>شنو احب
+<assistant>تحب التصوير.
+<end>
+<mem>
+الاسم: إسراء
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك إسراء.
+<end>
+<mem>
+</mem>
+<user>what do you know about me
+<assistant>I don't have any saved information about you yet.
+<end>
+<mem>
+الاسم: Maryam
+</mem>
+<user>تتذكر اسمي
+<assistant>انت Maryam.
+<end>
+<mem>
+الاسم: Zainab
+يحب: pizza
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Zainab.
+<end>
+<mem>
+الاسم: سالم
+يحب: الحلويات
+</mem>
+<user>شنو احب
+<assistant>تحب الحلويات.
+<end>
+<mem>
+الاسم: علي
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك علي.
+<end>
+<mem>
+</mem>
+<user>شنو اخر الاخبار
+<assistant>ما عندي معلومات مؤكدة عن هذا السؤال.
+<end>
+<mem>
+الاسم: فاطمة
+</mem>
+<user>تتذكر اسمي
+<assistant>اسمك فاطمة.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>remember that I like travel
+<assistant><tool>remember likes=travel</tool>
+<tool>تم حفظ: يحب travel
+<assistant>Noted! You like travel.
+<end>
+<mem>
+الاسم: Ahmed
+</mem>
+<user>ما اسمي
+<assistant>اسمك Ahmed.
+<end>
+<mem>
+الاسم: نور
+يحب: الموسيقى
+</mem>
+<user>شنو اسمي
+<assistant>اسمك نور.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+الاسم: آية
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت آية.
+<end>
+<mem>
+الاسم: رضا
+</mem>
+<user>شنو اسمي
+<assistant>اسمك رضا.
+<end>
+<mem>
+الاسم: أمير
+يحب: programming
+</mem>
+<user>شنو احب
+<assistant>تحب programming.
+<end>
+<mem>
+</mem>
+<user>انا احب مشاهدة الأفلام
+<assistant><tool>remember likes=مشاهدة الأفلام</tool>
+<tool>تم حفظ: يحب مشاهدة الأفلام
+<assistant>سجلت انك تحب مشاهدة الأفلام.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: Hussain
+</mem>
+<user>شنو اسمي
+<assistant>انت Hussain.
+<end>
+<mem>
+الاسم: Maryam
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك Maryam.
+<end>
+<mem>
+الاسم: أحمد
+يحب: القهوة العربية
+</mem>
+<user>شنو اسمي
+<assistant>اسمك أحمد.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>صباح الخير
+<assistant>صباح النور! انا نور، شنو تحتاج اليوم؟
+<end>
+<mem>
+الاسم: كرار
+</mem>
+<user>شنو اسمي
+<assistant>انت كرار.
+<end>
+<mem>
+الاسم: Ali
+</mem>
+<user>تتذكر اسمي؟
+<assistant>طبعا، اسمك Ali.
+<end>
+<mem>
+الاسم: عمر
+يحب: programming
+</mem>
+<user>شنو تتذكر عني
+<assistant>اعرف ان اسمك عمر وانك تحب programming.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب الشاي
+<assistant><tool>remember likes=الشاي</tool>
+<tool>تم حفظ: يحب الشاي
+<assistant>تذكرت! انت تحب الشاي.
+<end>
+<mem>
+</mem>
+<user>تذكر اني احب الطبخ
+<assistant><tool>remember likes=الطبخ</tool>
+<tool>تم حفظ: يحب الطبخ
+<assistant>سجلت انك تحب الطبخ.
+<end>
+<mem>
+</mem>
+<user>احسبلي 150 زائد 465
+<assistant><tool>calc 150+465</tool>
+<tool>615
+<assistant>150+465 = 615
+<end>
+<mem>
+الاسم: بتول
+يحب: football
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت بتول وتحب football.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>what are you
+<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي سجاد
+<assistant><tool>remember name=سجاد</tool>
+<tool>تم حفظ الاسم: سجاد
+<assistant>تمام، اسمك سجاد، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>remember my name is Salma
+<assistant><tool>remember name=Salma</tool>
+<tool>تم حفظ الاسم: Salma
+<assistant>Nice to meet you, Salma! I will remember your name.
+<end>
+<mem>
+</mem>
+<user>احسب 953 زائد 927
+<assistant><tool>calc 953+927</tool>
+<tool>1880
+<assistant>الجواب 1880.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+الاسم: سارة
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك سارة.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+الاسم: Hussain
+يحب: الشطرنج
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Hussain.
+<end>
+<mem>
+الاسم: مصطفى
+يحب: القراءة
+</mem>
+<user>شنو تتذكر عني
+<assistant>اسمك مصطفى، وتحب القراءة.
+<end>
+<mem>
+الاسم: سيف
+</mem>
+<user>تعرفني
+<assistant>انت سيف.
+<end>
+<mem>
+</mem>
+<user>تذكر ان اسمي رنا
+<assistant><tool>remember name=رنا</tool>
+<tool>تم حفظ الاسم: رنا
+<assistant>تذكرت اسمك رنا.
+<end>
+<mem>
+</mem>
+<user>اسمي أحمد
+<assistant><tool>remember name=أحمد</tool>
+<tool>تم حفظ الاسم: أحمد
+<assistant>تذكرت اسمك أحمد.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: مصطفى
+</mem>
+<user>شسمي
+<assistant>طبعا، اسمك مصطفى.
+<end>
+<mem>
+</mem>
+<user>كم يكون 12 زائد 10
+<assistant><tool>calc 12+10</tool>
+<tool>22
+<assistant>الناتج هو 22.
+<end>
+<mem>
+الاسم: Ahmed
+</mem>
+<user>ما اسمي
+<assistant>انت Ahmed.
+<end>
+<mem>
+الاسم: Hussain
+يحب: الآيس كريم
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت Hussain وتحب الآيس كريم.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+الاسم: Zainab
+</mem>
+<user>شنو اسمي
+<assistant>انت Zainab.
+<end>
+<mem>
+الاسم: Khalid
+</mem>
+<user>تعرفني
+<assistant>طبعا، اسمك Khalid.
+<end>
+<mem>
+</mem>
+<user>انت شنو
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+الاسم: باسم
+يحب: العصير
+</mem>
+<user>شنو اسمي
+<assistant>اسمك باسم.
+<end>
+<mem>
+</mem>
+<user>اسمي فاطمة
+<assistant><tool>remember name=فاطمة</tool>
+<tool>تم حفظ الاسم: فاطمة
+<assistant>تذكرت اسمك فاطمة.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>انا احب المطر
+<assistant><tool>remember likes=المطر</tool>
+<tool>تم حفظ: يحب المطر
+<assistant>سجلت انك تحب المطر.
+<end>
+<mem>
+الاسم: ملاك
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك ملاك.
+<end>
+<mem>
+</mem>
+<user>احسبلي 783 زائد 585
+<assistant><tool>calc 783+585</tool>
+<tool>1368
+<assistant>الجواب 1368.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>

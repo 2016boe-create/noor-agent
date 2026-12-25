@@ -6,3 +6,4 @@ train.log
 checkpoints_smoke/
 *.egg-info/
 .venv/
+train_cycle*.log

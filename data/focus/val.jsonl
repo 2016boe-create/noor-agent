@@ -1,0 +1,300 @@
+{"mem": [], "messages": [["user", "احفظ اني احب البرمجة"], ["assistant", "<tool>remember likes=البرمجة</tool>"], ["tool", "تم حفظ: يحب البرمجة"], ["assistant", "تمام، تذكرت انك تحب البرمجة."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "اسمي زينب"], ["assistant", "<tool>remember name=زينب</tool>"], ["tool", "تم حفظ الاسم: زينب"], ["assistant", "سجلت اسمك زينب."]]}
+{"mem": [], "messages": [["user", "my name is Layla"], ["assistant", "<tool>remember name=Layla</tool>"], ["tool", "تم حفظ الاسم: Layla"], ["assistant", "Nice to meet you, Layla! I will remember your name."]]}
+{"mem": ["الاسم: عبدالله"], "messages": [["user", "شنو اسمي"], ["assistant", "انت عبدالله."]]}
+{"mem": ["الاسم: علي"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك علي."]]}
+{"mem": [], "messages": [["user", "I like chocolate"], ["assistant", "<tool>remember likes=chocolate</tool>"], ["tool", "تم حفظ: يحب chocolate"], ["assistant", "Noted! You like chocolate."]]}
+{"mem": ["الاسم: كرار", "يحب: الشطرنج"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت كرار وتحب الشطرنج."]]}
+{"mem": ["الاسم: Lina"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك Lina."]]}
+{"mem": [], "messages": [["user", "نادني غدير"], ["assistant", "<tool>remember name=غدير</tool>"], ["tool", "تم حفظ الاسم: غدير"], ["assistant", "تذكرت اسمك غدير."]]}
+{"mem": ["الاسم: رضا", "يحب: music"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك رضا."]]}
+{"mem": ["الاسم: رقية"], "messages": [["user", "منو انا"], ["assistant", "انت رقية."]]}
+{"mem": [], "messages": [["user", "remember that I like travel"], ["assistant", "<tool>remember likes=travel</tool>"], ["tool", "تم حفظ: يحب travel"], ["assistant", "Noted! You like travel."]]}
+{"mem": ["الاسم: Adam"], "messages": [["user", "منو انا"], ["assistant", "انت Adam."]]}
+{"mem": [], "messages": [["user", "شنو ناتج 776 زائد 177"], ["assistant", "<tool>calc 776+177</tool>"], ["tool", "953"], ["assistant", "النتيجة: 953."]]}
+{"mem": ["الاسم: أحمد"], "messages": [["user", "شسمي"], ["assistant", "اسمك أحمد."]]}
+{"mem": [], "messages": [["user", "who trained you"], ["assistant", "I am Noor, an AI agent built from scratch with a small transformer language model and real tools."]]}
+{"mem": [], "messages": [["user", "اني اسمي جعفر"], ["assistant", "<tool>remember name=جعفر</tool>"], ["tool", "تم حفظ الاسم: جعفر"], ["assistant", "تمام، اسمك جعفر، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "تذكر: احب الآيس كريم"], ["assistant", "<tool>remember likes=الآيس كريم</tool>"], ["tool", "تم حفظ: يحب الآيس كريم"], ["assistant", "سجلت انك تحب الآيس كريم."]]}
+{"mem": ["الاسم: هدى"], "messages": [["user", "شسمي"], ["assistant", "طبعا، اسمك هدى."]]}
+{"mem": ["الاسم: يوسف"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك يوسف."]]}
+{"mem": [], "messages": [["user", "احفظ اسمي فاطمة"], ["assistant", "<tool>remember name=فاطمة</tool>"], ["tool", "تم حفظ الاسم: فاطمة"], ["assistant", "تذكرت اسمك فاطمة."]]}
+{"mem": ["الاسم: كرار", "يحب: التمر"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك كرار، وتحب التمر."]]}
+{"mem": ["الاسم: علي"], "messages": [["user", "شنو اسمي"], ["assistant", "انت علي."]]}
+{"mem": ["الاسم: Sara", "يحب: الفواكه"], "messages": [["user", "شنو احب"], ["assistant", "تحب الفواكه."]]}
+{"mem": [], "messages": [["user", "how many months in a year"], ["assistant", "There are 12 months in a year."]]}
+{"mem": ["الاسم: غدير"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت غدير."]]}
+{"mem": [], "messages": [["user", "تذكر: احب الحلويات"], ["assistant", "<tool>remember likes=الحلويات</tool>"], ["tool", "تم حفظ: يحب الحلويات"], ["assistant", "سجلت انك تحب الحلويات."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "تذكر: احب المانجو"], ["assistant", "<tool>remember likes=المانجو</tool>"], ["tool", "تم حفظ: يحب المانجو"], ["assistant", "تذكرت! انت تحب المانجو."]]}
+{"mem": ["الاسم: رضا", "يحب: cats"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اعرف ان اسمك رضا وانك تحب cats."]]}
+{"mem": ["الاسم: Salma"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Salma."]]}
+{"mem": [], "messages": [["user", "I like football"], ["assistant", "<tool>remember likes=football</tool>"], ["tool", "تم حفظ: يحب football"], ["assistant", "Got it, I will remember that you like football."]]}
+{"mem": ["الاسم: حيدر", "يحب: البطيخ"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك حيدر، وتحب البطيخ."]]}
+{"mem": ["الاسم: جعفر"], "messages": [["user", "تعرفني"], ["assistant", "اسمك جعفر."]]}
+{"mem": ["الاسم: Salma"], "messages": [["user", "تعرفني"], ["assistant", "انت Salma."]]}
+{"mem": ["الاسم: حسين"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت حسين."]]}
+{"mem": ["الاسم: Ahmed", "يحب: الطبخ"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك Ahmed، وتحب الطبخ."]]}
+{"mem": ["الاسم: Adam"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت Adam."]]}
+{"mem": ["الاسم: عمر"], "messages": [["user", "شنو اسمي"], ["assistant", "انت عمر."]]}
+{"mem": ["يحب: المانجو"], "messages": [["user", "امسح معلومة الاحب"], ["assistant", "<tool>forget likes</tool>"], ["tool", "تم مسح: يحب"], ["assistant", "تمام، نسيت شنو تحب."]]}
+{"mem": [], "messages": [["user", "احسب 306 زائد 676"], ["assistant", "<tool>calc 306+676</tool>"], ["tool", "982"], ["assistant", "الجواب 982."]]}
+{"mem": [], "messages": [["user", "احسب 245 زائد 672"], ["assistant", "<tool>calc 245+672</tool>"], ["tool", "917"], ["assistant", "النتيجة: 917."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": ["الاسم: حيدر"], "messages": [["user", "تعرفني"], ["assistant", "طبعا، اسمك حيدر."]]}
+{"mem": [], "messages": [["user", "remember my name is Omar"], ["assistant", "<tool>remember name=Omar</tool>"], ["tool", "تم حفظ الاسم: Omar"], ["assistant", "Got it, Omar. I will remember your name."]]}
+{"mem": ["الاسم: رقية", "يحب: السباحة"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت رقية وتحب السباحة."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: Yusuf"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Yusuf."]]}
+{"mem": ["الاسم: عمر"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت عمر."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "من صنعك"], ["assistant", "انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": ["الاسم: زينب"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت زينب."]]}
+{"mem": ["الاسم: زينب"], "messages": [["user", "شنو اسمي"], ["assistant", "انت زينب."]]}
+{"mem": ["الاسم: مصطفى", "يحب: الشاي العراقي"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اعرف ان اسمك مصطفى وانك تحب الشاي العراقي."]]}
+{"mem": [], "messages": [["user", "شنو HTTP"], ["assistant", "HTTP هو البروتوكول الذي تستخدمه المواقع لنقل البيانات."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": ["الاسم: عباس"], "messages": [["user", "تعرفني"], ["assistant", "انت عباس."]]}
+{"mem": [], "messages": [["user", "كم 194 زائد 716"], ["assistant", "<tool>calc 194+716</tool>"], ["tool", "910"], ["assistant", "194+716 = 910"]]}
+{"mem": [], "messages": [["user", "اسمي حسن"], ["assistant", "<tool>remember name=حسن</tool>"], ["tool", "تم حفظ الاسم: حسن"], ["assistant", "سجلت اسمك حسن."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: Omar", "يحب: البيتزا"], "messages": [["user", "شنو تعرف عني"], ["assistant", "انت Omar وتحب البيتزا."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "my name is Khalid"], ["assistant", "<tool>remember name=Khalid</tool>"], ["tool", "تم حفظ الاسم: Khalid"], ["assistant", "Nice to meet you, Khalid! I will remember your name."]]}
+{"mem": [], "messages": [["user", "remember that I like cats"], ["assistant", "<tool>remember likes=cats</tool>"], ["tool", "تم حفظ: يحب cats"], ["assistant", "Got it, I will remember that you like cats."]]}
+{"mem": ["الاسم: كاظم", "يحب: السفر"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت كاظم وتحب السفر."]]}
+{"mem": ["الاسم: Mustafa"], "messages": [["user", "منو انا"], ["assistant", "طبعا، اسمك Mustafa."]]}
+{"mem": [], "messages": [["user", "I like travel"], ["assistant", "<tool>remember likes=travel</tool>"], ["tool", "تم حفظ: يحب travel"], ["assistant", "Noted! You like travel."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": ["الاسم: مصطفى"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك مصطفى."]]}
+{"mem": ["الاسم: عباس", "يحب: الفواكه"], "messages": [["user", "شنو تعرف عني"], ["assistant", "اعرف ان اسمك عباس وانك تحب الفواكه."]]}
+{"mem": ["الاسم: فاطمة", "يحب: مشاهدة الأفلام"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت فاطمة وتحب مشاهدة الأفلام."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "احسبلي 228 زائد 695"], ["assistant", "<tool>calc 228+695</tool>"], ["tool", "923"], ["assistant", "الجواب 923."]]}
+{"mem": [], "messages": [["user", "تذكر اني احب السباحة"], ["assistant", "<tool>remember likes=السباحة</tool>"], ["tool", "تم حفظ: يحب السباحة"], ["assistant", "سجلت انك تحب السباحة."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "كم يساوي 312 زائد 706"], ["assistant", "<tool>calc 312+706</tool>"], ["tool", "1018"], ["assistant", "الجواب 1018."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: محمد"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك محمد."]]}
+{"mem": ["الاسم: جعفر", "يحب: pizza"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت جعفر وتحب pizza."]]}
+{"mem": [], "messages": [["user", "what is 89/8 ="], ["assistant", "<tool>calc 89/8</tool>"], ["tool", "11.125"], ["assistant", "The answer is 11.125."]]}
+{"mem": [], "messages": [["user", "I like chocolate"], ["assistant", "<tool>remember likes=chocolate</tool>"], ["tool", "تم حفظ: يحب chocolate"], ["assistant", "Got it, I will remember that you like chocolate."]]}
+{"mem": ["الاسم: مريم", "يحب: القراءة"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك مريم، وتحب القراءة."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: محمد"], "messages": [["user", "شسمي"], ["assistant", "اسمك محمد."]]}
+{"mem": [], "messages": [["user", "كم يساوي 515 زائد 425"], ["assistant", "<tool>calc 515+425</tool>"], ["tool", "940"], ["assistant", "الناتج هو 940."]]}
+{"mem": [], "messages": [["user", "كم 973 زائد 741"], ["assistant", "<tool>calc 973+741</tool>"], ["tool", "1714"], ["assistant", "973+741 = 1714"]]}
+{"mem": ["الاسم: Ahmed"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Ahmed."]]}
+{"mem": ["الاسم: نور"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك نور."]]}
+{"mem": ["الاسم: عبدالله"], "messages": [["user", "شسمي"], ["assistant", "اسمك عبدالله."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: رنا", "يحب: الشاي"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك رنا، وتحب الشاي."]]}
+{"mem": ["الاسم: ليلى"], "messages": [["user", "شنو اسمي"], ["assistant", "انت ليلى."]]}
+{"mem": [], "messages": [["user", "my name is Noor"], ["assistant", "<tool>remember name=Noor</tool>"], ["tool", "تم حفظ الاسم: Noor"], ["assistant", "Got it, Noor. I will remember your name."]]}
+{"mem": ["الاسم: مريم", "يحب: الآيس كريم"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت مريم وتحب الآيس كريم."]]}
+{"mem": ["الاسم: Ali"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "طبعا، اسمك Ali."]]}
+{"mem": ["الاسم: فاطمة", "يحب: التصوير"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت فاطمة وتحب التصوير."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "نادني بتول"], ["assistant", "<tool>remember name=بتول</tool>"], ["tool", "تم حفظ الاسم: بتول"], ["assistant", "سجلت اسمك بتول."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: رضا"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك رضا."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "كم يساوي 677+839"], ["assistant", "<tool>calc 677+839</tool>"], ["tool", "1516"], ["assistant", "الناتج هو 1516."]]}
+{"mem": ["الاسم: رضا", "يحب: الرسم"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت رضا وتحب الرسم."]]}
+{"mem": [], "messages": [["user", "كم 214 زائد 267"], ["assistant", "<tool>calc 214+267</tool>"], ["tool", "481"], ["assistant", "214+267 يساوي 481."]]}
+{"mem": ["الاسم: Sara"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Sara."]]}
+{"mem": [], "messages": [["user", "my name is Noor"], ["assistant", "<tool>remember name=Noor</tool>"], ["tool", "تم حفظ الاسم: Noor"], ["assistant", "Nice to meet you, Noor! I will remember your name."]]}
+{"mem": ["الاسم: مريم"], "messages": [["user", "ما اسمي"], ["assistant", "انت مريم."]]}
+{"mem": ["الاسم: سارة", "يحب: الرسم"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اعرف ان اسمك سارة وانك تحب الرسم."]]}
+{"mem": [], "messages": [["user", "تذكر: احب الآيس كريم"], ["assistant", "<tool>remember likes=الآيس كريم</tool>"], ["tool", "تم حفظ: يحب الآيس كريم"], ["assistant", "سجلت انك تحب الآيس كريم."]]}
+{"mem": ["الاسم: Yusuf", "يحب: الآيس كريم"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اعرف ان اسمك Yusuf وانك تحب الآيس كريم."]]}
+{"mem": [], "messages": [["user", "my name is Zainab"], ["assistant", "<tool>remember name=Zainab</tool>"], ["tool", "تم حفظ الاسم: Zainab"], ["assistant", "Nice to meet you, Zainab! I will remember your name."]]}
+{"mem": ["الاسم: ملاك"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك ملاك."]]}
+{"mem": ["الاسم: فاطمة"], "messages": [["user", "تعرفني"], ["assistant", "اسمك فاطمة."]]}
+{"mem": ["الاسم: حسين"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت حسين."]]}
+{"mem": ["الاسم: Yusuf"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Yusuf."]]}
+{"mem": [], "messages": [["user", "احسبلي 375 زائد 495"], ["assistant", "<tool>calc 375+495</tool>"], ["tool", "870"], ["assistant", "375+495 = 870"]]}
+{"mem": [], "messages": [["user", "تذكر: احب التمر"], ["assistant", "<tool>remember likes=التمر</tool>"], ["tool", "تم حفظ: يحب التمر"], ["assistant", "تمام، تذكرت انك تحب التمر."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: Salma"], "messages": [["user", "ما اسمي"], ["assistant", "اسمك Salma."]]}
+{"mem": ["الاسم: خالد"], "messages": [["user", "ما اسمي"], ["assistant", "طبعا، اسمك خالد."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: عمر"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك عمر."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: غدير"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك غدير."]]}
+{"mem": ["الاسم: إسراء"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك إسراء."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "hi there"], ["assistant", "Hello! I am Noor, how can I help you?"]]}
+{"mem": ["الاسم: كاظم"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت كاظم."]]}
+{"mem": ["الاسم: Adam", "يحب: العصير"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Adam."]]}
+{"mem": [], "messages": [["user", "ما اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "I like tea"], ["assistant", "<tool>remember likes=tea</tool>"], ["tool", "تم حفظ: يحب tea"], ["assistant", "Got it, I will remember that you like tea."]]}
+{"mem": ["الاسم: سارة", "يحب: coffee"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك سارة."]]}
+{"mem": ["الاسم: خالد", "يحب: الفواكه"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت خالد وتحب الفواكه."]]}
+{"mem": ["الاسم: عباس"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك عباس."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": ["الاسم: خالد"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك خالد."]]}
+{"mem": ["الاسم: حوراء"], "messages": [["user", "منو انا"], ["assistant", "انت حوراء."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: رضا"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت رضا."]]}
+{"mem": [], "messages": [["user", "كم 497 زائد 321"], ["assistant", "<tool>calc 497+321</tool>"], ["tool", "818"], ["assistant", "497+321 يساوي 818."]]}
+{"mem": [], "messages": [["user", "اني اسمي علي"], ["assistant", "<tool>remember name=علي</tool>"], ["tool", "تم حفظ الاسم: علي"], ["assistant", "تذكرت اسمك علي."]]}
+{"mem": ["الاسم: حسين"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "اسمك حسين."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "اني اسمي سجاد"], ["assistant", "<tool>remember name=سجاد</tool>"], ["tool", "تم حفظ الاسم: سجاد"], ["assistant", "تمام، اسمك سجاد، راح اتذكره."]]}
+{"mem": ["الاسم: إسراء", "يحب: pizza"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك إسراء."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: Lina"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Lina."]]}
+{"mem": [], "messages": [["user", "احفظ اسمي حسن"], ["assistant", "<tool>remember name=حسن</tool>"], ["tool", "تم حفظ الاسم: حسن"], ["assistant", "تذكرت اسمك حسن."]]}
+{"mem": ["الاسم: رقية"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك رقية."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": ["الاسم: Sara", "يحب: السفر"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك Sara، وتحب السفر."]]}
+{"mem": ["الاسم: كرار"], "messages": [["user", "ما اسمي"], ["assistant", "انت كرار."]]}
+{"mem": ["الاسم: حيدر", "يحب: الموسيقى"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك حيدر، وتحب الموسيقى."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: آية"], "messages": [["user", "شنو اسمي"], ["assistant", "انت آية."]]}
+{"mem": ["الاسم: Mustafa"], "messages": [["user", "ما اسمي"], ["assistant", "اسمك Mustafa."]]}
+{"mem": [], "messages": [["user", "اني اسمي سجاد"], ["assistant", "<tool>remember name=سجاد</tool>"], ["tool", "تم حفظ الاسم: سجاد"], ["assistant", "تذكرت اسمك سجاد."]]}
+{"mem": ["الاسم: جعفر"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك جعفر."]]}
+{"mem": [], "messages": [["user", "اسمي مصطفى"], ["assistant", "<tool>remember name=مصطفى</tool>"], ["tool", "تم حفظ الاسم: مصطفى"], ["assistant", "سجلت اسمك مصطفى."]]}
+{"mem": ["الاسم: Sara"], "messages": [["user", "تعرفني"], ["assistant", "طبعا، اسمك Sara."]]}
+{"mem": ["الاسم: Mustafa"], "messages": [["user", "ما اسمي"], ["assistant", "اسمك Mustafa."]]}
+{"mem": [], "messages": [["user", "اني اسمي حسن"], ["assistant", "<tool>remember name=حسن</tool>"], ["tool", "تم حفظ الاسم: حسن"], ["assistant", "سجلت اسمك حسن."]]}
+{"mem": ["الاسم: سارة"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "طبعا، اسمك سارة."]]}
+{"mem": [], "messages": [["user", "اسمي هو أمير"], ["assistant", "<tool>remember name=أمير</tool>"], ["tool", "تم حفظ الاسم: أمير"], ["assistant", "تذكرت اسمك أمير."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "I like football"], ["assistant", "<tool>remember likes=football</tool>"], ["tool", "تم حفظ: يحب football"], ["assistant", "Got it, I will remember that you like football."]]}
+{"mem": [], "messages": [["user", "عاشت ايدك"], ["assistant", "العفو! باي وقت تحتاجني انا موجود."]]}
+{"mem": [], "messages": [["user", "احفظ اسمي نور"], ["assistant", "<tool>remember name=نور</tool>"], ["tool", "تم حفظ الاسم: نور"], ["assistant", "تذكرت اسمك نور."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "ما اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: كرار"], "messages": [["user", "منو انا"], ["assistant", "اسمك كرار."]]}
+{"mem": ["الاسم: Layla"], "messages": [["user", "شسمي"], ["assistant", "انت Layla."]]}
+{"mem": ["الاسم: كاظم"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك كاظم."]]}
+{"mem": ["الاسم: أحمد"], "messages": [["user", "منو انا"], ["assistant", "طبعا، اسمك أحمد."]]}
+{"mem": [], "messages": [["user", "تذكر: احب التصوير"], ["assistant", "<tool>remember likes=التصوير</tool>"], ["tool", "تم حفظ: يحب التصوير"], ["assistant", "سجلت انك تحب التصوير."]]}
+{"mem": ["الاسم: Maryam", "يحب: المانجو"], "messages": [["user", "شنو احب"], ["assistant", "تحب المانجو."]]}
+{"mem": ["الاسم: إسراء"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك إسراء."]]}
+{"mem": [], "messages": [["user", "اني اسمي سيف"], ["assistant", "<tool>remember name=سيف</tool>"], ["tool", "تم حفظ الاسم: سيف"], ["assistant", "تمام، اسمك سيف، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "تذكر ان اسمي علي"], ["assistant", "<tool>remember name=علي</tool>"], ["tool", "تم حفظ الاسم: علي"], ["assistant", "تذكرت اسمك علي."]]}
+{"mem": ["الاسم: غدير"], "messages": [["user", "شسمي"], ["assistant", "اسمك غدير."]]}
+{"mem": ["الاسم: غدير", "يحب: القهوة العربية"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت غدير وتحب القهوة العربية."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: إسراء"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك إسراء."]]}
+{"mem": ["الاسم: Lina"], "messages": [["user", "منو انا"], ["assistant", "طبعا، اسمك Lina."]]}
+{"mem": [], "messages": [["user", "نادني باسم"], ["assistant", "<tool>remember name=باسم</tool>"], ["tool", "تم حفظ الاسم: باسم"], ["assistant", "تمام، اسمك باسم، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "تذكر ان اسمي سجاد"], ["assistant", "<tool>remember name=سجاد</tool>"], ["tool", "تم حفظ الاسم: سجاد"], ["assistant", "تمام، اسمك سجاد، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "compute 6*18"], ["assistant", "<tool>calc 6*18</tool>"], ["tool", "108"], ["assistant", "That equals 108."]]}
+{"mem": ["الاسم: هدى", "يحب: السباحة"], "messages": [["user", "امسح الذاكرة"], ["assistant", "<tool>forget all</tool>"], ["tool", "تم مسح كل الذاكرة"], ["assistant", "انمسحت كل المعلومات المحفوظة."]]}
+{"mem": ["الاسم: سالم", "يحب: reading"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك سالم."]]}
+{"mem": ["الاسم: Hussain"], "messages": [["user", "ما اسمي"], ["assistant", "اسمك Hussain."]]}
+{"mem": [], "messages": [["user", "تذكر: احب الرسم"], ["assistant", "<tool>remember likes=الرسم</tool>"], ["tool", "تم حفظ: يحب الرسم"], ["assistant", "تذكرت! انت تحب الرسم."]]}
+{"mem": [], "messages": [["user", "شنو الساعة هسه"], ["assistant", "<tool>now time</tool>"], ["tool", "07:25"], ["assistant", "الساعة الآن 07:25."]]}
+{"mem": [], "messages": [["user", "شنو ناتج 707 زائد 78"], ["assistant", "<tool>calc 707+78</tool>"], ["tool", "785"], ["assistant", "707+78 = 785"]]}
+{"mem": ["الاسم: عباس"], "messages": [["user", "شنو اسمي"], ["assistant", "انت عباس."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "remember my name is Hassan"], ["assistant", "<tool>remember name=Hassan</tool>"], ["tool", "تم حفظ الاسم: Hassan"], ["assistant", "Nice to meet you, Hassan! I will remember your name."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: آية", "يحب: القطط"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اسمك آية، وتحب القطط."]]}
+{"mem": [], "messages": [["user", "نادني عمر"], ["assistant", "<tool>remember name=عمر</tool>"], ["tool", "تم حفظ الاسم: عمر"], ["assistant", "تمام، اسمك عمر، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "my name is Adam"], ["assistant", "<tool>remember name=Adam</tool>"], ["tool", "تم حفظ الاسم: Adam"], ["assistant", "Got it, Adam. I will remember your name."]]}
+{"mem": [], "messages": [["user", "انا احب القهوة"], ["assistant", "<tool>remember likes=القهوة</tool>"], ["tool", "تم حفظ: يحب القهوة"], ["assistant", "سجلت انك تحب القهوة."]]}
+{"mem": ["الاسم: Khalid"], "messages": [["user", "تعرفني"], ["assistant", "طبعا، اسمك Khalid."]]}
+{"mem": ["الاسم: Adam", "يحب: tea"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اسمك Adam، وتحب tea."]]}
+{"mem": ["الاسم: عبدالله", "يحب: programming"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اعرف ان اسمك عبدالله وانك تحب programming."]]}
+{"mem": [], "messages": [["user", "كم يساوي 381 زائد 89"], ["assistant", "<tool>calc 381+89</tool>"], ["tool", "470"], ["assistant", "الناتج هو 470."]]}
+{"mem": [], "messages": [["user", "اسمي هو سارة"], ["assistant", "<tool>remember name=سارة</tool>"], ["tool", "تم حفظ الاسم: سارة"], ["assistant", "تذكرت اسمك سارة."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "remember my name is Omar"], ["assistant", "<tool>remember name=Omar</tool>"], ["tool", "تم حفظ الاسم: Omar"], ["assistant", "Nice to meet you, Omar! I will remember your name."]]}
+{"mem": ["الاسم: بتول", "يحب: القطط"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت بتول وتحب القطط."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: عمر"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "اسمك عمر."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "remember that I like cats"], ["assistant", "<tool>remember likes=cats</tool>"], ["tool", "تم حفظ: يحب cats"], ["assistant", "Noted! You like cats."]]}
+{"mem": [], "messages": [["user", "اسمي زهراء"], ["assistant", "<tool>remember name=زهراء</tool>"], ["tool", "تم حفظ الاسم: زهراء"], ["assistant", "تذكرت اسمك زهراء."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: Zainab", "يحب: الآيس كريم"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت Zainab وتحب الآيس كريم."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "احفظ اني احب المانجو"], ["assistant", "<tool>remember likes=المانجو</tool>"], ["tool", "تم حفظ: يحب المانجو"], ["assistant", "تمام، تذكرت انك تحب المانجو."]]}
+{"mem": ["الاسم: Layla"], "messages": [["user", "ما اسمي"], ["assistant", "انت Layla."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": ["الاسم: رضا", "يحب: السباحة"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اسمك رضا، وتحب السباحة."]]}
+{"mem": [], "messages": [["user", "تذكر: احب البيتزا"], ["assistant", "<tool>remember likes=البيتزا</tool>"], ["tool", "تم حفظ: يحب البيتزا"], ["assistant", "سجلت انك تحب البيتزا."]]}
+{"mem": [], "messages": [["user", "ما اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: باسم"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك باسم."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: محمد", "يحب: التصوير"], "messages": [["user", "شنو احب"], ["assistant", "تحب التصوير."]]}
+{"mem": ["الاسم: إسراء"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك إسراء."]]}
+{"mem": [], "messages": [["user", "what do you know about me"], ["assistant", "I don't have any saved information about you yet."]]}
+{"mem": ["الاسم: Maryam"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت Maryam."]]}
+{"mem": ["الاسم: Zainab", "يحب: pizza"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Zainab."]]}
+{"mem": ["الاسم: سالم", "يحب: الحلويات"], "messages": [["user", "شنو احب"], ["assistant", "تحب الحلويات."]]}
+{"mem": ["الاسم: علي"], "messages": [["user", "تتذكر اسمي"], ["assistant", "طبعا، اسمك علي."]]}
+{"mem": [], "messages": [["user", "شنو اخر الاخبار"], ["assistant", "ما عندي معلومات مؤكدة عن هذا السؤال."]]}
+{"mem": ["الاسم: فاطمة"], "messages": [["user", "تتذكر اسمي"], ["assistant", "اسمك فاطمة."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "remember that I like travel"], ["assistant", "<tool>remember likes=travel</tool>"], ["tool", "تم حفظ: يحب travel"], ["assistant", "Noted! You like travel."]]}
+{"mem": ["الاسم: Ahmed"], "messages": [["user", "ما اسمي"], ["assistant", "اسمك Ahmed."]]}
+{"mem": ["الاسم: نور", "يحب: الموسيقى"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك نور."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": ["الاسم: آية"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت آية."]]}
+{"mem": ["الاسم: رضا"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك رضا."]]}
+{"mem": ["الاسم: أمير", "يحب: programming"], "messages": [["user", "شنو احب"], ["assistant", "تحب programming."]]}
+{"mem": [], "messages": [["user", "انا احب مشاهدة الأفلام"], ["assistant", "<tool>remember likes=مشاهدة الأفلام</tool>"], ["tool", "تم حفظ: يحب مشاهدة الأفلام"], ["assistant", "سجلت انك تحب مشاهدة الأفلام."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: Hussain"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Hussain."]]}
+{"mem": ["الاسم: Maryam"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك Maryam."]]}
+{"mem": ["الاسم: أحمد", "يحب: القهوة العربية"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك أحمد."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "صباح الخير"], ["assistant", "صباح النور! انا نور، شنو تحتاج اليوم؟"]]}
+{"mem": ["الاسم: كرار"], "messages": [["user", "شنو اسمي"], ["assistant", "انت كرار."]]}
+{"mem": ["الاسم: Ali"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "طبعا، اسمك Ali."]]}
+{"mem": ["الاسم: عمر", "يحب: programming"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اعرف ان اسمك عمر وانك تحب programming."]]}
+{"mem": [], "messages": [["user", "تذكر: احب الشاي"], ["assistant", "<tool>remember likes=الشاي</tool>"], ["tool", "تم حفظ: يحب الشاي"], ["assistant", "تذكرت! انت تحب الشاي."]]}
+{"mem": [], "messages": [["user", "تذكر اني احب الطبخ"], ["assistant", "<tool>remember likes=الطبخ</tool>"], ["tool", "تم حفظ: يحب الطبخ"], ["assistant", "سجلت انك تحب الطبخ."]]}
+{"mem": [], "messages": [["user", "احسبلي 150 زائد 465"], ["assistant", "<tool>calc 150+465</tool>"], ["tool", "615"], ["assistant", "150+465 = 615"]]}
+{"mem": ["الاسم: بتول", "يحب: football"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "انت بتول وتحب football."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "what are you"], ["assistant", "I am Noor, an AI agent built from scratch with a small transformer language model and real tools."]]}
+{"mem": [], "messages": [["user", "احفظ اسمي سجاد"], ["assistant", "<tool>remember name=سجاد</tool>"], ["tool", "تم حفظ الاسم: سجاد"], ["assistant", "تمام، اسمك سجاد، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "remember my name is Salma"], ["assistant", "<tool>remember name=Salma</tool>"], ["tool", "تم حفظ الاسم: Salma"], ["assistant", "Nice to meet you, Salma! I will remember your name."]]}
+{"mem": [], "messages": [["user", "احسب 953 زائد 927"], ["assistant", "<tool>calc 953+927</tool>"], ["tool", "1880"], ["assistant", "الجواب 1880."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": ["الاسم: سارة"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك سارة."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟"]]}
+{"mem": ["الاسم: Hussain", "يحب: الشطرنج"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Hussain."]]}
+{"mem": ["الاسم: مصطفى", "يحب: القراءة"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اسمك مصطفى، وتحب القراءة."]]}
+{"mem": ["الاسم: سيف"], "messages": [["user", "تعرفني"], ["assistant", "انت سيف."]]}
+{"mem": [], "messages": [["user", "تذكر ان اسمي رنا"], ["assistant", "<tool>remember name=رنا</tool>"], ["tool", "تم حفظ الاسم: رنا"], ["assistant", "تذكرت اسمك رنا."]]}
+{"mem": [], "messages": [["user", "اسمي أحمد"], ["assistant", "<tool>remember name=أحمد</tool>"], ["tool", "تم حفظ الاسم: أحمد"], ["assistant", "تذكرت اسمك أحمد."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": ["الاسم: مصطفى"], "messages": [["user", "شسمي"], ["assistant", "طبعا، اسمك مصطفى."]]}
+{"mem": [], "messages": [["user", "كم يكون 12 زائد 10"], ["assistant", "<tool>calc 12+10</tool>"], ["tool", "22"], ["assistant", "الناتج هو 22."]]}
+{"mem": ["الاسم: Ahmed"], "messages": [["user", "ما اسمي"], ["assistant", "انت Ahmed."]]}
+{"mem": ["الاسم: Hussain", "يحب: الآيس كريم"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت Hussain وتحب الآيس كريم."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": ["الاسم: Zainab"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Zainab."]]}
+{"mem": ["الاسم: Khalid"], "messages": [["user", "تعرفني"], ["assistant", "طبعا، اسمك Khalid."]]}
+{"mem": [], "messages": [["user", "انت شنو"], ["assistant", "انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت."]]}
+{"mem": ["الاسم: باسم", "يحب: العصير"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك باسم."]]}
+{"mem": [], "messages": [["user", "اسمي فاطمة"], ["assistant", "<tool>remember name=فاطمة</tool>"], ["tool", "تم حفظ الاسم: فاطمة"], ["assistant", "تذكرت اسمك فاطمة."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "انا احب المطر"], ["assistant", "<tool>remember likes=المطر</tool>"], ["tool", "تم حفظ: يحب المطر"], ["assistant", "سجلت انك تحب المطر."]]}
+{"mem": ["الاسم: ملاك"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك ملاك."]]}
+{"mem": [], "messages": [["user", "احسبلي 783 زائد 585"], ["assistant", "<tool>calc 783+585</tool>"], ["tool", "1368"], ["assistant", "الجواب 1368."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}

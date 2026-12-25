@@ -1,235 +1,108 @@
 <mem>
 </mem>
-<user>remember that I like football
-<assistant><tool>remember likes=football</tool>
-<tool>تم حفظ: يحب football
-<assistant>Got it, I will remember that you like football.
-<end>
-<mem>
-الاسم: Mustafa
-يحب: التصوير
-</mem>
-<user>تتذكر شنو احب
-<assistant>تحب التصوير.
+<user>ما هي عاصمة الصين
+<assistant>عاصمة الصين هي بكين.
 <end>
 <mem>
 </mem>
-<user>ما هو المعالج
-<assistant>المعالج CPU هو عقل الحاسوب الذي ينفذ الأوامر.
-<end>
-<mem>
-</mem>
-<user>مساءك خير
-<assistant>مساء النور! انا نور، شنو اساعدك؟
-<end>
-<mem>
-الاسم: كاظم
-</mem>
-<user>شنو تتذكر عني
-<assistant>اسمك كاظم.
-<end>
-<mem>
-</mem>
-<user>تذكر: احب programming
-<assistant><tool>remember likes=programming</tool>
-<tool>تم حفظ: يحب programming
-<assistant>سجلت انك تحب programming.
-<end>
-<mem>
-</mem>
-<user>شلون تشتغل
-<assistant>اشتغل بنموذج Transformer صغير دربته من الصفر، واكدر استدعي ادوات مثل الحاسبة والذاكرة.
-<end>
-<mem>
-</mem>
-<user>شكرا الك
-<assistant>على الرحب والسعة!
-<end>
-<mem>
-</mem>
-<user>(14+14)*6-17 = ?
-<assistant><tool>calc (14+14)*6-17</tool>
-<tool>151
-<assistant>(14+14)*6-17 = 151
-<end>
-<mem>
-</mem>
-<user>شنو اسمك
-<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
-<end>
-<mem>
-</mem>
-<user>4^3 كم يساوي
-<assistant><tool>calc 4^3</tool>
-<tool>64
-<assistant>الناتج هو 64.
-<end>
-<mem>
-</mem>
-<user>ما هي عاصمة روسيا
-<assistant>عاصمة روسيا هي موسكو.
-<end>
-<mem>
-</mem>
-<user>شنو خدماتك
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>are you hermes
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-</mem>
-<user>باي
-<assistant>باي! راسلني باي وقت.
-<end>
-<mem>
-</mem>
-<user>how many continents are there
-<assistant>There are 7 continents in the world.
-<end>
-<mem>
-</mem>
-<user>what is 30+77 =
-<assistant><tool>calc 30+77</tool>
-<tool>107
-<assistant>That equals 107.
-<end>
-<mem>
-</mem>
-<user>ما تفهم
-<assistant>اني نموذج صغير، بس احاول اساعدك بصدق.
-<end>
-<mem>
-</mem>
-<user>شنو انت
-<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
-<end>
-<mem>
-</mem>
-<user>شنو تعرف عني
-<assistant>ما عندي معلومات محفوظة عنك بعد.
-<end>
-<mem>
-</mem>
-<user>احچيلي عن نفسك
+<user>عرفني عن نفسك
 <assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
 <end>
 <mem>
 </mem>
-<user>hi there
-<assistant>Hi! I am Noor, what can I do for you?
+<user>كم (5+6)*2-16
+<assistant><tool>calc (5+6)*2-16</tool>
+<tool>6
+<assistant>الناتج هو 6.
 <end>
 <mem>
 </mem>
-<user>احسب 7*8
-<assistant><tool>calc 7*8</tool>
-<tool>56
-<assistant>النتيجة: 56.
-<end>
-<mem>
-الاسم: Ahmed
-يحب: tea
-</mem>
-<user>تتذكر شنو احب
-<assistant>انت تحب tea.
+<user>اكلي التاريخ
+<assistant><tool>now date</tool>
+<tool>2024-11-11
+<assistant>اليوم تاريخه 2024-11-11.
 <end>
 <mem>
 </mem>
-<user>شلونك ذكي
-<assistant>شكرا! احاول اتعلم كل يوم.
+<user>شنو انت
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
 <end>
 <mem>
 </mem>
-<user>مساء الخير
+<user>you are smart
+<assistant>Thank you! I try to learn every day.
+<end>
+<mem>
+الاسم: سيف
+يحب: المانجو
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت سيف وتحب المانجو.
+<end>
+<mem>
+الاسم: فاطمة
+</mem>
+<user>امسح اسمي
+<assistant><tool>forget name</tool>
+<tool>تم مسح الاسم
+<assistant>تمام، نسيت اسمك.
+<end>
+<mem>
+</mem>
+<user>شنو يوم اليوم
+<assistant><tool>now day</tool>
+<tool>الثلاثاء
+<assistant>اليوم الثلاثاء.
+<end>
+<mem>
+</mem>
+<user>شنو خدماتك
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+يحب: الشاي العراقي
+</mem>
+<user>do you remember what I like
+<assistant>You like الشاي العراقي.
+<end>
+<mem>
+</mem>
+<user>احسب 6^3
+<assistant><tool>calc 6^3</tool>
+<tool>216
+<assistant>النتيجة: 216.
+<end>
+<mem>
+</mem>
+<user>what is ai
+<assistant>AI is the field of building programs that learn and solve tasks. I am a small example.
+<end>
+<mem>
+</mem>
+<user>كم يكون 79 ناقص 25
+<assistant><tool>calc 79-25</tool>
+<tool>54
+<assistant>79-25 يساوي 54.
+<end>
+<mem>
+</mem>
+<user>مساء النور
 <assistant>مساء النور! انا نور، شنو اساعدك؟
 <end>
 <mem>
 </mem>
-<user>شنو الذكاء الاصطناعي
-<assistant>الذكاء الاصطناعي هو مجال يخلي الحاسوب يتعلم ويساعد الناس. انا مثال صغير عليه.
+<user>ما هو نموذجك
+<assistant>نموذجي اسمه Noor-Small، Transformer صغير مبني بلغة بايثون.
 <end>
 <mem>
 </mem>
-<user>4^2 = ?
-<assistant><tool>calc 4^2</tool>
-<tool>16
-<assistant>The result is 16.
-<end>
-<mem>
-</mem>
-<user>الى اللقاء
-<assistant>باي! راسلني باي وقت.
-<end>
-<mem>
-</mem>
-<user>hi there
-<assistant>Hi! I am Noor, what can I do for you?
-<end>
-<mem>
-الاسم: Ali
-يحب: السباحة
-</mem>
-<user>who am I
-<assistant>Your name is Ali.
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
 <end>
 <mem>
 </mem>
 <user>مساءك خير
 <assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
-<end>
-<mem>
-</mem>
-<user>شنو خدماتك
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>good morning
-<assistant>Good morning! I am Noor, how can I help you today?
-<end>
-<mem>
-</mem>
-<user>مساءك خير
-<assistant>مساء النور! انا نور، شنو اساعدك؟
-<end>
-<mem>
-</mem>
-<user>thank you
-<assistant>You're welcome!
-<end>
-<mem>
-</mem>
-<user>شنو قدراتك
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>اني اسمي أمير
-<assistant><tool>remember name=أمير</tool>
-<tool>تم حفظ الاسم: أمير
-<assistant>تذكرت اسمك أمير.
-<end>
-<mem>
-</mem>
-<user>هلو
-<assistant>هلا بيك! انا نور، شلون اكدر اساعدك؟
-<end>
-<mem>
-</mem>
-<user>what is 2*16+6 =
-<assistant><tool>calc 2*16+6</tool>
-<tool>38
-<assistant>The result is 38.
-<end>
-<mem>
-الاسم: Ali
-</mem>
-<user>تذكر اني احب cats
-<assistant><tool>remember likes=cats</tool>
-<tool>تم حفظ: يحب cats
-<assistant>تذكرت! انت تحب cats.
 <end>
 <mem>
 </mem>
@@ -238,937 +111,59 @@
 <end>
 <mem>
 </mem>
-<user>وين عايش
-<assistant>انا برنامج شغال على جهازك، ما عندي مكان محدد.
+<user>باي
+<assistant>باي! راسلني باي وقت.
+<end>
+<mem>
+الاسم: Lina
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Lina.
 <end>
 <mem>
 </mem>
-<user>شنو بايثون
-<assistant>بايثون لغة برمجة مشهورة وسهلة التعلم.
+<user>شنو ناتج 108/18
+<assistant><tool>calc 108/18</tool>
+<tool>6
+<assistant>النتيجة: 6.
 <end>
 <mem>
 </mem>
-<user>شنو اكبر كوكب
-<assistant>أكبر كوكب في المجموعة الشمسية هو المشتري.
-<end>
-<mem>
-</mem>
-<user>ماذا تستطيع ان تفعل
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>are you hermes
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-يحب: مشاهدة الأفلام
-</mem>
-<user>remember my name is Khalid
-<assistant><tool>remember name=Khalid</tool>
-<tool>تم حفظ الاسم: Khalid
-<assistant>Nice to meet you, Khalid! I will remember your name.
-<end>
-<mem>
-</mem>
-<user>are you hermes
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-</mem>
-<user>شنو نتيجة 589+803
-<assistant><tool>calc 589+803</tool>
-<tool>1392
-<assistant>النتيجة: 1392.
-<end>
-<mem>
-</mem>
-<user>my name is Layla
-<assistant><tool>remember name=Layla</tool>
-<tool>تم حفظ الاسم: Layla
-<assistant>Got it, Layla. I will remember your name.
-<end>
-<mem>
-</mem>
-<user>ما هي عاصمة إيران
-<assistant>عاصمة إيران هي طهران.
-<end>
-<mem>
-</mem>
-<user>كيفك
-<assistant>الحمد لله بخير، شكرا! شنو تحتاج؟
-<end>
-<mem>
-</mem>
-<user>solve 44-31
-<assistant><tool>calc 44-31</tool>
-<tool>13
-<assistant>The result is 13.
-<end>
-<mem>
-</mem>
-<user>are you chatgpt
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-</mem>
-<user>هل انت هرمس
-<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
-<end>
-<mem>
-</mem>
-<user>كم يساوي 13-10
-<assistant><tool>calc 13-10</tool>
-<tool>3
-<assistant>الناتج هو 3.
-<end>
-<mem>
-</mem>
-<user>من صنعك
-<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
-<end>
-<mem>
-</mem>
-<user>كم الساعة وشنو التاريخ
-<assistant><tool>now datetime</tool>
-<tool>2026-11-11 03:17
-<assistant>الوقت والتاريخ الآن: 2026-11-11 03:17.
-<end>
-<mem>
-يحب: البرمجة
-</mem>
-<user>انسى اللي احبه
-<assistant><tool>forget likes</tool>
-<tool>تم مسح: يحب
-<assistant>تمام، نسيت شنو تحب.
-<end>
-<mem>
-يحب: الشاي
-</mem>
-<user>نادني سالم
-<assistant><tool>remember name=سالم</tool>
-<tool>تم حفظ الاسم: سالم
-<assistant>تذكرت اسمك سالم.
-<end>
-<mem>
-الاسم: سيف
-يحب: الآيس كريم
-</mem>
-<user>what do you know about me
-<assistant>Your name is سيف and you like الآيس كريم.
-<end>
-<mem>
-</mem>
-<user>كم 12*10+24
-<assistant><tool>calc 12*10+24</tool>
-<tool>144
-<assistant>12*10+24 يساوي 144.
-<end>
-<mem>
-</mem>
-<user>حل 66+51
-<assistant><tool>calc 66+51</tool>
-<tool>117
-<assistant>الناتج هو 117.
-<end>
-<mem>
-</mem>
-<user>you are smart
-<assistant>Thank you! I try to learn every day.
-<end>
-<mem>
-</mem>
-<user>bye
-<assistant>See you!
-<end>
-<mem>
-</mem>
-<user>I like السفر
+<user>تذكر اني احب السفر
 <assistant><tool>remember likes=السفر</tool>
 <tool>تم حفظ: يحب السفر
-<assistant>تمام، تذكرت انك تحب السفر.
+<assistant>تذكرت! انت تحب السفر.
 <end>
 <mem>
 </mem>
-<user>4^3 كم يساوي
-<assistant><tool>calc 4^3</tool>
-<tool>64
-<assistant>4^3 = 64
-<end>
-<mem>
-</mem>
-<user>compute 23*7
-<assistant><tool>calc 23*7</tool>
-<tool>161
-<assistant>23*7 = 161
-<end>
-<mem>
-</mem>
-<user>كم يساوي 17*4
-<assistant><tool>calc 17*4</tool>
-<tool>68
-<assistant>الناتج هو 68.
-<end>
-<mem>
-</mem>
-<user>what is 139-81 =
-<assistant><tool>calc 139-81</tool>
-<tool>58
-<assistant>That equals 58.
-<end>
-<mem>
-</mem>
-<user>كم الوقت الان
-<assistant><tool>now time</tool>
-<tool>23:12
-<assistant>الساعة الآن 23:12.
-<end>
-<mem>
-</mem>
-<user>اي يوم اليوم
-<assistant><tool>now day</tool>
-<tool>الثلاثاء
-<assistant>اليوم الثلاثاء.
-<end>
-<mem>
-الاسم: مهدي
-</mem>
-<user>remember that I like المانجو
-<assistant><tool>remember likes=المانجو</tool>
-<tool>تم حفظ: يحب المانجو
-<assistant>تذكرت! انت تحب المانجو.
-<end>
-<mem>
-</mem>
-<user>كم يساوي (10+17)*6
-<assistant><tool>calc (10+17)*6</tool>
-<tool>162
-<assistant>الناتج هو 162.
-<end>
-<mem>
-</mem>
-<user>احسب (7+2)*2
-<assistant><tool>calc (7+2)*2</tool>
-<tool>18
-<assistant>الجواب 18.
-<end>
-<mem>
-</mem>
-<user>what is 138-48
-<assistant><tool>calc 138-48</tool>
-<tool>90
-<assistant>The result is 90.
-<end>
-<mem>
-</mem>
-<user>شنو ناتج 14+50
-<assistant><tool>calc 14+50</tool>
-<tool>64
-<assistant>النتيجة: 64.
-<end>
-<mem>
-</mem>
-<user>I like tea
-<assistant><tool>remember likes=tea</tool>
-<tool>تم حفظ: يحب tea
-<assistant>Noted! You like tea.
-<end>
-<mem>
-</mem>
-<user>ما هي عاصمة الولايات المتحدة
-<assistant>عاصمة الولايات المتحدة هي واشنطن.
-<end>
-<mem>
-</mem>
-<user>how many continents are there
-<assistant>There are 7 continents in the world.
-<end>
-<mem>
-</mem>
-<user>who trained you
-<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
-<end>
-<mem>
-</mem>
-<user>24+73 كم يساوي
-<assistant><tool>calc 24+73</tool>
-<tool>97
-<assistant>24+73 يساوي 97.
-<end>
-<mem>
-</mem>
-<user>what is a transformer
-<assistant>A Transformer is a neural network architecture based on attention, and my model is one.
-<end>
-<mem>
-</mem>
-<user>شكرا
-<assistant>لا شكر على واجب.
-<end>
-<mem>
-</mem>
-<user>what model are you
-<assistant>My model is Noor-Small, a tiny transformer written in Python with NumPy.
-<end>
-<mem>
-</mem>
-<user>كم يكون 26 زائد 87
-<assistant><tool>calc 26+87</tool>
-<tool>113
-<assistant>الجواب 113.
-<end>
-<mem>
-</mem>
-<user>عرفني عليك
-<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
-<end>
-<mem>
-</mem>
-<user>compute 74+36
-<assistant><tool>calc 74+36</tool>
-<tool>110
-<assistant>The result is 110.
-<end>
-<mem>
-</mem>
-<user>remember that my name is محمد
-<assistant><tool>remember name=محمد</tool>
-<tool>تم حفظ الاسم: محمد
-<assistant>تمام، اسمك محمد، راح اتذكره.
-<end>
-<mem>
-</mem>
-<user>مساء النور
-<assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
-<end>
-<mem>
-</mem>
-<user>احسبلي 82+79
-<assistant><tool>calc 82+79</tool>
-<tool>161
-<assistant>82+79 يساوي 161.
-<end>
-<mem>
-</mem>
-<user>ماذا تستطيع ان تفعل
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>371+464 كم يساوي
-<assistant><tool>calc 371+464</tool>
-<tool>835
-<assistant>النتيجة: 835.
-<end>
-<mem>
-</mem>
-<user>اكتب قصيدة
-<assistant>ما اكدر اكتب قصيدة حلوة، نموذجي صغير، بس اكدر اساعدك بالحساب والذاكرة.
-<end>
-<mem>
-</mem>
-<user>كم يوم بالسنة
-<assistant>عدد أيام السنة 365 يوماً.
-<end>
-<mem>
-الاسم: رضا
-</mem>
-<user>what do you remember about me
-<assistant>I know your name is رضا.
-<end>
-<mem>
-الاسم: آية
-</mem>
-<user>تذكر: احب القهوة العربية
-<assistant><tool>remember likes=القهوة العربية</tool>
-<tool>تم حفظ: يحب القهوة العربية
-<assistant>سجلت انك تحب القهوة العربية.
-<end>
-<mem>
-</mem>
-<user>عرفنا بنفسك
+<user>احچيلي عن نفسك
 <assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
 <end>
 <mem>
 </mem>
-<user>calculate 55+50
-<assistant><tool>calc 55+50</tool>
-<tool>105
-<assistant>That equals 105.
-<end>
-<mem>
-</mem>
-<user>شنو عملة العراق
-<assistant>عملة العراق هي الدينار العراقي.
-<end>
-<mem>
-</mem>
-<user>tell me about yourself
-<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
-<end>
-<mem>
-</mem>
-<user>تذكر: احب tea
-<assistant><tool>remember likes=tea</tool>
-<tool>تم حفظ: يحب tea
-<assistant>سجلت انك تحب tea.
-<end>
-<mem>
-</mem>
-<user>كم شهر بالسنة
-<assistant>عدد أشهر السنة 12 شهراً.
-<end>
-<mem>
-</mem>
-<user>compute 9^3
-<assistant><tool>calc 9^3</tool>
-<tool>729
-<assistant>That equals 729.
-<end>
-<mem>
-</mem>
-<user>شنو الوقت
-<assistant><tool>now time</tool>
-<tool>03:58
-<assistant>الوقت الآن 03:58.
-<end>
-<mem>
-</mem>
-<user>شسمك
-<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
-<end>
-<mem>
-</mem>
-<user>what is today's date
-<assistant><tool>now date</tool>
-<tool>2024-06-07
-<assistant>Today's date is 2024-06-07.
-<end>
-<mem>
-</mem>
-<user>شنو عاصمة مصر
-<assistant>عاصمة مصر هي القاهرة.
-<end>
-<mem>
-</mem>
-<user>who trained you
-<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
-<end>
-<mem>
-الاسم: كرار
-</mem>
-<user>do you remember my name
-<assistant>Your name is كرار.
-<end>
-<mem>
-</mem>
-<user>كم يساوي 54-30
-<assistant><tool>calc 54-30</tool>
-<tool>24
-<assistant>54-30 = 24
-<end>
-<mem>
-</mem>
-<user>are you okay
-<assistant>I am fine, thanks! How about you?
-<end>
-<mem>
-</mem>
-<user>ما هي عاصمة اليابان
-<assistant>عاصمة اليابان هي طوكيو.
-<end>
-<mem>
-</mem>
-<user>are you hermes
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-</mem>
-<user>bye
-<assistant>Goodbye! Talk to you later.
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
 <end>
 <mem>
 الاسم: جعفر
-يحب: السفر
-</mem>
-<user>forget what I like
-<assistant><tool>forget likes</tool>
-<tool>تم مسح: يحب
-<assistant>Okay, I forgot what you like.
-<end>
-<mem>
-</mem>
-<user>شنو ناتج 161 ناقص 112
-<assistant><tool>calc 161-112</tool>
-<tool>49
-<assistant>الجواب 49.
-<end>
-<mem>
-</mem>
-<user>who trained you
-<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
-<end>
-<mem>
-</mem>
-<user>شنو تاريخ اليوم
-<assistant><tool>now date</tool>
-<tool>2024-04-10
-<assistant>اليوم تاريخه 2024-04-10.
-<end>
-<mem>
-</mem>
-<user>solve 6^2
-<assistant><tool>calc 6^2</tool>
-<tool>36
-<assistant>6^2 = 36
-<end>
-<mem>
-</mem>
-<user>شنو تعرف تسوي
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>compute 14+90
-<assistant><tool>calc 14+90</tool>
-<tool>104
-<assistant>The answer is 104.
-<end>
-<mem>
-</mem>
-<user>compute 48+76
-<assistant><tool>calc 48+76</tool>
-<tool>124
-<assistant>48+76 = 124
-<end>
-<mem>
-</mem>
-<user>what is today's date
-<assistant><tool>now date</tool>
-<tool>2026-02-04
-<assistant>Today's date is 2026-02-04.
-<end>
-<mem>
-</mem>
-<user>26+85 = ?
-<assistant><tool>calc 26+85</tool>
-<tool>111
-<assistant>That equals 111.
-<end>
-<mem>
-</mem>
-<user>صباحك خير
-<assistant>صباح النور! انا نور، شنو تحتاج اليوم؟
-<end>
-<mem>
-</mem>
-<user>I like القهوة
-<assistant><tool>remember likes=القهوة</tool>
-<tool>تم حفظ: يحب القهوة
-<assistant>تذكرت! انت تحب القهوة.
-<end>
-<mem>
-الاسم: يوسف
-يحب: الشطرنج
-</mem>
-<user>forget my name
-<assistant><tool>forget name</tool>
-<tool>تم مسح الاسم
-<assistant>Okay, I forgot your name.
-<end>
-<mem>
-</mem>
-<user>شنو قدراتك
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>who are you
-<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
-<end>
-<mem>
-</mem>
-<user>good morning
-<assistant>Good evening! How can I help?
-<end>
-<mem>
-</mem>
-<user>good morning
-<assistant>Good evening! How can I help?
-<end>
-<mem>
-</mem>
-<user>شنو قدراتك
-<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
-<end>
-<mem>
-</mem>
-<user>انت شنو
-<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
-<end>
-<mem>
-يحب: المانجو
-</mem>
-<user>انسى اللي احبه
-<assistant><tool>forget likes</tool>
-<tool>تم مسح: يحب
-<assistant>تمام، نسيت شنو تحب.
-<end>
-<mem>
-</mem>
-<user>كم يوم بالاسبوع
-<assistant>عدد أيام الأسبوع 7 أيام.
-<end>
-<mem>
-</mem>
-<user>شنو RAM
-<assistant>RAM هي الذاكرة المؤقتة التي يستخدمها الحاسوب للعمل.
-<end>
-<mem>
-الاسم: مريم
-</mem>
-<user>delete my name
-<assistant><tool>forget name</tool>
-<tool>تم مسح الاسم
-<assistant>I deleted your name from memory.
-<end>
-<mem>
-</mem>
-<user>what is the capital of Iraq
-<assistant>The capital of Iraq is Baghdad.
-<end>
-<mem>
-</mem>
-<user>compute 7^4
-<assistant><tool>calc 7^4</tool>
-<tool>2401
-<assistant>The result is 2401.
-<end>
-<mem>
-</mem>
-<user>هلو شلونك
-<assistant>انا بخير شكرا لسؤالك! وانت شلونك؟
-<end>
-<mem>
-</mem>
-<user>صباحك خير
-<assistant>صباح النور! انا نور، شنو تحتاج اليوم؟
-<end>
-<mem>
-الاسم: شهد
-يحب: القطط
+يحب: الفواكه
 </mem>
 <user>امسح الذاكرة
 <assistant><tool>forget all</tool>
 <tool>تم مسح كل الذاكرة
-<assistant>تمام، مسحت كل الذاكرة.
+<assistant>انمسحت كل المعلومات المحفوظة.
 <end>
 <mem>
 </mem>
-<user>كم عدد سكان العالم
-<assistant>عدد سكان العالم حوالي 8 مليارات نسمة.
+<user>تسلم
+<assistant>على الرحب والسعة!
 <end>
 <mem>
 </mem>
-<user>شنو اسمي
-<assistant>ما اعرف اسمك بعد، كدر تكلي؟
-<end>
-<mem>
-</mem>
-<user>شنو عاصمة ايطاليا
-<assistant>عاصمة إيطاليا هي روما.
-<end>
-<mem>
-</mem>
-<user>who is the president of america
-<assistant>I don't have confirmed information about that.
-<end>
-<mem>
-</mem>
-<user>تكدر تحچي عراقي
-<assistant>اي والله اكدر، تفضل اسألني.
-<end>
-<mem>
-</mem>
-<user>مساء النور
-<assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
-<end>
-<mem>
-</mem>
-<user>what is HTML
-<assistant>HTML is a markup language used to build web pages.
-<end>
-<mem>
-</mem>
-<user>كم يساوي 617 زائد 865
-<assistant><tool>calc 617+865</tool>
-<tool>1482
-<assistant>617+865 = 1482
-<end>
-<mem>
-</mem>
-<user>انت ChatGPT؟
-<assistant>اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.
-<end>
-<mem>
-</mem>
-<user>do you eat
-<assistant>I am a program, I don't eat or drink.
-<end>
-<mem>
-</mem>
-<user>what can you do
-<assistant>I can calculate math, remember facts about you in memory, tell you the time and date, and chat.
-<end>
-<mem>
-</mem>
-<user>شنو ناتج 14+5*20
-<assistant><tool>calc 14+5*20</tool>
-<tool>114
-<assistant>14+5*20 يساوي 114.
-<end>
-<mem>
-</mem>
-<user>are you gpt
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-</mem>
-<user>شنو ناتج 11*22
-<assistant><tool>calc 11*22</tool>
-<tool>242
-<assistant>11*22 يساوي 242.
-<end>
-<mem>
-</mem>
-<user>الوقت كم
-<assistant><tool>now time</tool>
-<tool>11:50
-<assistant>الساعة الآن 11:50.
-<end>
-<mem>
-</mem>
-<user>احسب 80 ضرب 8
-<assistant><tool>calc 80*8</tool>
-<tool>640
-<assistant>الناتج هو 640.
-<end>
-<mem>
-</mem>
-<user>شكد الساعة
-<assistant><tool>now time</tool>
-<tool>06:16
-<assistant>الساعة 06:16.
-<end>
-<mem>
-</mem>
-<user>شنو تاريخ اليوم
-<assistant><tool>now date</tool>
-<tool>2026-12-18
-<assistant>اليوم تاريخه 2026-12-18.
-<end>
-<mem>
-</mem>
-<user>شنو الطقس اليوم
-<assistant>ما عندي معلومات مؤكدة عن هذا السؤال.
-<end>
-<mem>
-</mem>
-<user>شنو عاصمة سوريا
-<assistant>عاصمة سوريا هي دمشق.
-<end>
-<mem>
-</mem>
-<user>هل انت مثل هرمس
-<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
-<end>
-<mem>
-</mem>
-<user>من صنعك
-<assistant>انا نور، وكيل ذكاء اصطناعي عراقي مبني من الصفر. نموذجي صغير بس حقيقي: يحسب، يتذكر، ويتحچى معاك.
-<end>
-<mem>
-</mem>
-<user>احسبلي 472 زائد 13
-<assistant><tool>calc 472+13</tool>
-<tool>485
-<assistant>الجواب 485.
-<end>
-<mem>
-الاسم: مصطفى
-يحب: chocolate
-</mem>
-<user>ما اسمي
-<assistant>اسمك مصطفى.
-<end>
-<mem>
-</mem>
-<user>كم يساوي 973 زائد 988
-<assistant><tool>calc 973+988</tool>
-<tool>1961
-<assistant>الناتج هو 1961.
-<end>
-<mem>
-</mem>
-<user>my name is مصطفى
-<assistant><tool>remember name=مصطفى</tool>
-<tool>تم حفظ الاسم: مصطفى
-<assistant>سجلت اسمك مصطفى.
-<end>
-<mem>
-الاسم: سيف
-</mem>
-<user>remember I like football
-<assistant><tool>remember likes=football</tool>
-<tool>تم حفظ: يحب football
-<assistant>Noted! You like football.
-<end>
-<mem>
-</mem>
-<user>شنو التاريخ والوقت
-<assistant><tool>now datetime</tool>
-<tool>2024-07-20 08:38
-<assistant>التاريخ والوقت: 2024-07-20 08:38.
-<end>
-<mem>
-</mem>
-<user>انت هرمس؟
-<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
-<end>
-<mem>
-</mem>
-<user>ما هي عاصمة روسيا
-<assistant>عاصمة روسيا هي موسكو.
-<end>
-<mem>
-</mem>
-<user>عرفني عليك
-<assistant>انا نور، وكيل ذكاء اصطناعي عراقي مبني من الصفر. نموذجي صغير بس حقيقي: يحسب، يتذكر، ويتحچى معاك.
-<end>
-<mem>
-</mem>
-<user>are you gpt
-<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
-<end>
-<mem>
-الاسم: مريم
-</mem>
-<user>remember that I like المطر
-<assistant><tool>remember likes=المطر</tool>
-<tool>تم حفظ: يحب المطر
-<assistant>تمام، تذكرت انك تحب المطر.
-<end>
-<mem>
-</mem>
-<user>كم 31-1
-<assistant><tool>calc 31-1</tool>
-<tool>30
-<assistant>النتيجة: 30.
-<end>
-<mem>
-</mem>
-<user>what are you
-<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
-<end>
-<mem>
-</mem>
-<user>hi
-<assistant>Hello! I am Noor, how can I help you?
-<end>
-<mem>
-</mem>
-<user>شنو اشهر اكل عراقي
-<assistant>من أشهر الأكلات العراقية المسكوف والقوزي والكباب.
-<end>
-<mem>
-الاسم: عباس
-</mem>
-<user>what do you know about me
-<assistant>I know your name is عباس.
-<end>
-<mem>
-</mem>
-<user>مساء النور
-<assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
-<end>
-<mem>
-</mem>
-<user>احسب 520 زائد 532
-<assistant><tool>calc 520+532</tool>
-<tool>1052
-<assistant>الجواب 1052.
-<end>
-<mem>
-يحب: الشاي العراقي
-</mem>
-<user>remember my name is سارة
-<assistant><tool>remember name=سارة</tool>
-<tool>تم حفظ الاسم: سارة
-<assistant>تذكرت اسمك سارة.
-<end>
-<mem>
-الاسم: Salma
-يحب: القراءة
-</mem>
-<user>delete my name
-<assistant><tool>forget name</tool>
-<tool>تم مسح الاسم
-<assistant>Okay, I forgot your name.
-<end>
-<mem>
-يحب: القهوة العربية
-</mem>
-<user>forget what I like
-<assistant><tool>forget likes</tool>
-<tool>تم مسح: يحب
-<assistant>Okay, I forgot what you like.
-<end>
-<mem>
-</mem>
-<user>شكد يساوي 90-58
-<assistant><tool>calc 90-58</tool>
-<tool>32
-<assistant>الناتج هو 32.
-<end>
-<mem>
-</mem>
-<user>هلو
-<assistant>مرحبا! انا نور، تفضل شنو تحتاج؟
-<end>
-<mem>
-</mem>
-<user>منو انت
-<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
-<end>
-<mem>
-</mem>
-<user>who made you
-<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
-<end>
-<mem>
-</mem>
-<user>شنو اكبر كوكب
-<assistant>أكبر كوكب في المجموعة الشمسية هو المشتري.
-<end>
-<mem>
-يحب: الشاي
-</mem>
-<user>اني اسمي Lina
-<assistant><tool>remember name=Lina</tool>
-<tool>تم حفظ الاسم: Lina
-<assistant>تمام، اسمك Lina، راح اتذكره.
-<end>
-<mem>
-</mem>
-<user>نكتة
-<assistant>واحد سأل صاحبه: شنو اسرع شي بالدنيا؟ قال: الكذب، لانك تلحق تگولها قبل لا تفكر بيها!
-<end>
-<mem>
-</mem>
-<user>حل 357+668
-<assistant><tool>calc 357+668</tool>
-<tool>1025
-<assistant>357+668 = 1025
+<user>حل 65 قسمة على 10
+<assistant><tool>calc 65/10</tool>
+<tool>6.5
+<assistant>الناتج هو 6.5.
 <end>
 <mem>
 </mem>
@@ -1179,188 +174,1113 @@
 <end>
 <mem>
 </mem>
-<user>شكرا جزيلا
-<assistant>على الرحب والسعة!
+<user>هل انت مثل هرمس
+<assistant>اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.
+<end>
+<mem>
+الاسم: زهراء
+يحب: المطر
+</mem>
+<user>شنو تعرف عني
+<assistant>اعرف ان اسمك زهراء وانك تحب المطر.
 <end>
 <mem>
 </mem>
-<user>برافو
-<assistant>شكرا! هذا لطف منك.
-<end>
-<mem>
-يحب: الرسم
-</mem>
-<user>شنو الشي اللي احبه
-<assistant>انت تحب الرسم.
+<user>اسمي Salma
+<assistant><tool>remember name=Salma</tool>
+<tool>تم حفظ الاسم: Salma
+<assistant>تذكرت اسمك Salma.
 <end>
 <mem>
 </mem>
-<user>tell me about yourself
+<user>ما تفهم
+<assistant>ممكن اغلط، بس احاول اتعلم من غلطي.
+<end>
+<mem>
+</mem>
+<user>من انت
+<assistant>انا نور، وكيل ذكاء اصطناعي عراقي مبني من الصفر. نموذجي صغير بس حقيقي: يحسب، يتذكر، ويتحچى معاك.
+<end>
+<mem>
+</mem>
+<user>عرفني عليك
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>thanks
+<assistant>Any time! I am here to help.
+<end>
+<mem>
+</mem>
+<user>كم يساوي 686 زائد 964
+<assistant><tool>calc 686+964</tool>
+<tool>1650
+<assistant>النتيجة: 1650.
+<end>
+<mem>
+</mem>
+<user>حل 779 زائد 81
+<assistant><tool>calc 779+81</tool>
+<tool>860
+<assistant>779+81 = 860
+<end>
+<mem>
+</mem>
+<user>شكد يساوي 11/5
+<assistant><tool>calc 11/5</tool>
+<tool>2.2
+<assistant>الناتج هو 2.2.
+<end>
+<mem>
+</mem>
+<user>شنو التعلم العميق
+<assistant>التعلم العميق فرع من الذكاء الاصطناعي يستخدم الشبكات العصبية.
+<end>
+<mem>
+يحب: الشاي
+</mem>
+<user>my name is Mustafa
+<assistant><tool>remember name=Mustafa</tool>
+<tool>تم حفظ الاسم: Mustafa
+<assistant>Got it, Mustafa. I will remember your name.
+<end>
+<mem>
+</mem>
+<user>hello there
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+الاسم: سجاد
+</mem>
+<user>ما اسمي
+<assistant>طبعا، اسمك سجاد.
+<end>
+<mem>
+</mem>
+<user>what are you
 <assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
 <end>
 <mem>
 </mem>
-<user>ما هي عاصمة إسبانيا
-<assistant>عاصمة إسبانيا هي مدريد.
+<user>what is the date and time
+<assistant><tool>now datetime</tool>
+<tool>2025-06-27 11:00
+<assistant>التاريخ والوقت: 2025-06-27 11:00.
 <end>
 <mem>
 </mem>
-<user>what is the time
-<assistant><tool>now time</tool>
-<tool>19:58
-<assistant>The time is 19:58.
-<end>
-<mem>
-</mem>
-<user>انت شنو
+<user>شسمك
 <assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
 <end>
 <mem>
 </mem>
-<user>what is the time
-<assistant><tool>now time</tool>
-<tool>21:49
-<assistant>The time is 21:49.
+<user>what is ai
+<assistant>AI is the field of building programs that learn and solve tasks. I am a small example.
+<end>
+<mem>
+الاسم: Khalid
+</mem>
+<user>who am I
+<assistant>Your name is Khalid.
 <end>
 <mem>
 </mem>
-<user>كم يساوي 80 زائد 52
-<assistant><tool>calc 80+52</tool>
-<tool>132
-<assistant>80+52 يساوي 132.
+<user>شنو نتيجة 117-59
+<assistant><tool>calc 117-59</tool>
+<tool>58
+<assistant>117-59 = 58
+<end>
+<mem>
+يحب: الشاي
+</mem>
+<user>شنو اني احب
+<assistant>تحب الشاي.
 <end>
 <mem>
 </mem>
-<user>what is your name
+<user>اي لغة احلى
+<assistant>كل اللغات جميلة، بس انا اتكلم عربي وانكليزي.
+<end>
+<mem>
+الاسم: غدير
+يحب: البطيخ
+</mem>
+<user>what is my name
+<assistant>Your name is غدير.
+<end>
+<mem>
+الاسم: Sara
+</mem>
+<user>delete my name
+<assistant><tool>forget name</tool>
+<tool>تم مسح الاسم
+<assistant>I deleted your name from memory.
+<end>
+<mem>
+الاسم: عبدالله
+</mem>
+<user>تعرفني
+<assistant>اسمك عبدالله.
+<end>
+<mem>
+</mem>
+<user>are you like hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 152 ناقص 119
+<assistant><tool>calc 152-119</tool>
+<tool>33
+<assistant>الناتج هو 33.
+<end>
+<mem>
+</mem>
+<user>who are you
 <assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
 <end>
 <mem>
 </mem>
-<user>who discovered gravity
-<assistant>Gravity was discovered by Isaac Newton.
+<user>احسب 75/15
+<assistant><tool>calc 75/15</tool>
+<tool>5
+<assistant>الجواب 5.
+<end>
+<mem>
+الاسم: عبدالله
+يحب: الحلويات
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اسمك عبدالله، وتحب الحلويات.
 <end>
 <mem>
 </mem>
-<user>كم يساوي (16+7)*8-8
-<assistant><tool>calc (16+7)*8-8</tool>
-<tool>176
-<assistant>الجواب 176.
+<user>how much is 177-168
+<assistant><tool>calc 177-168</tool>
+<tool>9
+<assistant>177-168 = 9
 <end>
 <mem>
 </mem>
-<user>شنو ناتج 272 قسمة على 17
-<assistant><tool>calc 272/17</tool>
-<tool>16
-<assistant>272/17 = 16
+<user>نادني Adam
+<assistant><tool>remember name=Adam</tool>
+<tool>تم حفظ الاسم: Adam
+<assistant>تذكرت اسمك Adam.
 <end>
 <mem>
 </mem>
-<user>شكد يساوي 735+562
-<assistant><tool>calc 735+562</tool>
-<tool>1297
-<assistant>735+562 = 1297
-<end>
-<mem>
-</mem>
-<user>تتذكر اسمي
+<user>ما اسمي
 <assistant>ما اعرف اسمك بعد، كدر تكلي؟
 <end>
 <mem>
 </mem>
-<user>شنو الكوكب الاحمر
-<assistant>الكوكب الأحمر هو المريخ.
+<user>شنو تاريخ اليوم
+<assistant><tool>now date</tool>
+<tool>2026-02-04
+<assistant>اليوم تاريخه 2026-02-04.
+<end>
+<mem>
+الاسم: رضا
+</mem>
+<user>انا احب الرسم
+<assistant><tool>remember likes=الرسم</tool>
+<tool>تم حفظ: يحب الرسم
+<assistant>سجلت انك تحب الرسم.
 <end>
 <mem>
 </mem>
-<user>شنو انت
-<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<user>كم يساوي 100 قسمة على 5
+<assistant><tool>calc 100/5</tool>
+<tool>20
+<assistant>الناتج هو 20.
 <end>
 <mem>
 </mem>
-<user>تسلم
-<assistant>لا شكر على واجب.
+<user>مساء النور
+<assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
 <end>
 <mem>
 </mem>
-<user>انت هرمس؟
+<user>شكد يساوي (15+17)*8
+<assistant><tool>calc (15+17)*8</tool>
+<tool>256
+<assistant>الجواب 256.
+<end>
+<mem>
+</mem>
+<user>شكد الساعة
+<assistant><tool>now time</tool>
+<tool>21:42
+<assistant>الساعة الآن 21:42.
+<end>
+<mem>
+</mem>
+<user>الى اللقاء
+<assistant>الى اللقاء!
+<end>
+<mem>
+</mem>
+<user>شكرا الك
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+يحب: القطط
+</mem>
+<user>remember that my name is أمير
+<assistant><tool>remember name=أمير</tool>
+<tool>تم حفظ الاسم: أمير
+<assistant>تذكرت اسمك أمير.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي آية
+<assistant><tool>remember name=آية</tool>
+<tool>تم حفظ الاسم: آية
+<assistant>تذكرت اسمك آية.
+<end>
+<mem>
+</mem>
+<user>شتحچي تسوي
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+</mem>
+<user>what is deep learning
+<assistant>Deep learning is a branch of AI that uses neural networks.
+<end>
+<mem>
+يحب: الفواكه
+</mem>
+<user>شنو الشي اللي احبه
+<assistant>تحب الفواكه.
+<end>
+<mem>
+الاسم: نور
+يحب: travel
+</mem>
+<user>تتذكر اسمي
+<assistant>طبعا، اسمك نور.
+<end>
+<mem>
+</mem>
+<user>how are you doing
+<assistant>I am fine, thanks! How can I help you?
+<end>
+<mem>
+</mem>
+<user>ما هو أكبر كوكب
+<assistant>أكبر كوكب في المجموعة الشمسية هو المشتري.
+<end>
+<mem>
+</mem>
+<user>remember that I like الآيس كريم
+<assistant><tool>remember likes=الآيس كريم</tool>
+<tool>تم حفظ: يحب الآيس كريم
+<assistant>تمام، تذكرت انك تحب الآيس كريم.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 742+156
+<assistant><tool>calc 742+156</tool>
+<tool>898
+<assistant>الجواب 898.
+<end>
+<mem>
+</mem>
+<user>شنو عاصمة العراق
+<assistant>بغداد عاصمة العراق وتقع على نهر دجلة.
+<end>
+<mem>
+</mem>
+<user>calculate (16+9)*6
+<assistant><tool>calc (16+9)*6</tool>
+<tool>150
+<assistant>That equals 150.
+<end>
+<mem>
+</mem>
+<user>what do you know about me
+<assistant>I don't have any saved information about you yet.
+<end>
+<mem>
+</mem>
+<user>75*5 = ?
+<assistant><tool>calc 75*5</tool>
+<tool>375
+<assistant>The answer is 375.
+<end>
+<mem>
+</mem>
+<user>ما هو أطول نهر في العالم
+<assistant>أطول نهر في العالم هو النيل.
+<end>
+<mem>
+</mem>
+<user>كم يكون 285 قسمة على 15
+<assistant><tool>calc 285/15</tool>
+<tool>19
+<assistant>285/15 يساوي 19.
+<end>
+<mem>
+</mem>
+<user>تذكر اني احب كرة القدم
+<assistant><tool>remember likes=كرة القدم</tool>
+<tool>تم حفظ: يحب كرة القدم
+<assistant>تمام، تذكرت انك تحب كرة القدم.
+<end>
+<mem>
+</mem>
+<user>شنو نتيجة 105/15
+<assistant><tool>calc 105/15</tool>
+<tool>7
+<assistant>النتيجة: 7.
+<end>
+<mem>
+</mem>
+<user>what is (10+19)*4
+<assistant><tool>calc (10+19)*4</tool>
+<tool>116
+<assistant>(10+19)*4 = 116
+<end>
+<mem>
+يحب: travel
+</mem>
+<user>تتذكر شنو احب
+<assistant>انت تحب travel.
+<end>
+<mem>
+</mem>
+<user>تذكر اسمي رنا
+<assistant><tool>remember name=رنا</tool>
+<tool>تم حفظ الاسم: رنا
+<assistant>تمام، اسمك رنا، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>انا احب المطر
+<assistant><tool>remember likes=المطر</tool>
+<tool>تم حفظ: يحب المطر
+<assistant>تذكرت! انت تحب المطر.
+<end>
+<mem>
+الاسم: سارة
+يحب: الآيس كريم
+</mem>
+<user>تعرفني
+<assistant>انت سارة.
+<end>
+<mem>
+</mem>
+<user>كم 721 زائد 763
+<assistant><tool>calc 721+763</tool>
+<tool>1484
+<assistant>الناتج هو 1484.
+<end>
+<mem>
+</mem>
+<user>شلون تدربت
+<assistant>تدربت على نصوص محادثة جربتها بنفسي، وباستخدام numpy فقط بدون مكتبات تعلم جاهزة.
+<end>
+<mem>
+</mem>
+<user>شنو تكدر تسوي
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+</mem>
+<user>thanks
+<assistant>You're welcome!
+<end>
+<mem>
+</mem>
+<user>الوقت كم
+<assistant><tool>now time</tool>
+<tool>08:31
+<assistant>الساعة الآن 08:31.
+<end>
+<mem>
+</mem>
+<user>what is my name
+<assistant>I don't know your name yet. What is it?
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي ليلى
+<assistant><tool>remember name=ليلى</tool>
+<tool>تم حفظ الاسم: ليلى
+<assistant>تذكرت اسمك ليلى.
+<end>
+<mem>
+</mem>
+<user>انت ChatGPT؟
+<assistant>اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.
+<end>
+<mem>
+</mem>
+<user>شنو HTTP
+<assistant>HTTP هو البروتوكول الذي تستخدمه المواقع لنقل البيانات.
+<end>
+<mem>
+</mem>
+<user>what is 199-193 =
+<assistant><tool>calc 199-193</tool>
+<tool>6
+<assistant>The result is 6.
+<end>
+<mem>
+</mem>
+<user>تحچي عراقي
+<assistant>اكدر! شلونك عيني، شنو تحتاج اليوم؟
+<end>
+<mem>
+</mem>
+<user>احسب 26*15
+<assistant><tool>calc 26*15</tool>
+<tool>390
+<assistant>الناتج هو 390.
+<end>
+<mem>
+</mem>
+<user>what date is it
+<assistant><tool>now date</tool>
+<tool>2024-07-06
+<assistant>Today's date is 2024-07-06.
+<end>
+<mem>
+</mem>
+<user>ما هو تاريخ اليوم
+<assistant><tool>now date</tool>
+<tool>2025-05-20
+<assistant>التاريخ: 2025-05-20.
+<end>
+<mem>
+</mem>
+<user>شنو نتيجة 52/4
+<assistant><tool>calc 52/4</tool>
+<tool>13
+<assistant>الناتج هو 13.
+<end>
+<mem>
+</mem>
+<user>what is the date and time
+<assistant><tool>now datetime</tool>
+<tool>2026-08-06 19:05
+<assistant>التاريخ والوقت: 2026-08-06 19:05.
+<end>
+<mem>
+</mem>
+<user>تعرفني
+<assistant>ما اعرف شي عنك بعد، كدر تكلي شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>remember that I like الحلويات
+<assistant><tool>remember likes=الحلويات</tool>
+<tool>تم حفظ: يحب الحلويات
+<assistant>تمام، تذكرت انك تحب الحلويات.
+<end>
+<mem>
+الاسم: رنا
+</mem>
+<user>منو انا
+<assistant>اسمك رنا.
+<end>
+<mem>
+الاسم: مريم
+</mem>
+<user>who am I
+<assistant>I remember, your name is مريم.
+<end>
+<mem>
+الاسم: رضا
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك رضا.
+<end>
+<mem>
+</mem>
+<user>شتحچي تسوي
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+الاسم: رقية
+يحب: coffee
+</mem>
+<user>شنو معلوماتك عني
+<assistant>انت رقية وتحب coffee.
+<end>
+<mem>
+</mem>
+<user>كم الساعة وشنو التاريخ
+<assistant><tool>now datetime</tool>
+<tool>2024-03-12 15:56
+<assistant>الوقت والتاريخ الآن: 2024-03-12 15:56.
+<end>
+<mem>
+الاسم: Salma
+يحب: العصير
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك Salma وانك تحب العصير.
+<end>
+<mem>
+</mem>
+<user>شنو نتيجة 20+11*12
+<assistant><tool>calc 20+11*12</tool>
+<tool>152
+<assistant>الناتج هو 152.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 64 ضرب 8
+<assistant><tool>calc 64*8</tool>
+<tool>512
+<assistant>64*8 يساوي 512.
+<end>
+<mem>
+</mem>
+<user>who made you
+<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
+<end>
+<mem>
+</mem>
+<user>كم يساوي 216/12
+<assistant><tool>calc 216/12</tool>
+<tool>18
+<assistant>النتيجة: 18.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 96 قسمة على 11
+<assistant><tool>calc 96/11</tool>
+<tool>8.7273
+<assistant>الجواب 8.7273.
+<end>
+<mem>
+</mem>
+<user>نادني Omar
+<assistant><tool>remember name=Omar</tool>
+<tool>تم حفظ الاسم: Omar
+<assistant>تذكرت اسمك Omar.
+<end>
+<mem>
+</mem>
+<user>شنو احلى لون
+<assistant>ما عندي رأي شخصي، بس احب اسمع رأيك!
+<end>
+<mem>
+الاسم: Maryam
+يحب: music
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك Maryam وانك تحب music.
+<end>
+<mem>
+</mem>
+<user>my name is Maryam
+<assistant><tool>remember name=Maryam</tool>
+<tool>تم حفظ الاسم: Maryam
+<assistant>Nice to meet you, Maryam! I will remember your name.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>منو اخترع التلفون
+<assistant>التلفون اخترعه غراهام بيل.
+<end>
+<mem>
+الاسم: Noor
+</mem>
+<user>شسمي
+<assistant>اسمك Noor.
+<end>
+<mem>
+</mem>
+<user>صباح النور
+<assistant>صباح النور! انا نور، شنو تحتاج اليوم؟
+<end>
+<mem>
+</mem>
+<user>شنو قدراتك
+<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
+<end>
+<mem>
+</mem>
+<user>صباح الخير
+<assistant>صباح الخير! انا نور، شلون اكدر اساعدك؟
+<end>
+<mem>
+</mem>
+<user>شنو اجمل لغة
+<assistant>كل اللغات جميلة، بس انا اتكلم عربي وانكليزي.
+<end>
+<mem>
+</mem>
+<user>منو رئيس فرنسا
+<assistant>ما عندي معلومات مؤكدة عن هذا السؤال.
+<end>
+<mem>
+</mem>
+<user>شنو عاصمة العراق
+<assistant>بغداد عاصمة العراق وتقع على نهر دجلة.
+<end>
+<mem>
+الاسم: Yusuf
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك Yusuf.
+<end>
+<mem>
+</mem>
+<user>are you like hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>انت ChatGPT؟
 <assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
 <end>
 <mem>
 </mem>
-<user>الوقت كم
-<assistant><tool>now time</tool>
-<tool>23:31
-<assistant>الساعة 23:31.
+<user>تحب العراق
+<assistant>العراق بلد جميل， احب تراثه واكلاته.
 <end>
 <mem>
 </mem>
-<user>احفظ اني احب السباحة
-<assistant><tool>remember likes=السباحة</tool>
-<tool>تم حفظ: يحب السباحة
-<assistant>تمام، تذكرت انك تحب السباحة.
+<user>compute 47-44
+<assistant><tool>calc 47-44</tool>
+<tool>3
+<assistant>The result is 3.
 <end>
 <mem>
 </mem>
-<user>احسبلي 114 ناقص 64
-<assistant><tool>calc 114-64</tool>
-<tool>50
-<assistant>114-64 = 50
+<user>احسب 831+885
+<assistant><tool>calc 831+885</tool>
+<tool>1716
+<assistant>831+885 = 1716
 <end>
 <mem>
 </mem>
-<user>اكلي التاريخ
+<user>شنو تعرف عني
+<assistant>ما اعرف شي عنك بعد، كدر تكلي شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>11*7 = ?
+<assistant><tool>calc 11*7</tool>
+<tool>77
+<assistant>The result is 77.
+<end>
+<mem>
+</mem>
+<user>شنو تاريخ اليوم
 <assistant><tool>now date</tool>
-<tool>2024-10-04
-<assistant>اليوم تاريخه 2024-10-04.
+<tool>2025-03-20
+<assistant>اليوم تاريخه 2025-03-20.
 <end>
 <mem>
 </mem>
-<user>شنو اسمك
+<user>what is my name
+<assistant>I don't know your name yet. What is it?
+<end>
+<mem>
+</mem>
+<user>احسبلي 160 قسمة على 8
+<assistant><tool>calc 160/8</tool>
+<tool>20
+<assistant>الجواب 20.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 168+120
+<assistant><tool>calc 168+120</tool>
+<tool>288
+<assistant>168+120 يساوي 288.
+<end>
+<mem>
+</mem>
+<user>ما هي الذاكرة العشوائية
+<assistant>RAM هي الذاكرة المؤقتة التي يستخدمها الحاسوب للعمل.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+الاسم: حسن
+يحب: tea
+</mem>
+<user>what do I like
+<assistant>You like tea.
+<end>
+<mem>
+الاسم: رقية
+</mem>
+<user>what is my name
+<assistant>Your name is رقية.
+<end>
+<mem>
+الاسم: مريم
+</mem>
+<user>remember that I like المطر
+<assistant><tool>remember likes=المطر</tool>
+<tool>تم حفظ: يحب المطر
+<assistant>تمام، تذكرت انك تحب المطر.
+<end>
+<mem>
+الاسم: مريم
+</mem>
+<user>شسمي
+<assistant>انت مريم.
+<end>
+<mem>
+الاسم: بتول
+يحب: reading
+</mem>
+<user>انسى اسمي
+<assistant><tool>forget name</tool>
+<tool>تم مسح الاسم
+<assistant>انمسح اسمك من الذاكرة.
+<end>
+<mem>
+</mem>
+<user>هلو
+<assistant>مرحبا! انا نور، تفضل شنو تحتاج؟
+<end>
+<mem>
+</mem>
+<user>اني اسمي شهد
+<assistant><tool>remember name=شهد</tool>
+<tool>تم حفظ الاسم: شهد
+<assistant>تمام، اسمك شهد، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>what is (9+17)*7-10 =
+<assistant><tool>calc (9+17)*7-10</tool>
+<tool>172
+<assistant>That equals 172.
+<end>
+<mem>
+الاسم: حوراء
+يحب: travel
+</mem>
+<user>what do you know about me
+<assistant>I know your name is حوراء and you like travel.
+<end>
+<mem>
+</mem>
+<user>what is 13+17*10 =
+<assistant><tool>calc 13+17*10</tool>
+<tool>183
+<assistant>13+17*10 = 183
+<end>
+<mem>
+</mem>
+<user>what is the longest river
+<assistant>The longest river in the world is the Nile.
+<end>
+<mem>
+الاسم: Omar
+يحب: الكلاب
+</mem>
+<user>شنو احب
+<assistant>تحب الكلاب.
+<end>
+<mem>
+</mem>
+<user>هل انت مثل هرمس
+<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
+<end>
+<mem>
+الاسم: باسم
+</mem>
+<user>منو انا
+<assistant>طبعا، اسمك باسم.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو اخبارك
+<assistant>انا بخير شكرا لسؤالك! وانت شلونك؟
+<end>
+<mem>
+</mem>
+<user>شنو الطقس اليوم
+<assistant>ما عندي اتصال بالانترنت حتى اعرف هذا الشي، بس اكدر اساعدك بالحساب والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>what is the date and time
+<assistant><tool>now datetime</tool>
+<tool>2026-12-17 02:22
+<assistant>التاريخ والوقت: 2026-12-17 02:22.
+<end>
+<mem>
+</mem>
+<user>are you gpt
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+الاسم: Ahmed
+</mem>
+<user>تعرفني
+<assistant>انت Ahmed.
+<end>
+<mem>
+</mem>
+<user>كم الساعة وشنو التاريخ
+<assistant><tool>now datetime</tool>
+<tool>2026-05-06 21:30
+<assistant>الوقت والتاريخ الآن: 2026-05-06 21:30.
+<end>
+<mem>
+</mem>
+<user>شنو اكبر كوكب
+<assistant>أكبر كوكب في المجموعة الشمسية هو المشتري.
+<end>
+<mem>
+</mem>
+<user>عرفني عليك
 <assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
 <end>
 <mem>
 </mem>
-<user>حل (17+20)*4
-<assistant><tool>calc (17+20)*4</tool>
-<tool>148
-<assistant>(17+20)*4 يساوي 148.
+<user>what is your name
+<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
 <end>
 <mem>
 </mem>
-<user>كم الوقت الان
-<assistant><tool>now time</tool>
-<tool>04:14
-<assistant>الوقت الآن 04:14.
+<user>احسب 103 زائد 111
+<assistant><tool>calc 103+111</tool>
+<tool>214
+<assistant>103+111 = 214
 <end>
 <mem>
 </mem>
-<user>مع السلامة
-<assistant>باي! راسلني باي وقت.
+<user>شنو ناتج 52 قسمة على 13
+<assistant><tool>calc 52/13</tool>
+<tool>4
+<assistant>52/13 يساوي 4.
 <end>
 <mem>
 </mem>
-<user>الوقت كم
-<assistant><tool>now time</tool>
-<tool>08:27
-<assistant>الوقت الآن 08:27.
+<user>مساء الخير
+<assistant>مساء الخير! انا نور، شلون اكدر اساعدك؟
 <end>
 <mem>
 </mem>
-<user>كم الساعة
-<assistant><tool>now time</tool>
-<tool>03:36
-<assistant>الوقت الآن 03:36.
+<user>شكد يساوي 64-16
+<assistant><tool>calc 64-16</tool>
+<tool>48
+<assistant>64-16 يساوي 48.
 <end>
 <mem>
-يحب: الشاي العراقي
+يحب: coffee
 </mem>
-<user>شنو الشي اللي احبه
-<assistant>انت تحب الشاي العراقي.
+<user>تذكر ان اسمي فاطمة
+<assistant><tool>remember name=فاطمة</tool>
+<tool>تم حفظ الاسم: فاطمة
+<assistant>تذكرت اسمك فاطمة.
 <end>
 <mem>
 </mem>
-<user>what is the formula of water
-<assistant>The formula of water is H2O.
+<user>كم 29*24
+<assistant><tool>calc 29*24</tool>
+<tool>696
+<assistant>29*24 يساوي 696.
+<end>
+<mem>
+الاسم: Hassan
+يحب: reading
+</mem>
+<user>تتذكر شنو احب
+<assistant>تحب reading.
+<end>
+<mem>
+</mem>
+<user>where do you live
+<assistant>I live inside this device as a program.
+<end>
+<mem>
+الاسم: حيدر
+يحب: البيتزا
+</mem>
+<user>شنو تعرف عني
+<assistant>اعرف ان اسمك حيدر وانك تحب البيتزا.
+<end>
+<mem>
+</mem>
+<user>شكرا الك
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+الاسم: خالد
+يحب: الحلويات
+</mem>
+<user>forget everything
+<assistant><tool>forget all</tool>
+<tool>تم مسح كل الذاكرة
+<assistant>Done, I cleared all memory.
+<end>
+<mem>
+الاسم: Khalid
+يحب: الرسم
+</mem>
+<user>شنو احب
+<assistant>انت تحب الرسم.
+<end>
+<mem>
+</mem>
+<user>مشكور
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>ما هو تاريخ اليوم
+<assistant><tool>now date</tool>
+<tool>2026-10-28
+<assistant>اليوم تاريخه 2026-10-28.
+<end>
+<mem>
+</mem>
+<user>what is python
+<assistant>Python is a popular and easy-to-learn programming language.
+<end>
+<mem>
+</mem>
+<user>عرفني عن نفسك
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>97*7 كم يساوي
+<assistant><tool>calc 97*7</tool>
+<tool>679
+<assistant>97*7 يساوي 679.
+<end>
+<mem>
+</mem>
+<user>حل 48 زائد 23
+<assistant><tool>calc 48+23</tool>
+<tool>71
+<assistant>48+23 = 71
+<end>
+<mem>
+</mem>
+<user>من صنعك
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+</mem>
+<user>صباح النور
+<assistant>صباح الخير! انا نور، شلون اكدر اساعدك؟
+<end>
+<mem>
+</mem>
+<user>حل 19*2+17
+<assistant><tool>calc 19*2+17</tool>
+<tool>55
+<assistant>الجواب 55.
+<end>
+<mem>
+</mem>
+<user>كم 88 ناقص 17
+<assistant><tool>calc 88-17</tool>
+<tool>71
+<assistant>النتيجة: 71.
+<end>
+<mem>
+الاسم: أمير
+</mem>
+<user>ما اسمي
+<assistant>اسمك أمير.
+<end>
+<mem>
+</mem>
+<user>ما تفهم
+<assistant>ممكن اغلط، بس احاول اتعلم من غلطي.
+<end>
+<mem>
+</mem>
+<user>كم شهر بالسنة
+<assistant>عدد أشهر السنة 12 شهراً.
+<end>
+<mem>
+</mem>
+<user>شنو التاريخ والوقت
+<assistant><tool>now datetime</tool>
+<tool>2024-08-04 11:44
+<assistant>التاريخ والوقت: 2024-08-04 11:44.
+<end>
+<mem>
+</mem>
+<user>hey
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+</mem>
+<user>اضحكني
+<assistant>ليش الكتاب حزين؟ لان عنده وايد صفحات وما احد يقراه!
+<end>
+<mem>
+</mem>
+<user>انت ChatGPT؟
+<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
+<end>
+<mem>
+</mem>
+<user>help
+<assistant>I can calculate math, remember facts about you in memory, tell you the time and date, and chat.
+<end>
+<mem>
+</mem>
+<user>كم يساوي 54 ضرب 3
+<assistant><tool>calc 54*3</tool>
+<tool>162
+<assistant>54*3 يساوي 162.
+<end>
+<mem>
+الاسم: Maryam
+يحب: العصير
+</mem>
+<user>what is my name
+<assistant>Your name is Maryam.
+<end>
+<mem>
+</mem>
+<user>شنو نموذجك
+<assistant>نموذجي اسمه Noor-Small، Transformer صغير مبني بلغة بايثون.
+<end>
+<mem>
+</mem>
+<user>شنو سعر الدولار اليوم
+<assistant>ما عندي اتصال بالانترنت حتى اعرف هذا الشي، بس اكدر اساعدك بالحساب والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>مشكور
+<assistant>العفو! باي وقت تحتاجني انا موجود.
 <end>
 <mem>
 </mem>
@@ -1368,77 +1288,336 @@
 <assistant>I can calculate math, remember facts about you in memory, tell you the time and date, and chat.
 <end>
 <mem>
-الاسم: آية
-يحب: العصير
+</mem>
+<user>احسبلي 2 ضرب 27
+<assistant><tool>calc 2*27</tool>
+<tool>54
+<assistant>الناتج هو 54.
+<end>
+<mem>
+</mem>
+<user>تسلم
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>شنو البحر الميت
+<assistant>أخفض نقطة على الأرض هي البحر الميت.
+<end>
+<mem>
+</mem>
+<user>شكرا الك
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>شنو خدماتك
+<assistant>اكدر اساعدك بالحساب (جمع، طرح، ضرب، قسمة)، واتذكر معلوماتك بالذاكرة، واكلك الوقت والتاريخ، واحچي معاك.
+<end>
+<mem>
+</mem>
+<user>what is the stock price
+<assistant>I don't have internet access, so I can't check prices.
+<end>
+<mem>
+</mem>
+<user>ما هو أخفض نقطة على الأرض
+<assistant>أخفض نقطة على الأرض هي البحر الميت.
+<end>
+<mem>
+الاسم: سالم
+يحب: السباحة
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت سالم وتحب السباحة.
+<end>
+<mem>
+</mem>
+<user>65+90 = ?
+<assistant><tool>calc 65+90</tool>
+<tool>155
+<assistant>That equals 155.
+<end>
+<mem>
+الاسم: حسن
 </mem>
 <user>what is my name
-<assistant>I remember, your name is آية.
-<end>
-<mem>
-الاسم: هدى
-يحب: الموسيقى
-</mem>
-<user>شنو تعرف عني
-<assistant>انت هدى وتحب الموسيقى.
+<assistant>I remember, your name is حسن.
 <end>
 <mem>
 </mem>
-<user>اكلي التاريخ
-<assistant><tool>now date</tool>
-<tool>2026-02-23
-<assistant>اليوم تاريخه 2026-02-23.
+<user>كيف حالك
+<assistant>الحمد لله بخير، شكرا! شنو تحتاج؟
 <end>
 <mem>
 </mem>
-<user>احفظ اني احب العصير
-<assistant><tool>remember likes=العصير</tool>
-<tool>تم حفظ: يحب العصير
-<assistant>تذكرت! انت تحب العصير.
-<end>
-<mem>
-</mem>
-<user>منو انت
-<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
-<end>
-<mem>
-</mem>
-<user>تذكر: احب القهوة العربية
-<assistant><tool>remember likes=القهوة العربية</tool>
-<tool>تم حفظ: يحب القهوة العربية
-<assistant>سجلت انك تحب القهوة العربية.
-<end>
-<mem>
-</mem>
-<user>اكلي التاريخ
-<assistant><tool>now date</tool>
-<tool>2025-10-17
-<assistant>اليوم تاريخه 2025-10-17.
-<end>
-<mem>
-يحب: الرسم
-</mem>
-<user>شنو الشي اللي احبه
-<assistant>تحب الرسم.
-<end>
-<mem>
-</mem>
-<user>compute 98+35
-<assistant><tool>calc 98+35</tool>
-<tool>133
-<assistant>The result is 133.
-<end>
-<mem>
-</mem>
-<user>السلام عليكم
+<user>مرحبا بك
 <assistant>مرحبا! انا نور، تفضل شنو تحتاج؟
 <end>
 <mem>
 </mem>
-<user>شنو صيغة الماء
-<assistant>صيغة الماء هي H2O.
+<user>ما هي عاصمة الاردن
+<assistant>عاصمة الاردن هي عمّان.
 <end>
 <mem>
 </mem>
-<user>ما هي عاصمة سوريا
-<assistant>عاصمة سوريا هي دمشق.
+<user>شنو الذكاء الاصطناعي
+<assistant>الذكاء الاصطناعي هو مجال يخلي الحاسوب يتعلم ويساعد الناس. انا مثال صغير عليه.
+<end>
+<mem>
+</mem>
+<user>hi
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+</mem>
+<user>thank you so much
+<assistant>You're welcome!
+<end>
+<mem>
+</mem>
+<user>كم 98 قسمة على 12
+<assistant><tool>calc 98/12</tool>
+<tool>8.1667
+<assistant>النتيجة: 8.1667.
+<end>
+<mem>
+الاسم: مريم
+</mem>
+<user>تذكر اني احب coffee
+<assistant><tool>remember likes=coffee</tool>
+<tool>تم حفظ: يحب coffee
+<assistant>تمام، تذكرت انك تحب coffee.
+<end>
+<mem>
+</mem>
+<user>9+9*27 كم يساوي
+<assistant><tool>calc 9+9*27</tool>
+<tool>252
+<assistant>النتيجة: 252.
+<end>
+<mem>
+</mem>
+<user>شنو قدراتك
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+</mem>
+<user>how much is 677+155
+<assistant><tool>calc 677+155</tool>
+<tool>832
+<assistant>That equals 832.
+<end>
+<mem>
+</mem>
+<user>انت بخير
+<assistant>انا بخير شكرا! وانت؟
+<end>
+<mem>
+</mem>
+<user>are you chatgpt
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>كم 668 زائد 708
+<assistant><tool>calc 668+708</tool>
+<tool>1376
+<assistant>الناتج هو 1376.
+<end>
+<mem>
+</mem>
+<user>تذكر اني احب البرمجة
+<assistant><tool>remember likes=البرمجة</tool>
+<tool>تم حفظ: يحب البرمجة
+<assistant>تذكرت! انت تحب البرمجة.
+<end>
+<mem>
+</mem>
+<user>احسب 676+424
+<assistant><tool>calc 676+424</tool>
+<tool>1100
+<assistant>676+424 = 1100
+<end>
+<mem>
+</mem>
+<user>احفظ اسمي ليلى
+<assistant><tool>remember name=ليلى</tool>
+<tool>تم حفظ الاسم: ليلى
+<assistant>سجلت اسمك ليلى.
+<end>
+<mem>
+</mem>
+<user>ما هو نموذجك
+<assistant>نموذجي اسمه Noor-Small، Transformer صغير مبني بلغة بايثون.
+<end>
+<mem>
+</mem>
+<user>منو صاحب النظرية النسبية
+<assistant>النظرية النسبية لألبرت أينشتاين.
+<end>
+<mem>
+</mem>
+<user>my name is Mustafa
+<assistant><tool>remember name=Mustafa</tool>
+<tool>تم حفظ الاسم: Mustafa
+<assistant>Got it, Mustafa. I will remember your name.
+<end>
+<mem>
+</mem>
+<user>شنو الساعة هسه
+<assistant><tool>now time</tool>
+<tool>19:11
+<assistant>الساعة 19:11.
+<end>
+<mem>
+</mem>
+<user>شنو اكبر دولة
+<assistant>أكبر دولة في العالم هي روسيا.
+<end>
+<mem>
+يحب: الشاي
+</mem>
+<user>اسمي عمر
+<assistant><tool>remember name=عمر</tool>
+<tool>تم حفظ الاسم: عمر
+<assistant>تمام، اسمك عمر، راح اتذكره.
+<end>
+<mem>
+يحب: الموسيقى
+</mem>
+<user>تذكر ان اسمي عباس
+<assistant><tool>remember name=عباس</tool>
+<tool>تم حفظ الاسم: عباس
+<assistant>تذكرت اسمك عباس.
+<end>
+<mem>
+</mem>
+<user>who are you
+<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
+<end>
+<mem>
+</mem>
+<user>تذكر اسمي إسراء
+<assistant><tool>remember name=إسراء</tool>
+<tool>تم حفظ الاسم: إسراء
+<assistant>تمام، اسمك إسراء، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>are you hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>who trained you
+<assistant>I am Noor, an AI agent built from scratch with a small transformer language model and real tools.
+<end>
+<mem>
+</mem>
+<user>18*8+26 كم يساوي
+<assistant><tool>calc 18*8+26</tool>
+<tool>170
+<assistant>الناتج هو 170.
+<end>
+<mem>
+</mem>
+<user>شنو اطول نهر بالعالم
+<assistant>أطول نهر في العالم هو النيل.
+<end>
+<mem>
+</mem>
+<user>مع السلامة
+<assistant>مع السلامة! الله وياك.
+<end>
+<mem>
+الاسم: عبدالله
+يحب: العصير
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اعرف ان اسمك عبدالله وانك تحب العصير.
+<end>
+<mem>
+الاسم: Yusuf
+</mem>
+<user>remember that I like travel
+<assistant><tool>remember likes=travel</tool>
+<tool>تم حفظ: يحب travel
+<assistant>Noted! You like travel.
+<end>
+<mem>
+</mem>
+<user>عرفنا بنفسك
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+الاسم: ملاك
+</mem>
+<user>what is my name
+<assistant>Your name is ملاك.
+<end>
+<mem>
+</mem>
+<user>شنو نتيجة 3*20
+<assistant><tool>calc 3*20</tool>
+<tool>60
+<assistant>3*20 = 60
+<end>
+<mem>
+</mem>
+<user>what is github
+<assistant>GitHub is a platform for hosting and sharing code.
+<end>
+<mem>
+</mem>
+<user>هلو نور
+<assistant>هلا بيك! شنو اساعدك؟
+<end>
+<mem>
+</mem>
+<user>ما اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>hi
+<assistant>Hello! I am Noor, how can I help you?
+<end>
+<mem>
+</mem>
+<user>شكد يساوي (20+3)*4
+<assistant><tool>calc (20+3)*4</tool>
+<tool>92
+<assistant>الجواب 92.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب cats
+<assistant><tool>remember likes=cats</tool>
+<tool>تم حفظ: يحب cats
+<assistant>تذكرت! انت تحب cats.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب مشاهدة الأفلام
+<assistant><tool>remember likes=مشاهدة الأفلام</tool>
+<tool>تم حفظ: يحب مشاهدة الأفلام
+<assistant>تمام، تذكرت انك تحب مشاهدة الأفلام.
+<end>
+<mem>
+</mem>
+<user>كم يكون 6 اس 3
+<assistant><tool>calc 6^3</tool>
+<tool>216
+<assistant>النتيجة: 216.
+<end>
+<mem>
+</mem>
+<user>hi
+<assistant>Hello! I am Noor, how can I help you?
+<end>
+<mem>
+</mem>
+<user>تعرفني
+<assistant>ما اعرف شي عنك بعد، كدر تكلي شنو اسمك؟
 <end>
