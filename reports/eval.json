@@ -5,7 +5,7 @@
     {
       "name": "greeting",
       "prompt": "هلو",
-      "reply": "مرحبا! انا نور، تفضل شنو تحتاج؟",
+      "reply": "هلا بيك! انا نور، شلون اكدر اساعدك؟",
       "tools": [],
       "passed": true
     },
@@ -93,7 +93,7 @@
     {
       "name": "math_add_en",
       "prompt": "what is 6*7",
-      "reply": "6*7 يساوي 42.",
+      "reply": "6*7 = 42",
       "tools": [
         {
           "name": "calc",
@@ -119,12 +119,12 @@
     {
       "name": "time",
       "prompt": "كم الساعة",
-      "reply": "الساعة الآن 16:46.",
+      "reply": "الساعة الآن 21:07.",
       "tools": [
         {
           "name": "now",
           "arg": "time",
-          "result": "16:46"
+          "result": "21:07"
         }
       ],
       "passed": true
@@ -132,12 +132,12 @@
     {
       "name": "date",
       "prompt": "شنو تاريخ اليوم",
-      "reply": "تاريخ اليوم هو 2026-12-25.",
+      "reply": "اليوم تاريخه 2026-12-26.",
       "tools": [
         {
           "name": "now",
           "arg": "date",
-          "result": "2026-12-25"
+          "result": "2026-12-26"
         }
       ],
       "passed": true
@@ -145,7 +145,7 @@
     {
       "name": "remember_name",
       "prompt": "اسمي علي",
-      "reply": "سجلت اسمك علي.",
+      "reply": "تذكرت اسمك علي.",
       "tools": [
         {
           "name": "remember",

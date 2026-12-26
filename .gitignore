@@ -7,3 +7,6 @@ checkpoints_smoke/
 *.egg-info/
 .venv/
 train_cycle*.log
+data/mix/
+data/repair/
+data/repair2/

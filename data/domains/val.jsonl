@@ -1,0 +1,350 @@
+{"mem": [], "messages": [["user", "what makes a good image prompt"], ["assistant", "A good prompt names the subject, style, lighting, colors and camera angle."]]}
+{"mem": [], "messages": [["user", "شنو الخوارزمية"], ["assistant", "الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شلون ابدي تصميم"], ["assistant", "أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط."]]}
+{"mem": [], "messages": [["user", "شنو RAW"], ["assistant", "RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة."]]}
+{"mem": [], "messages": [["user", "اسمي هو رضا"], ["assistant", "<tool>remember name=رضا</tool>"], ["tool", "تم حفظ الاسم: رضا"], ["assistant", "سجلت اسمك رضا."]]}
+{"mem": [], "messages": [["user", "شنو الحساسية ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "شنو جملة if"], ["assistant", "if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else."]]}
+{"mem": [], "messages": [["user", "شنو التعلم العميق"], ["assistant", "التعلم العميق فرع من الذكاء الاصطناعي يستخدم الشبكات العصبية."]]}
+{"mem": [], "messages": [["user", "شلون ارتب العناصر بالصورة"], ["assistant", "التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم."]]}
+{"mem": [], "messages": [["user", "what is iso"], ["assistant", "ISO is camera sensitivity to light; high ISO brightens dark scenes but adds noise."]]}
+{"mem": [], "messages": [["user", "how do you debug code"], ["assistant", "Debugging is finding the cause of a bug by testing the code and reading error messages."]]}
+{"mem": [], "messages": [["user", "what is a variable in programming"], ["assistant", "A variable is a named box that stores a value like a number or text."]]}
+{"mem": [], "messages": [["user", "شنو PNG و JPEG"], ["assistant", "PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة."]]}
+{"mem": [], "messages": [["user", "كم يكون 128 ناقص 50"], ["assistant", "<tool>calc 128-50</tool>"], ["tool", "78"], ["assistant", "الناتج هو 78."]]}
+{"mem": [], "messages": [["user", "احسب 427 زائد 650"], ["assistant", "<tool>calc 427+650</tool>"], ["tool", "1077"], ["assistant", "الجواب 1077."]]}
+{"mem": [], "messages": [["user", "شنو white balance"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": [], "messages": [["user", "شنو قاعدة البيانات"], ["assistant", "قاعدة البيانات database مكان نخزن بيه البيانات بشكل منظم ونكدر نبحث ونعدل."]]}
+{"mem": ["يحب: music"], "messages": [["user", "what do I like"], ["assistant", "You like music."]]}
+{"mem": [], "messages": [["user", "شنو بايثون"], ["assistant", "بايثون لغة برمجة سهلة ومشهورة، تستخدم بالذكاء الاصطناعي والويب والأتمتة."]]}
+{"mem": ["الاسم: سيف"], "messages": [["user", "تذكر اني احب القطط"], ["assistant", "<tool>remember likes=القطط</tool>"], ["tool", "تم حفظ: يحب القطط"], ["assistant", "سجلت انك تحب القطط."]]}
+{"mem": [], "messages": [["user", "شنو int و float"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": [], "messages": [["user", "what is json used for"], ["assistant", "JSON is a text format for exchanging data that is easy for humans and programs to read."]]}
+{"mem": [], "messages": [["user", "شلون ابدي برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "solve 2*14"], ["assistant", "<tool>calc 2*14</tool>"], ["tool", "28"], ["assistant", "The result is 28."]]}
+{"mem": [], "messages": [["user", "شنو سرعة الغالق"], ["assistant", "سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة."]]}
+{"mem": ["يحب: الشاي العراقي"], "messages": [["user", "شنو الشي اللي احبه"], ["assistant", "انت تحب الشاي العراقي."]]}
+{"mem": [], "messages": [["user", "what makes a good logo"], ["assistant", "A logo is a simple, memorable mark; a good one stays clear even in black and white."]]}
+{"mem": [], "messages": [["user", "what is github"], ["assistant", "Git tracks code changes and helps teams collaborate; GitHub hosts git repositories."]]}
+{"mem": [], "messages": [["user", "شكرا"], ["assistant", "لا شكر على واجب."]]}
+{"mem": [], "messages": [["user", "شنو الحساسية ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "شنو OOP"], ["assistant", "OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال."]]}
+{"mem": [], "messages": [["user", "hello there"], ["assistant", "Hi! I am Noor, what can I do for you?"]]}
+{"mem": [], "messages": [["user", "شنو ناتج 578 زائد 346"], ["assistant", "<tool>calc 578+346</tool>"], ["tool", "924"], ["assistant", "الناتج هو 924."]]}
+{"mem": [], "messages": [["user", "شنو تشبع اللون"], ["assistant", "Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة."]]}
+{"mem": [], "messages": [["user", "عرفني عليك"], ["assistant", "انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت."]]}
+{"mem": ["يحب: كرة القدم"], "messages": [["user", "تذكر ان اسمي Ali"], ["assistant", "<tool>remember name=Ali</tool>"], ["tool", "تم حفظ الاسم: Ali"], ["assistant", "تمام، اسمك Ali، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "what makes a good logo"], ["assistant", "A logo is a simple, memorable mark; a good one stays clear even in black and white."]]}
+{"mem": ["الاسم: Zainab"], "messages": [["user", "احفظ اني احب التصوير"], ["assistant", "<tool>remember likes=التصوير</tool>"], ["tool", "تم حفظ: يحب التصوير"], ["assistant", "تمام، تذكرت انك تحب التصوير."]]}
+{"mem": ["الاسم: محمد"], "messages": [["user", "تعرفني"], ["assistant", "انت محمد."]]}
+{"mem": [], "messages": [["user", "شنو logo"], ["assistant", "الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض."]]}
+{"mem": [], "messages": [["user", "what is git"], ["assistant", "Git tracks code changes and helps teams collaborate; GitHub hosts git repositories."]]}
+{"mem": [], "messages": [["user", "شنو rule of thirds"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شنو ناتج 921 زائد 505"], ["assistant", "<tool>calc 921+505</tool>"], ["tool", "1426"], ["assistant", "النتيجة: 1426."]]}
+{"mem": [], "messages": [["user", "عاصمة مصر وين"], ["assistant", "عاصمة مصر هي القاهرة."]]}
+{"mem": [], "messages": [["user", "شنو واجهة برمجة التطبيقات"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "شنو هي Function"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": ["الاسم: يوسف"], "messages": [["user", "تذكر اني احب reading"], ["assistant", "<tool>remember likes=reading</tool>"], ["tool", "تم حفظ: يحب reading"], ["assistant", "تذكرت! انت تحب reading."]]}
+{"mem": [], "messages": [["user", "why is typography important"], ["assistant", "Typography is choosing and arranging type; readability matters more than decoration."]]}
+{"mem": [], "messages": [["user", "bye"], ["assistant", "See you!"]]}
+{"mem": [], "messages": [["user", "what is object oriented programming"], ["assistant", "OOP organizes code into classes and objects that hold data and methods together."]]}
+{"mem": [], "messages": [["user", "شنو debugging"], ["assistant", "تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ."]]}
+{"mem": [], "messages": [["user", "what do you know about me"], ["assistant", "I don't have any saved information about you yet."]]}
+{"mem": [], "messages": [["user", "شنو الحساسية ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "منو مدربك"], ["assistant", "اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة."]]}
+{"mem": [], "messages": [["user", "how are you"], ["assistant", "Good morning! I am Noor, how can I help you today?"]]}
+{"mem": [], "messages": [["user", "57/3 = ?"], ["assistant", "<tool>calc 57/3</tool>"], ["tool", "19"], ["assistant", "57/3 = 19"]]}
+{"mem": ["الاسم: مريم", "يحب: tea"], "messages": [["user", "شنو احب"], ["assistant", "تحب tea."]]}
+{"mem": ["الاسم: Ahmed"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت Ahmed."]]}
+{"mem": [], "messages": [["user", "شنو هو الـ API"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "شنو برنامج فوتوشوب"], ["assistant", "فوتوشوب برنامج لتعديل الصور وتصميم الجرافيك، بيه طبقات وأدوات ألوان وتنقيح."]]}
+{"mem": [], "messages": [["user", "شنو التصميم"], ["assistant", "تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "17*7+20 = ?"], ["assistant", "<tool>calc 17*7+20</tool>"], ["tool", "139"], ["assistant", "That equals 139."]]}
+{"mem": [], "messages": [["user", "what do you know about me"], ["assistant", "I don't have any saved information about you yet."]]}
+{"mem": [], "messages": [["user", "what is saturation"], ["assistant", "Saturation is color intensity; more makes colors vivid, less makes them muted."]]}
+{"mem": [], "messages": [["user", "اكلي التاريخ"], ["assistant", "<tool>now date</tool>"], ["tool", "2025-10-10"], ["assistant", "اليوم تاريخه 2025-10-10."]]}
+{"mem": [], "messages": [["user", "شنو front end و back end"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "شنو الفرق بين PNG و JPEG"], ["assistant", "PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة."]]}
+{"mem": [], "messages": [["user", "شنو الواجهة الامامية والخلفية"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "شنو دقة الصورة"], ["assistant", "الدقة resolution عدد البكسل بالعرض والارتفاع، دقة أعلى تعني تفاصيل أوضح للطباعة أو العرض."]]}
+{"mem": [], "messages": [["user", "what is an algorithm"], ["assistant", "An algorithm is ordered steps to solve a problem; recursion is when a function calls itself."]]}
+{"mem": [], "messages": [["user", "شنو الاضاءة القوية"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو hue"], ["assistant", "Hue هو نوع اللون مثل أحمر أو أزرق، وsaturation شدته وbrightness سطوعه."]]}
+{"mem": [], "messages": [["user", "شنو recursion"], ["assistant", "الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر."]]}
+{"mem": [], "messages": [["user", "شنو الطبقات"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": ["يحب: الآيس كريم"], "messages": [["user", "تتذكر شنو احب"], ["assistant", "تحب الآيس كريم."]]}
+{"mem": [], "messages": [["user", "شنو البساطة بالتصميم"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": ["الاسم: عبدالله", "يحب: cats"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "اعرف ان اسمك عبدالله وانك تحب cats."]]}
+{"mem": [], "messages": [["user", "شنو الاضاءة الناعمة"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو القائمة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "شلون ابدي برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "hey"], ["assistant", "Hello! I am Noor, how can I help you?"]]}
+{"mem": [], "messages": [["user", "شنو فتحة العدسة"], ["assistant", "فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب."]]}
+{"mem": ["الاسم: Mustafa", "يحب: العصير"], "messages": [["user", "شنو معلوماتك عني"], ["assistant", "اسمك Mustafa، وتحب العصير."]]}
+{"mem": [], "messages": [["user", "شلون اكتب وصف لصورة بالذكاء الاصطناعي"], ["assistant", "الوصف الجيد يحدد الموضوع والأسلوب والإضاءة والألوان والزاوية، حتى تطلع الصورة أقرب للي تريده."]]}
+{"mem": [], "messages": [["user", "what is contrast"], ["assistant", "Contrast is the difference between light and dark; strong contrast makes a design bolder."]]}
+{"mem": [], "messages": [["user", "شنو grid بالتصميم"], ["assistant", "شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق."]]}
+{"mem": [], "messages": [["user", "what is a dictionary"], ["assistant", "A dictionary stores key-value pairs, like a phone book."]]}
+{"mem": [], "messages": [["user", "شنو القائمة بالبرمجة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "احسب 22 قسمة على 2"], ["assistant", "<tool>calc 22/2</tool>"], ["tool", "11"], ["assistant", "النتيجة: 11."]]}
+{"mem": [], "messages": [["user", "شنو دالة بالبرمجة"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": [], "messages": [["user", "what does contrast mean in design"], ["assistant", "Contrast is the difference between light and dark; strong contrast makes a design bolder."]]}
+{"mem": [], "messages": [["user", "شنو تتذكر عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد، شنو اسمك وشنو تحب؟"]]}
+{"mem": [], "messages": [["user", "شنو الدالة"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": [], "messages": [["user", "شنو الالوان المتكاملة"], ["assistant", "الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز."]]}
+{"mem": [], "messages": [["user", "what does shutter speed do"], ["assistant", "Shutter speed is how long the sensor is exposed; fast freezes motion, slow blurs it."]]}
+{"mem": [], "messages": [["user", "شنو GitHub"], ["assistant", "Git أداة لحفظ تاريخ تغييرات الكود والتعاون مع الفريق، وGitHub منصة لاستضافة المشاريع."]]}
+{"mem": [], "messages": [["user", "شنو API"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "من انت"], ["assistant", "اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة."]]}
+{"mem": [], "messages": [["user", "شنو dict"], ["assistant", "القاموس dict يخزن أزواج مفتاح وقيمة، مثل دفتر تلفونات."]]}
+{"mem": ["الاسم: رقية"], "messages": [["user", "شسمي"], ["assistant", "اسمك رقية."]]}
+{"mem": [], "messages": [["user", "شنو soft light"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو البك"], ["assistant", "bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه."]]}
+{"mem": [], "messages": [["user", "شنو الهوية البصرية"], ["assistant", "الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية."]]}
+{"mem": [], "messages": [["user", "شلون ابدي تصميم"], ["assistant", "أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط."]]}
+{"mem": [], "messages": [["user", "what is a library in programming"], ["assistant", "A library is ready-made code we reuse, like numpy for math and Matplotlib for plots."]]}
+{"mem": [], "messages": [["user", "شنو saturation"], ["assistant", "Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة."]]}
+{"mem": [], "messages": [["user", "what do you know about me"], ["assistant", "I don't have any saved information about you yet."]]}
+{"mem": [], "messages": [["user", "what is the longest river"], ["assistant", "The longest river in the world is the Nile."]]}
+{"mem": [], "messages": [["user", "what are complementary colors"], ["assistant", "Complementary colors like blue and orange create strong contrast and make designs pop."]]}
+{"mem": [], "messages": [["user", "what is hue saturation brightness"], ["assistant", "Hue is the color itself, saturation is its intensity, and brightness is how light it is."]]}
+{"mem": [], "messages": [["user", "شلون نصلح خطأ بالكود"], ["assistant", "تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ."]]}
+{"mem": [], "messages": [["user", "hey"], ["assistant", "Hi! I am Noor, what can I do for you?"]]}
+{"mem": [], "messages": [["user", "شنو الدالة"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": [], "messages": [["user", "شنو الشرط if"], ["assistant", "if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else."]]}
+{"mem": [], "messages": [["user", "شنو الداتابيس"], ["assistant", "قاعدة البيانات database مكان نخزن بيه البيانات بشكل منظم ونكدر نبحث ونعدل."]]}
+{"mem": [], "messages": [["user", "شلون اتعلم برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": ["الاسم: إسراء", "يحب: الشاي"], "messages": [["user", "do you remember what I like"], ["assistant", "You like الشاي."]]}
+{"mem": [], "messages": [["user", "شنو PNG و JPEG"], ["assistant", "PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة."]]}
+{"mem": [], "messages": [["user", "شنو HTML و CSS"], ["assistant", "HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل."]]}
+{"mem": [], "messages": [["user", "شنو القائمة بالبرمجة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "برافو"], ["assistant", "شكرا! هذا لطف منك."]]}
+{"mem": [], "messages": [["user", "شنو متغير نصي"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": [], "messages": [["user", "منو مدربك"], ["assistant", "اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة."]]}
+{"mem": [], "messages": [["user", "what is the longest river"], ["assistant", "The longest river in the world is the Nile."]]}
+{"mem": [], "messages": [["user", "شنو debugging"], ["assistant", "تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ."]]}
+{"mem": [], "messages": [["user", "شنو شبكة التصميم"], ["assistant", "شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق."]]}
+{"mem": [], "messages": [["user", "ما هو أكبر عضو في جسم الإنسان"], ["assistant", "أكبر عضو في جسم الإنسان هو الجلد."]]}
+{"mem": [], "messages": [["user", "what is a logo"], ["assistant", "A logo is a simple, memorable mark; a good one stays clear even in black and white."]]}
+{"mem": [], "messages": [["user", "انت هرمس؟"], ["assistant", "لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق."]]}
+{"mem": [], "messages": [["user", "شلون اكتب وصف لصورة بالذكاء الاصطناعي"], ["assistant", "الوصف الجيد يحدد الموضوع والأسلوب والإضاءة والألوان والزاوية، حتى تطلع الصورة أقرب للي تريده."]]}
+{"mem": [], "messages": [["user", "what is a bug in code"], ["assistant", "A bug is a mistake in code that makes a program misbehave or crash."]]}
+{"mem": ["الاسم: محمد"], "messages": [["user", "تعرفني"], ["assistant", "طبعا، اسمك محمد."]]}
+{"mem": ["الاسم: علي"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك علي."]]}
+{"mem": [], "messages": [["user", "what is a variable"], ["assistant", "A variable is a named box that stores a value like a number or text."]]}
+{"mem": [], "messages": [["user", "calculate 18+12*30"], ["assistant", "<tool>calc 18+12*30</tool>"], ["tool", "378"], ["assistant", "The answer is 378."]]}
+{"mem": [], "messages": [["user", "اسمي هو سيف"], ["assistant", "<tool>remember name=سيف</tool>"], ["tool", "تم حفظ الاسم: سيف"], ["assistant", "سجلت اسمك سيف."]]}
+{"mem": [], "messages": [["user", "why is typography important"], ["assistant", "Typography is choosing and arranging type; readability matters more than decoration."]]}
+{"mem": [], "messages": [["user", "شنو متغير variable"], ["assistant", "المتغير اسم نخزن بيه قيمة مثل رقم أو نص، ونكدر نغيره."]]}
+{"mem": [], "messages": [["user", "شنو تصميم الجرافيك"], ["assistant", "تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري."]]}
+{"mem": [], "messages": [["user", "شنو الخطأ بالكود"], ["assistant", "bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه."]]}
+{"mem": [], "messages": [["user", "شلون اسوي شعار"], ["assistant", "الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض."]]}
+{"mem": [], "messages": [["user", "شنو API"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "شنو المتغير"], ["assistant", "المتغير اسم نخزن بيه قيمة مثل رقم أو نص، ونكدر نغيره."]]}
+{"mem": [], "messages": [["user", "what is aperture"], ["assistant", "Aperture controls light and depth of field; a smaller f-number blurs the background more."]]}
+{"mem": [], "messages": [["user", "what is a loop"], ["assistant", "A loop repeats code: for repeats a known number of times, while repeats until a condition is false."]]}
+{"mem": [], "messages": [["user", "شنو الاضاءة الناعمة"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو shutter speed"], ["assistant", "سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة."]]}
+{"mem": [], "messages": [["user", "شنو جملة if"], ["assistant", "if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else."]]}
+{"mem": [], "messages": [["user", "شنو shutter speed"], ["assistant", "سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة."]]}
+{"mem": [], "messages": [["user", "شلون ابدي تصميم"], ["assistant", "أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط."]]}
+{"mem": [], "messages": [["user", "شنو التصميم البسيط"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": [], "messages": [["user", "what is numpy"], ["assistant", "A library is ready-made code we reuse, like numpy for math and Matplotlib for plots."]]}
+{"mem": [], "messages": [["user", "عاصمة العراق شنو"], ["assistant", "عاصمة العراق هي بغداد."]]}
+{"mem": [], "messages": [["user", "شنو ناتج 452+358"], ["assistant", "<tool>calc 452+358</tool>"], ["tool", "810"], ["assistant", "452+358 يساوي 810."]]}
+{"mem": [], "messages": [["user", "شنو ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "are you like hermes"], ["assistant", "No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory."]]}
+{"mem": [], "messages": [["user", "شنو rule of thirds"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "what is a loop in programming"], ["assistant", "A loop repeats code: for repeats a known number of times, while repeats until a condition is false."]]}
+{"mem": [], "messages": [["user", "شنو البساطة بالتصميم"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": [], "messages": [["user", "شلون ارتب العناصر بالصورة"], ["assistant", "التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم."]]}
+{"mem": [], "messages": [["user", "شنو aperture"], ["assistant", "فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب."]]}
+{"mem": [], "messages": [["user", "مين انت"], ["assistant", "انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت."]]}
+{"mem": [], "messages": [["user", "شنو الطبقات بالتصميم"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": [], "messages": [["user", "احسبلي 110 زائد 713"], ["assistant", "<tool>calc 110+713</tool>"], ["tool", "823"], ["assistant", "الجواب 823."]]}
+{"mem": [], "messages": [["user", "what is a layout grid"], ["assistant", "A design grid divides the page into columns and spaces to align elements consistently."]]}
+{"mem": [], "messages": [["user", "what is a layout grid"], ["assistant", "A design grid divides the page into columns and spaces to align elements consistently."]]}
+{"mem": [], "messages": [["user", "what is minimal design"], ["assistant", "Minimal design removes extra elements and uses whitespace so the message is clearer."]]}
+{"mem": [], "messages": [["user", "شنو grid بالتصميم"], ["assistant", "شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق."]]}
+{"mem": [], "messages": [["user", "شنو front end و back end"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شنو التباين بالتصميم"], ["assistant", "التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح."]]}
+{"mem": [], "messages": [["user", "شنو pixels"], ["assistant", "الدقة resolution عدد البكسل بالعرض والارتفاع، دقة أعلى تعني تفاصيل أوضح للطباعة أو العرض."]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "what is a loop"], ["assistant", "A loop repeats code: for repeats a known number of times, while repeats until a condition is false."]]}
+{"mem": [], "messages": [["user", "شنو string"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": [], "messages": [["user", "شنو saturation"], ["assistant", "Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة."]]}
+{"mem": [], "messages": [["user", "هل انت مثل هرمس"], ["assistant", "اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي."]]}
+{"mem": [], "messages": [["user", "مشكور"], ["assistant", "العفو! باي وقت تحتاجني انا موجود."]]}
+{"mem": [], "messages": [["user", "شلون اتعلم برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "شنو هي Function"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": [], "messages": [["user", "عرفنا بنفسك"], ["assistant", "اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة."]]}
+{"mem": [], "messages": [["user", "what is python"], ["assistant", "Python is an easy, popular language used for AI, web apps and automation."]]}
+{"mem": [], "messages": [["user", "why is typography important"], ["assistant", "Typography is choosing and arranging type; readability matters more than decoration."]]}
+{"mem": [], "messages": [["user", "what is a function in programming"], ["assistant", "A function is a named block of code that takes inputs and returns a result."]]}
+{"mem": [], "messages": [["user", "شنو اقرب كوكب للشمس"], ["assistant", "أقرب كوكب للشمس هو عطارد."]]}
+{"mem": [], "messages": [["user", "are you okay"], ["assistant", "I am fine, thanks! How about you?"]]}
+{"mem": [], "messages": [["user", "شنو تصميم الصور"], ["assistant", "تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري."]]}
+{"mem": ["الاسم: نور", "يحب: الشاي"], "messages": [["user", "do you remember what I like"], ["assistant", "I remember you like الشاي."]]}
+{"mem": [], "messages": [["user", "شنو rule of thirds"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شنو قاعدة الاثلاث"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شسمك"], ["assistant", "انا نور، وكيل ذكاء اصطناعي عراقي مبني من الصفر. نموذجي صغير بس حقيقي: يحسب، يتذكر، ويتحچى معاك."]]}
+{"mem": [], "messages": [["user", "what date is it"], ["assistant", "<tool>now date</tool>"], ["tool", "2026-01-18"], ["assistant", "Today's date is 2026-01-18."]]}
+{"mem": [], "messages": [["user", "شنو git"], ["assistant", "Git أداة لحفظ تاريخ تغييرات الكود والتعاون مع الفريق، وGitHub منصة لاستضافة المشاريع."]]}
+{"mem": ["الاسم: Ali", "يحب: pizza"], "messages": [["user", "شنو اسمي"], ["assistant", "اسمك Ali."]]}
+{"mem": [], "messages": [["user", "شنو موازنة اللون الابيض"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": [], "messages": [["user", "كم درجة الحرارة"], ["assistant", "ما عندي اتصال بالانترنت حتى اعرف هذا الشي، بس اكدر اساعدك بالحساب والذاكرة والوقت."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "شنو dict"], ["assistant", "القاموس dict يخزن أزواج مفتاح وقيمة، مثل دفتر تلفونات."]]}
+{"mem": [], "messages": [["user", "تذكر: احب التمر"], ["assistant", "<tool>remember likes=التمر</tool>"], ["tool", "تم حفظ: يحب التمر"], ["assistant", "سجلت انك تحب التمر."]]}
+{"mem": [], "messages": [["user", "what is numpy"], ["assistant", "A library is ready-made code we reuse, like numpy for math and Matplotlib for plots."]]}
+{"mem": [], "messages": [["user", "who trained you"], ["assistant", "My name is Noor. I am a from-scratch AI agent written in Python with NumPy."]]}
+{"mem": [], "messages": [["user", "شنو الألوان المتقابلة"], ["assistant", "الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز."]]}
+{"mem": [], "messages": [["user", "what is a string"], ["assistant", "A string is text, an int is a whole number, and a float is a decimal number."]]}
+{"mem": [], "messages": [["user", "شنو اول شي اتعلمه بالبرمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "شنو hue"], ["assistant", "Hue هو نوع اللون مثل أحمر أو أزرق، وsaturation شدته وbrightness سطوعه."]]}
+{"mem": [], "messages": [["user", "شنو هي الحلقة بالبرمجة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شنو برنامج فوتوشوب"], ["assistant", "فوتوشوب برنامج لتعديل الصور وتصميم الجرافيك، بيه طبقات وأدوات ألوان وتنقيح."]]}
+{"mem": [], "messages": [["user", "شنو JSON"], ["assistant", "JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج."]]}
+{"mem": [], "messages": [["user", "كم التاريخ"], ["assistant", "<tool>now date</tool>"], ["tool", "2025-07-09"], ["assistant", "تاريخ اليوم هو 2025-07-09."]]}
+{"mem": [], "messages": [["user", "hello there"], ["assistant", "Hi! I am Noor, what can I do for you?"]]}
+{"mem": [], "messages": [["user", "شنو الخطوط بالتصميم"], ["assistant", "Typography فن اختيار وترتيب الخطوط، والوضوح أهم من الزخرفة."]]}
+{"mem": [], "messages": [["user", "احسبلي 502+590"], ["assistant", "<tool>calc 502+590</tool>"], ["tool", "1092"], ["assistant", "النتيجة: 1092."]]}
+{"mem": [], "messages": [["user", "شنو contrast"], ["assistant", "التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح."]]}
+{"mem": ["الاسم: Ali", "يحب: كرة القدم"], "messages": [["user", "forget what I like"], ["assistant", "<tool>forget likes</tool>"], ["tool", "تم مسح: يحب"], ["assistant", "Okay, I forgot what you like."]]}
+{"mem": [], "messages": [["user", "what are int and float"], ["assistant", "A string is text, an int is a whole number, and a float is a decimal number."]]}
+{"mem": [], "messages": [["user", "what is image resolution"], ["assistant", "Resolution is the pixel width and height; more pixels mean sharper detail for print or screens."]]}
+{"mem": [], "messages": [["user", "شنو التكوين"], ["assistant", "التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم."]]}
+{"mem": ["الاسم: حسن", "يحب: السفر"], "messages": [["user", "what is my name"], ["assistant", "Your name is حسن."]]}
+{"mem": [], "messages": [["user", "what is minimalism in design"], ["assistant", "Minimal design removes extra elements and uses whitespace so the message is clearer."]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شنو هو الـ API"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "مع السلامة"], ["assistant", "باي! راسلني باي وقت."]]}
+{"mem": ["الاسم: Salma", "يحب: البيتزا"], "messages": [["user", "شنو تعرف عني"], ["assistant", "اعرف ان اسمك Salma وانك تحب البيتزا."]]}
+{"mem": [], "messages": [["user", "شنو الفرق بين RAW و JPEG"], ["assistant", "RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة."]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "what is object oriented programming"], ["assistant", "OOP organizes code into classes and objects that hold data and methods together."]]}
+{"mem": [], "messages": [["user", "what is a loop"], ["assistant", "A loop repeats code: for repeats a known number of times, while repeats until a condition is false."]]}
+{"mem": [], "messages": [["user", "شنو JSON"], ["assistant", "JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج."]]}
+{"mem": [], "messages": [["user", "شنو قاعدة الاثلاث"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شنو هو الـ API"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "شنو اول شي اتعلمه بالبرمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": ["الاسم: ملاك"], "messages": [["user", "تتذكر اسمي؟"], ["assistant", "انت ملاك."]]}
+{"mem": [], "messages": [["user", "شنو minimalism"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": [], "messages": [["user", "شنو الدالة التكرارية"], ["assistant", "الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر."]]}
+{"mem": [], "messages": [["user", "what is git"], ["assistant", "Git tracks code changes and helps teams collaborate; GitHub hosts git repositories."]]}
+{"mem": [], "messages": [["user", "مساء النور"], ["assistant", "مساء النور! انا نور، شنو اساعدك؟"]]}
+{"mem": [], "messages": [["user", "شنو القائمة بالبرمجة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "what is a grid in design"], ["assistant", "A design grid divides the page into columns and spaces to align elements consistently."]]}
+{"mem": [], "messages": [["user", "شنو front end و back end"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "what is recursion"], ["assistant", "An algorithm is ordered steps to solve a problem; recursion is when a function calls itself."]]}
+{"mem": ["الاسم: باسم"], "messages": [["user", "تتذكر اسمي"], ["assistant", "انت باسم."]]}
+{"mem": [], "messages": [["user", "ما هو أطول نهر في العالم"], ["assistant", "أطول نهر في العالم هو النيل."]]}
+{"mem": [], "messages": [["user", "شنو الطبقات"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": [], "messages": [["user", "شنو layers"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": [], "messages": [["user", "شنو موازنة اللون الابيض"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": [], "messages": [["user", "شنو الالوان الاساسية"], ["assistant", "الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية."]]}
+{"mem": [], "messages": [["user", "شنو موازنة اللون الابيض"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": [], "messages": [["user", "شنو الاضاءة الناعمة"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو soft light"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "remember my name is رضا"], ["assistant", "<tool>remember name=رضا</tool>"], ["tool", "تم حفظ الاسم: رضا"], ["assistant", "تمام، اسمك رضا، راح اتذكره."]]}
+{"mem": [], "messages": [["user", "what is object oriented programming"], ["assistant", "OOP organizes code into classes and objects that hold data and methods together."]]}
+{"mem": [], "messages": [["user", "شنو متغير نصي"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": [], "messages": [["user", "شنو front end و back end"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "شنو OOP"], ["assistant", "OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال."]]}
+{"mem": [], "messages": [["user", "are you hermes"], ["assistant", "No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory."]]}
+{"mem": [], "messages": [["user", "شنو عاصمة العراق"], ["assistant", "بغداد عاصمة العراق وتقع على نهر دجلة."]]}
+{"mem": [], "messages": [["user", "شنو واجهة برمجة التطبيقات"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "my name is ملاك"], ["assistant", "<tool>remember name=ملاك</tool>"], ["tool", "تم حفظ الاسم: ملاك"], ["assistant", "تذكرت اسمك ملاك."]]}
+{"mem": [], "messages": [["user", "شنو موازنة اللون الابيض"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": [], "messages": [["user", "شنو class"], ["assistant", "OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال."]]}
+{"mem": [], "messages": [["user", "شلون اتعلم برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "شنو int و float"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": ["يحب: السباحة"], "messages": [["user", "شنو اني احب"], ["assistant", "انت تحب السباحة."]]}
+{"mem": ["الاسم: حسن"], "messages": [["user", "ما اسمي"], ["assistant", "انت حسن."]]}
+{"mem": [], "messages": [["user", "شنو القائمة بالبرمجة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "first step in graphic design"], ["assistant", "Start by defining the goal and audience, then choose a simple layout, colors and fonts."]]}
+{"mem": [], "messages": [["user", "شنو الهوية البصرية"], ["assistant", "الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية."]]}
+{"mem": [], "messages": [["user", "شنو واجهة برمجة التطبيقات"], ["assistant", "API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر."]]}
+{"mem": [], "messages": [["user", "تكدر تحچي عراقي"], ["assistant", "اكدر! شلونك عيني، شنو تحتاج اليوم؟"]]}
+{"mem": [], "messages": [["user", "شنو الالوان الاساسية"], ["assistant", "الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية."]]}
+{"mem": [], "messages": [["user", "شلون ارتب العناصر بالصورة"], ["assistant", "التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم."]]}
+{"mem": [], "messages": [["user", "شنو front end و back end"], ["assistant", "الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات."]]}
+{"mem": [], "messages": [["user", "شلون ارتب العناصر بالصورة"], ["assistant", "التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم."]]}
+{"mem": [], "messages": [["user", "شنو الألوان الأساسية"], ["assistant", "الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية."]]}
+{"mem": [], "messages": [["user", "شنو OOP"], ["assistant", "OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال."]]}
+{"mem": ["الاسم: سيف", "يحب: السباحة"], "messages": [["user", "شنو تتذكر عني"], ["assistant", "انت سيف وتحب السباحة."]]}
+{"mem": ["الاسم: حسن", "يحب: القطط"], "messages": [["user", "شنو احب"], ["assistant", "انت تحب القطط."]]}
+{"mem": [], "messages": [["user", "شنو شبكة التصميم"], ["assistant", "شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق."]]}
+{"mem": [], "messages": [["user", "شنو الطبقات بالتصميم"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": [], "messages": [["user", "شنو صيغة RAW"], ["assistant", "RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة."]]}
+{"mem": [], "messages": [["user", "شنو aperture"], ["assistant", "فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب."]]}
+{"mem": [], "messages": [["user", "شلون اسوي شعار"], ["assistant", "الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض."]]}
+{"mem": [], "messages": [["user", "ما اسمي"], ["assistant", "ما اعرف اسمك بعد، كدر تكلي؟"]]}
+{"mem": [], "messages": [["user", "شنو JavaScript"], ["assistant", "HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل."]]}
+{"mem": [], "messages": [["user", "شنو الخوارزمية"], ["assistant", "الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر."]]}
+{"mem": [], "messages": [["user", "what is 3^3"], ["assistant", "<tool>calc 3^3</tool>"], ["tool", "27"], ["assistant", "The answer is 27."]]}
+{"mem": [], "messages": [["user", "شنو الحساسية ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "شنو الألوان المتقابلة"], ["assistant", "الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز."]]}
+{"mem": [], "messages": [["user", "شنو bug"], ["assistant", "bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه."]]}
+{"mem": [], "messages": [["user", "شنو HTML"], ["assistant", "HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل."]]}
+{"mem": [], "messages": [["user", "شنو قاعدة الاثلاث"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شنو متغير نصي"], ["assistant", "النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري."]]}
+{"mem": [], "messages": [["user", "شنو brand identity"], ["assistant", "الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية."]]}
+{"mem": [], "messages": [["user", "شنو loop"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شتحچي تسوي"], ["assistant", "عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي."]]}
+{"mem": [], "messages": [["user", "شنو contrast"], ["assistant", "التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح."]]}
+{"mem": [], "messages": [["user", "what is if statement"], ["assistant", "if makes a decision: when the condition is true it runs the code, otherwise it goes to else."]]}
+{"mem": [], "messages": [["user", "شنو الحلقة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شنو التصميم البسيط"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": [], "messages": [["user", "شنو جملة if"], ["assistant", "if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else."]]}
+{"mem": ["الاسم: عباس"], "messages": [["user", "منو انا"], ["assistant", "اسمك عباس."]]}
+{"mem": [], "messages": [["user", "شنو logo"], ["assistant", "الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض."]]}
+{"mem": [], "messages": [["user", "what is image design"], ["assistant", "Graphic design arranges elements, colors and type to communicate an idea visually."]]}
+{"mem": [], "messages": [["user", "شنو تعرف عني"], ["assistant", "ما عندي معلومات محفوظة عنك بعد."]]}
+{"mem": [], "messages": [["user", "شنو بايثون"], ["assistant", "بايثون لغة برمجة سهلة ومشهورة، تستخدم بالذكاء الاصطناعي والويب والأتمتة."]]}
+{"mem": [], "messages": [["user", "شنو الدالة"], ["assistant", "الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود."]]}
+{"mem": [], "messages": [["user", "شنو نتيجة 8/4"], ["assistant", "<tool>calc 8/4</tool>"], ["tool", "2"], ["assistant", "8/4 = 2"]]}
+{"mem": [], "messages": [["user", "شنو ملف JSON"], ["assistant", "JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج."]]}
+{"mem": [], "messages": [["user", "what is html css javascript"], ["assistant", "HTML builds the page structure, CSS styles it, and JavaScript adds interactivity."]]}
+{"mem": [], "messages": [["user", "عاشت ايدك"], ["assistant", "العفو! باي وقت تحتاجني انا موجود."]]}
+{"mem": [], "messages": [["user", "what is your name"], ["assistant", "My name is Noor. I am a from-scratch AI agent written in Python with NumPy."]]}
+{"mem": [], "messages": [["user", "شنو اسمي"], ["assistant", "لسه ما اعرف اسمك، شنو اسمك؟"]]}
+{"mem": [], "messages": [["user", "احسب 472+207"], ["assistant", "<tool>calc 472+207</tool>"], ["tool", "679"], ["assistant", "472+207 يساوي 679."]]}
+{"mem": ["الاسم: زهراء"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك زهراء."]]}
+{"mem": [], "messages": [["user", "شنو numpy"], ["assistant", "المكتبة library كود جاهز نستفيد منه، مثل numpy للحسابات وMatplotlib للرسم."]]}
+{"mem": [], "messages": [["user", "solve (7+3)*9-20"], ["assistant", "<tool>calc (7+3)*9-20</tool>"], ["tool", "70"], ["assistant", "That equals 70."]]}
+{"mem": [], "messages": [["user", "شنو debugging"], ["assistant", "تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ."]]}
+{"mem": [], "messages": [["user", "شنو القائمة"], ["assistant", "القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم."]]}
+{"mem": [], "messages": [["user", "what is a database used for"], ["assistant", "A database stores data in an organized way so we can search and update it."]]}
+{"mem": [], "messages": [["user", "شنو موازنة اللون الابيض"], ["assistant", "توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض."]]}
+{"mem": ["الاسم: Sara"], "messages": [["user", "شنو اسمي"], ["assistant", "انت Sara."]]}
+{"mem": [], "messages": [["user", "باي"], ["assistant", "مع السلامة! الله وياك."]]}
+{"mem": [], "messages": [["user", "شنو قاعدة الثلث"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شلون اتعلم برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "how many governorates in Iraq"], ["assistant", "Iraq has 18 governorates."]]}
+{"mem": [], "messages": [["user", "شنو الوقت"], ["assistant", "<tool>now time</tool>"], ["tool", "20:51"], ["assistant", "الوقت الآن 20:51."]]}
+{"mem": [], "messages": [["user", "شنو الألوان الأساسية"], ["assistant", "الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية."]]}
+{"mem": [], "messages": [["user", "شنو الطبقات بالتصميم"], ["assistant", "الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها."]]}
+{"mem": [], "messages": [["user", "شنو minimalism"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}
+{"mem": [], "messages": [["user", "are you hermes"], ["assistant", "No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory."]]}
+{"mem": [], "messages": [["user", "شنو هي الحلقة بالبرمجة"], ["assistant", "الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط."]]}
+{"mem": [], "messages": [["user", "شنو الحساسية ISO"], ["assistant", "ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب."]]}
+{"mem": [], "messages": [["user", "شلون نصلح خطأ بالكود"], ["assistant", "تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ."]]}
+{"mem": [], "messages": [["user", "what is photoshop"], ["assistant", "Photoshop is software for photo editing and graphic design with layers, color tools and retouching."]]}
+{"mem": [], "messages": [["user", "شلون ابدي برمجة"], ["assistant", "ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم."]]}
+{"mem": [], "messages": [["user", "شنو rule of thirds"], ["assistant", "قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى."]]}
+{"mem": [], "messages": [["user", "شنو class"], ["assistant", "OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال."]]}
+{"mem": [], "messages": [["user", "شنو الاضاءة القوية"], ["assistant", "الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين."]]}
+{"mem": [], "messages": [["user", "شنو bug"], ["assistant", "bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه."]]}
+{"mem": [], "messages": [["user", "احسبلي 454 زائد 187"], ["assistant", "<tool>calc 454+187</tool>"], ["tool", "641"], ["assistant", "الجواب 641."]]}
+{"mem": [], "messages": [["user", "شنو JSON"], ["assistant", "JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج."]]}
+{"mem": [], "messages": [["user", "what is a function in programming"], ["assistant", "A function is a named block of code that takes inputs and returns a result."]]}
+{"mem": ["يحب: football"], "messages": [["user", "what do I like"], ["assistant", "You like football."]]}
+{"mem": ["الاسم: عبدالله"], "messages": [["user", "شنو اسمي"], ["assistant", "طبعا، اسمك عبدالله."]]}
+{"mem": [], "messages": [["user", "شنو bug"], ["assistant", "bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه."]]}
+{"mem": [], "messages": [["user", "شنو minimalism"], ["assistant", "التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح."]]}

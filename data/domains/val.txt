@@ -1,0 +1,1855 @@
+<mem>
+</mem>
+<user>what makes a good image prompt
+<assistant>A good prompt names the subject, style, lighting, colors and camera angle.
+<end>
+<mem>
+</mem>
+<user>شنو الخوارزمية
+<assistant>الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شلون ابدي تصميم
+<assistant>أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط.
+<end>
+<mem>
+</mem>
+<user>شنو RAW
+<assistant>RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة.
+<end>
+<mem>
+</mem>
+<user>اسمي هو رضا
+<assistant><tool>remember name=رضا</tool>
+<tool>تم حفظ الاسم: رضا
+<assistant>سجلت اسمك رضا.
+<end>
+<mem>
+</mem>
+<user>شنو الحساسية ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>شنو جملة if
+<assistant>if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else.
+<end>
+<mem>
+</mem>
+<user>شنو التعلم العميق
+<assistant>التعلم العميق فرع من الذكاء الاصطناعي يستخدم الشبكات العصبية.
+<end>
+<mem>
+</mem>
+<user>شلون ارتب العناصر بالصورة
+<assistant>التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم.
+<end>
+<mem>
+</mem>
+<user>what is iso
+<assistant>ISO is camera sensitivity to light; high ISO brightens dark scenes but adds noise.
+<end>
+<mem>
+</mem>
+<user>how do you debug code
+<assistant>Debugging is finding the cause of a bug by testing the code and reading error messages.
+<end>
+<mem>
+</mem>
+<user>what is a variable in programming
+<assistant>A variable is a named box that stores a value like a number or text.
+<end>
+<mem>
+</mem>
+<user>شنو PNG و JPEG
+<assistant>PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة.
+<end>
+<mem>
+</mem>
+<user>كم يكون 128 ناقص 50
+<assistant><tool>calc 128-50</tool>
+<tool>78
+<assistant>الناتج هو 78.
+<end>
+<mem>
+</mem>
+<user>احسب 427 زائد 650
+<assistant><tool>calc 427+650</tool>
+<tool>1077
+<assistant>الجواب 1077.
+<end>
+<mem>
+</mem>
+<user>شنو white balance
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+</mem>
+<user>شنو قاعدة البيانات
+<assistant>قاعدة البيانات database مكان نخزن بيه البيانات بشكل منظم ونكدر نبحث ونعدل.
+<end>
+<mem>
+يحب: music
+</mem>
+<user>what do I like
+<assistant>You like music.
+<end>
+<mem>
+</mem>
+<user>شنو بايثون
+<assistant>بايثون لغة برمجة سهلة ومشهورة، تستخدم بالذكاء الاصطناعي والويب والأتمتة.
+<end>
+<mem>
+الاسم: سيف
+</mem>
+<user>تذكر اني احب القطط
+<assistant><tool>remember likes=القطط</tool>
+<tool>تم حفظ: يحب القطط
+<assistant>سجلت انك تحب القطط.
+<end>
+<mem>
+</mem>
+<user>شنو int و float
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+</mem>
+<user>what is json used for
+<assistant>JSON is a text format for exchanging data that is easy for humans and programs to read.
+<end>
+<mem>
+</mem>
+<user>شلون ابدي برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>solve 2*14
+<assistant><tool>calc 2*14</tool>
+<tool>28
+<assistant>The result is 28.
+<end>
+<mem>
+</mem>
+<user>شنو سرعة الغالق
+<assistant>سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة.
+<end>
+<mem>
+يحب: الشاي العراقي
+</mem>
+<user>شنو الشي اللي احبه
+<assistant>انت تحب الشاي العراقي.
+<end>
+<mem>
+</mem>
+<user>what makes a good logo
+<assistant>A logo is a simple, memorable mark; a good one stays clear even in black and white.
+<end>
+<mem>
+</mem>
+<user>what is github
+<assistant>Git tracks code changes and helps teams collaborate; GitHub hosts git repositories.
+<end>
+<mem>
+</mem>
+<user>شكرا
+<assistant>لا شكر على واجب.
+<end>
+<mem>
+</mem>
+<user>شنو الحساسية ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>شنو OOP
+<assistant>OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال.
+<end>
+<mem>
+</mem>
+<user>hello there
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 578 زائد 346
+<assistant><tool>calc 578+346</tool>
+<tool>924
+<assistant>الناتج هو 924.
+<end>
+<mem>
+</mem>
+<user>شنو تشبع اللون
+<assistant>Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة.
+<end>
+<mem>
+</mem>
+<user>عرفني عليك
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+يحب: كرة القدم
+</mem>
+<user>تذكر ان اسمي Ali
+<assistant><tool>remember name=Ali</tool>
+<tool>تم حفظ الاسم: Ali
+<assistant>تمام، اسمك Ali، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>what makes a good logo
+<assistant>A logo is a simple, memorable mark; a good one stays clear even in black and white.
+<end>
+<mem>
+الاسم: Zainab
+</mem>
+<user>احفظ اني احب التصوير
+<assistant><tool>remember likes=التصوير</tool>
+<tool>تم حفظ: يحب التصوير
+<assistant>تمام، تذكرت انك تحب التصوير.
+<end>
+<mem>
+الاسم: محمد
+</mem>
+<user>تعرفني
+<assistant>انت محمد.
+<end>
+<mem>
+</mem>
+<user>شنو logo
+<assistant>الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض.
+<end>
+<mem>
+</mem>
+<user>what is git
+<assistant>Git tracks code changes and helps teams collaborate; GitHub hosts git repositories.
+<end>
+<mem>
+</mem>
+<user>شنو rule of thirds
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 921 زائد 505
+<assistant><tool>calc 921+505</tool>
+<tool>1426
+<assistant>النتيجة: 1426.
+<end>
+<mem>
+</mem>
+<user>عاصمة مصر وين
+<assistant>عاصمة مصر هي القاهرة.
+<end>
+<mem>
+</mem>
+<user>شنو واجهة برمجة التطبيقات
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>شنو هي Function
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+الاسم: يوسف
+</mem>
+<user>تذكر اني احب reading
+<assistant><tool>remember likes=reading</tool>
+<tool>تم حفظ: يحب reading
+<assistant>تذكرت! انت تحب reading.
+<end>
+<mem>
+</mem>
+<user>why is typography important
+<assistant>Typography is choosing and arranging type; readability matters more than decoration.
+<end>
+<mem>
+</mem>
+<user>bye
+<assistant>See you!
+<end>
+<mem>
+</mem>
+<user>what is object oriented programming
+<assistant>OOP organizes code into classes and objects that hold data and methods together.
+<end>
+<mem>
+</mem>
+<user>شنو debugging
+<assistant>تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ.
+<end>
+<mem>
+</mem>
+<user>what do you know about me
+<assistant>I don't have any saved information about you yet.
+<end>
+<mem>
+</mem>
+<user>شنو الحساسية ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>منو مدربك
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+</mem>
+<user>how are you
+<assistant>Good morning! I am Noor, how can I help you today?
+<end>
+<mem>
+</mem>
+<user>57/3 = ?
+<assistant><tool>calc 57/3</tool>
+<tool>19
+<assistant>57/3 = 19
+<end>
+<mem>
+الاسم: مريم
+يحب: tea
+</mem>
+<user>شنو احب
+<assistant>تحب tea.
+<end>
+<mem>
+الاسم: Ahmed
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت Ahmed.
+<end>
+<mem>
+</mem>
+<user>شنو هو الـ API
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>شنو برنامج فوتوشوب
+<assistant>فوتوشوب برنامج لتعديل الصور وتصميم الجرافيك، بيه طبقات وأدوات ألوان وتنقيح.
+<end>
+<mem>
+</mem>
+<user>شنو التصميم
+<assistant>تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>17*7+20 = ?
+<assistant><tool>calc 17*7+20</tool>
+<tool>139
+<assistant>That equals 139.
+<end>
+<mem>
+</mem>
+<user>what do you know about me
+<assistant>I don't have any saved information about you yet.
+<end>
+<mem>
+</mem>
+<user>what is saturation
+<assistant>Saturation is color intensity; more makes colors vivid, less makes them muted.
+<end>
+<mem>
+</mem>
+<user>اكلي التاريخ
+<assistant><tool>now date</tool>
+<tool>2025-10-10
+<assistant>اليوم تاريخه 2025-10-10.
+<end>
+<mem>
+</mem>
+<user>شنو front end و back end
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>شنو الفرق بين PNG و JPEG
+<assistant>PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة.
+<end>
+<mem>
+</mem>
+<user>شنو الواجهة الامامية والخلفية
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>شنو دقة الصورة
+<assistant>الدقة resolution عدد البكسل بالعرض والارتفاع، دقة أعلى تعني تفاصيل أوضح للطباعة أو العرض.
+<end>
+<mem>
+</mem>
+<user>what is an algorithm
+<assistant>An algorithm is ordered steps to solve a problem; recursion is when a function calls itself.
+<end>
+<mem>
+</mem>
+<user>شنو الاضاءة القوية
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو hue
+<assistant>Hue هو نوع اللون مثل أحمر أو أزرق، وsaturation شدته وbrightness سطوعه.
+<end>
+<mem>
+</mem>
+<user>شنو recursion
+<assistant>الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر.
+<end>
+<mem>
+</mem>
+<user>شنو الطبقات
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+يحب: الآيس كريم
+</mem>
+<user>تتذكر شنو احب
+<assistant>تحب الآيس كريم.
+<end>
+<mem>
+</mem>
+<user>شنو البساطة بالتصميم
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+الاسم: عبدالله
+يحب: cats
+</mem>
+<user>شنو تتذكر عني
+<assistant>اعرف ان اسمك عبدالله وانك تحب cats.
+<end>
+<mem>
+</mem>
+<user>شنو الاضاءة الناعمة
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو القائمة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>شلون ابدي برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>hey
+<assistant>Hello! I am Noor, how can I help you?
+<end>
+<mem>
+</mem>
+<user>شنو فتحة العدسة
+<assistant>فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب.
+<end>
+<mem>
+الاسم: Mustafa
+يحب: العصير
+</mem>
+<user>شنو معلوماتك عني
+<assistant>اسمك Mustafa، وتحب العصير.
+<end>
+<mem>
+</mem>
+<user>شلون اكتب وصف لصورة بالذكاء الاصطناعي
+<assistant>الوصف الجيد يحدد الموضوع والأسلوب والإضاءة والألوان والزاوية، حتى تطلع الصورة أقرب للي تريده.
+<end>
+<mem>
+</mem>
+<user>what is contrast
+<assistant>Contrast is the difference between light and dark; strong contrast makes a design bolder.
+<end>
+<mem>
+</mem>
+<user>شنو grid بالتصميم
+<assistant>شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق.
+<end>
+<mem>
+</mem>
+<user>what is a dictionary
+<assistant>A dictionary stores key-value pairs, like a phone book.
+<end>
+<mem>
+</mem>
+<user>شنو القائمة بالبرمجة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>احسب 22 قسمة على 2
+<assistant><tool>calc 22/2</tool>
+<tool>11
+<assistant>النتيجة: 11.
+<end>
+<mem>
+</mem>
+<user>شنو دالة بالبرمجة
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+</mem>
+<user>what does contrast mean in design
+<assistant>Contrast is the difference between light and dark; strong contrast makes a design bolder.
+<end>
+<mem>
+</mem>
+<user>شنو تتذكر عني
+<assistant>ما عندي معلومات محفوظة عنك بعد، شنو اسمك وشنو تحب؟
+<end>
+<mem>
+</mem>
+<user>شنو الدالة
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+</mem>
+<user>شنو الالوان المتكاملة
+<assistant>الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز.
+<end>
+<mem>
+</mem>
+<user>what does shutter speed do
+<assistant>Shutter speed is how long the sensor is exposed; fast freezes motion, slow blurs it.
+<end>
+<mem>
+</mem>
+<user>شنو GitHub
+<assistant>Git أداة لحفظ تاريخ تغييرات الكود والتعاون مع الفريق، وGitHub منصة لاستضافة المشاريع.
+<end>
+<mem>
+</mem>
+<user>شنو API
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>من انت
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+</mem>
+<user>شنو dict
+<assistant>القاموس dict يخزن أزواج مفتاح وقيمة، مثل دفتر تلفونات.
+<end>
+<mem>
+الاسم: رقية
+</mem>
+<user>شسمي
+<assistant>اسمك رقية.
+<end>
+<mem>
+</mem>
+<user>شنو soft light
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو البك
+<assistant>bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه.
+<end>
+<mem>
+</mem>
+<user>شنو الهوية البصرية
+<assistant>الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية.
+<end>
+<mem>
+</mem>
+<user>شلون ابدي تصميم
+<assistant>أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط.
+<end>
+<mem>
+</mem>
+<user>what is a library in programming
+<assistant>A library is ready-made code we reuse, like numpy for math and Matplotlib for plots.
+<end>
+<mem>
+</mem>
+<user>شنو saturation
+<assistant>Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة.
+<end>
+<mem>
+</mem>
+<user>what do you know about me
+<assistant>I don't have any saved information about you yet.
+<end>
+<mem>
+</mem>
+<user>what is the longest river
+<assistant>The longest river in the world is the Nile.
+<end>
+<mem>
+</mem>
+<user>what are complementary colors
+<assistant>Complementary colors like blue and orange create strong contrast and make designs pop.
+<end>
+<mem>
+</mem>
+<user>what is hue saturation brightness
+<assistant>Hue is the color itself, saturation is its intensity, and brightness is how light it is.
+<end>
+<mem>
+</mem>
+<user>شلون نصلح خطأ بالكود
+<assistant>تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ.
+<end>
+<mem>
+</mem>
+<user>hey
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+</mem>
+<user>شنو الدالة
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+</mem>
+<user>شنو الشرط if
+<assistant>if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else.
+<end>
+<mem>
+</mem>
+<user>شنو الداتابيس
+<assistant>قاعدة البيانات database مكان نخزن بيه البيانات بشكل منظم ونكدر نبحث ونعدل.
+<end>
+<mem>
+</mem>
+<user>شلون اتعلم برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+الاسم: إسراء
+يحب: الشاي
+</mem>
+<user>do you remember what I like
+<assistant>You like الشاي.
+<end>
+<mem>
+</mem>
+<user>شنو PNG و JPEG
+<assistant>PNG يحفظ جودة عالية ويدعم الشفافية، JPEG حجمه أصغر بس يضغط الصورة.
+<end>
+<mem>
+</mem>
+<user>شنو HTML و CSS
+<assistant>HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل.
+<end>
+<mem>
+</mem>
+<user>شنو القائمة بالبرمجة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>برافو
+<assistant>شكرا! هذا لطف منك.
+<end>
+<mem>
+</mem>
+<user>شنو متغير نصي
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+</mem>
+<user>منو مدربك
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+</mem>
+<user>what is the longest river
+<assistant>The longest river in the world is the Nile.
+<end>
+<mem>
+</mem>
+<user>شنو debugging
+<assistant>تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ.
+<end>
+<mem>
+</mem>
+<user>شنو شبكة التصميم
+<assistant>شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق.
+<end>
+<mem>
+</mem>
+<user>ما هو أكبر عضو في جسم الإنسان
+<assistant>أكبر عضو في جسم الإنسان هو الجلد.
+<end>
+<mem>
+</mem>
+<user>what is a logo
+<assistant>A logo is a simple, memorable mark; a good one stays clear even in black and white.
+<end>
+<mem>
+</mem>
+<user>انت هرمس؟
+<assistant>لا، انا نور، مو هرمس ولا GPT. انا وكيل حقيقي مبني من الصفر، نموذجي صغير بس يشتغل بصدق.
+<end>
+<mem>
+</mem>
+<user>شلون اكتب وصف لصورة بالذكاء الاصطناعي
+<assistant>الوصف الجيد يحدد الموضوع والأسلوب والإضاءة والألوان والزاوية، حتى تطلع الصورة أقرب للي تريده.
+<end>
+<mem>
+</mem>
+<user>what is a bug in code
+<assistant>A bug is a mistake in code that makes a program misbehave or crash.
+<end>
+<mem>
+الاسم: محمد
+</mem>
+<user>تعرفني
+<assistant>طبعا، اسمك محمد.
+<end>
+<mem>
+الاسم: علي
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك علي.
+<end>
+<mem>
+</mem>
+<user>what is a variable
+<assistant>A variable is a named box that stores a value like a number or text.
+<end>
+<mem>
+</mem>
+<user>calculate 18+12*30
+<assistant><tool>calc 18+12*30</tool>
+<tool>378
+<assistant>The answer is 378.
+<end>
+<mem>
+</mem>
+<user>اسمي هو سيف
+<assistant><tool>remember name=سيف</tool>
+<tool>تم حفظ الاسم: سيف
+<assistant>سجلت اسمك سيف.
+<end>
+<mem>
+</mem>
+<user>why is typography important
+<assistant>Typography is choosing and arranging type; readability matters more than decoration.
+<end>
+<mem>
+</mem>
+<user>شنو متغير variable
+<assistant>المتغير اسم نخزن بيه قيمة مثل رقم أو نص، ونكدر نغيره.
+<end>
+<mem>
+</mem>
+<user>شنو تصميم الجرافيك
+<assistant>تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري.
+<end>
+<mem>
+</mem>
+<user>شنو الخطأ بالكود
+<assistant>bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه.
+<end>
+<mem>
+</mem>
+<user>شلون اسوي شعار
+<assistant>الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض.
+<end>
+<mem>
+</mem>
+<user>شنو API
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>شنو المتغير
+<assistant>المتغير اسم نخزن بيه قيمة مثل رقم أو نص، ونكدر نغيره.
+<end>
+<mem>
+</mem>
+<user>what is aperture
+<assistant>Aperture controls light and depth of field; a smaller f-number blurs the background more.
+<end>
+<mem>
+</mem>
+<user>what is a loop
+<assistant>A loop repeats code: for repeats a known number of times, while repeats until a condition is false.
+<end>
+<mem>
+</mem>
+<user>شنو الاضاءة الناعمة
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو shutter speed
+<assistant>سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة.
+<end>
+<mem>
+</mem>
+<user>شنو جملة if
+<assistant>if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else.
+<end>
+<mem>
+</mem>
+<user>شنو shutter speed
+<assistant>سرعة الغالق تحدد وقت فتح العدسة، السرعة العالية توقف الحركة والبطيئة تعمل حركة ناعمة.
+<end>
+<mem>
+</mem>
+<user>شلون ابدي تصميم
+<assistant>أول شي أحدد الهدف والجمهور، بعدين أختار تكوين بسيط وبعدها الألوان والخطوط.
+<end>
+<mem>
+</mem>
+<user>شنو التصميم البسيط
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+</mem>
+<user>what is numpy
+<assistant>A library is ready-made code we reuse, like numpy for math and Matplotlib for plots.
+<end>
+<mem>
+</mem>
+<user>عاصمة العراق شنو
+<assistant>عاصمة العراق هي بغداد.
+<end>
+<mem>
+</mem>
+<user>شنو ناتج 452+358
+<assistant><tool>calc 452+358</tool>
+<tool>810
+<assistant>452+358 يساوي 810.
+<end>
+<mem>
+</mem>
+<user>شنو ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>are you like hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>شنو rule of thirds
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>what is a loop in programming
+<assistant>A loop repeats code: for repeats a known number of times, while repeats until a condition is false.
+<end>
+<mem>
+</mem>
+<user>شنو البساطة بالتصميم
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+</mem>
+<user>شلون ارتب العناصر بالصورة
+<assistant>التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم.
+<end>
+<mem>
+</mem>
+<user>شنو aperture
+<assistant>فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب.
+<end>
+<mem>
+</mem>
+<user>مين انت
+<assistant>انا نور، وكيل ذكاء اصطناعي مبني من الصفر. عندي نموذج لغوي صغير دربته بنفسي، واكدر استخدم ادوات مثل الحاسبة والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>شنو الطبقات بالتصميم
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+</mem>
+<user>احسبلي 110 زائد 713
+<assistant><tool>calc 110+713</tool>
+<tool>823
+<assistant>الجواب 823.
+<end>
+<mem>
+</mem>
+<user>what is a layout grid
+<assistant>A design grid divides the page into columns and spaces to align elements consistently.
+<end>
+<mem>
+</mem>
+<user>what is a layout grid
+<assistant>A design grid divides the page into columns and spaces to align elements consistently.
+<end>
+<mem>
+</mem>
+<user>what is minimal design
+<assistant>Minimal design removes extra elements and uses whitespace so the message is clearer.
+<end>
+<mem>
+</mem>
+<user>شنو grid بالتصميم
+<assistant>شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق.
+<end>
+<mem>
+</mem>
+<user>شنو front end و back end
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شنو التباين بالتصميم
+<assistant>التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح.
+<end>
+<mem>
+</mem>
+<user>شنو pixels
+<assistant>الدقة resolution عدد البكسل بالعرض والارتفاع، دقة أعلى تعني تفاصيل أوضح للطباعة أو العرض.
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>تتذكر اسمي؟
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>what is a loop
+<assistant>A loop repeats code: for repeats a known number of times, while repeats until a condition is false.
+<end>
+<mem>
+</mem>
+<user>شنو string
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+</mem>
+<user>شنو saturation
+<assistant>Saturation شدة اللون، زيادتها تخلي الألوان أقوى وتقليلها تخليها باهتة.
+<end>
+<mem>
+</mem>
+<user>هل انت مثل هرمس
+<assistant>اني نور مو هرمس ولا GPT. انا وكيل مبني من الصفر، نموذجي صغير بس حقيقي.
+<end>
+<mem>
+</mem>
+<user>مشكور
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>شلون اتعلم برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>شنو هي Function
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+</mem>
+<user>عرفنا بنفسك
+<assistant>اسمي نور. انا وكيل AI مبني من الصفر بلغة بايثون ونموذج Transformer صغير دربته على نصوص محادثة.
+<end>
+<mem>
+</mem>
+<user>what is python
+<assistant>Python is an easy, popular language used for AI, web apps and automation.
+<end>
+<mem>
+</mem>
+<user>why is typography important
+<assistant>Typography is choosing and arranging type; readability matters more than decoration.
+<end>
+<mem>
+</mem>
+<user>what is a function in programming
+<assistant>A function is a named block of code that takes inputs and returns a result.
+<end>
+<mem>
+</mem>
+<user>شنو اقرب كوكب للشمس
+<assistant>أقرب كوكب للشمس هو عطارد.
+<end>
+<mem>
+</mem>
+<user>are you okay
+<assistant>I am fine, thanks! How about you?
+<end>
+<mem>
+</mem>
+<user>شنو تصميم الصور
+<assistant>تصميم الصور هو ترتيب العناصر والألوان والخطوط حتى توصل فكرة أو جمال بصري.
+<end>
+<mem>
+الاسم: نور
+يحب: الشاي
+</mem>
+<user>do you remember what I like
+<assistant>I remember you like الشاي.
+<end>
+<mem>
+</mem>
+<user>شنو rule of thirds
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شنو قاعدة الاثلاث
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شسمك
+<assistant>انا نور، وكيل ذكاء اصطناعي عراقي مبني من الصفر. نموذجي صغير بس حقيقي: يحسب، يتذكر، ويتحچى معاك.
+<end>
+<mem>
+</mem>
+<user>what date is it
+<assistant><tool>now date</tool>
+<tool>2026-01-18
+<assistant>Today's date is 2026-01-18.
+<end>
+<mem>
+</mem>
+<user>شنو git
+<assistant>Git أداة لحفظ تاريخ تغييرات الكود والتعاون مع الفريق، وGitHub منصة لاستضافة المشاريع.
+<end>
+<mem>
+الاسم: Ali
+يحب: pizza
+</mem>
+<user>شنو اسمي
+<assistant>اسمك Ali.
+<end>
+<mem>
+</mem>
+<user>شنو موازنة اللون الابيض
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+</mem>
+<user>كم درجة الحرارة
+<assistant>ما عندي اتصال بالانترنت حتى اعرف هذا الشي، بس اكدر اساعدك بالحساب والذاكرة والوقت.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>شنو dict
+<assistant>القاموس dict يخزن أزواج مفتاح وقيمة، مثل دفتر تلفونات.
+<end>
+<mem>
+</mem>
+<user>تذكر: احب التمر
+<assistant><tool>remember likes=التمر</tool>
+<tool>تم حفظ: يحب التمر
+<assistant>سجلت انك تحب التمر.
+<end>
+<mem>
+</mem>
+<user>what is numpy
+<assistant>A library is ready-made code we reuse, like numpy for math and Matplotlib for plots.
+<end>
+<mem>
+</mem>
+<user>who trained you
+<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
+<end>
+<mem>
+</mem>
+<user>شنو الألوان المتقابلة
+<assistant>الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز.
+<end>
+<mem>
+</mem>
+<user>what is a string
+<assistant>A string is text, an int is a whole number, and a float is a decimal number.
+<end>
+<mem>
+</mem>
+<user>شنو اول شي اتعلمه بالبرمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>شنو hue
+<assistant>Hue هو نوع اللون مثل أحمر أو أزرق، وsaturation شدته وbrightness سطوعه.
+<end>
+<mem>
+</mem>
+<user>شنو هي الحلقة بالبرمجة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شنو برنامج فوتوشوب
+<assistant>فوتوشوب برنامج لتعديل الصور وتصميم الجرافيك، بيه طبقات وأدوات ألوان وتنقيح.
+<end>
+<mem>
+</mem>
+<user>شنو JSON
+<assistant>JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج.
+<end>
+<mem>
+</mem>
+<user>كم التاريخ
+<assistant><tool>now date</tool>
+<tool>2025-07-09
+<assistant>تاريخ اليوم هو 2025-07-09.
+<end>
+<mem>
+</mem>
+<user>hello there
+<assistant>Hi! I am Noor, what can I do for you?
+<end>
+<mem>
+</mem>
+<user>شنو الخطوط بالتصميم
+<assistant>Typography فن اختيار وترتيب الخطوط، والوضوح أهم من الزخرفة.
+<end>
+<mem>
+</mem>
+<user>احسبلي 502+590
+<assistant><tool>calc 502+590</tool>
+<tool>1092
+<assistant>النتيجة: 1092.
+<end>
+<mem>
+</mem>
+<user>شنو contrast
+<assistant>التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح.
+<end>
+<mem>
+الاسم: Ali
+يحب: كرة القدم
+</mem>
+<user>forget what I like
+<assistant><tool>forget likes</tool>
+<tool>تم مسح: يحب
+<assistant>Okay, I forgot what you like.
+<end>
+<mem>
+</mem>
+<user>what are int and float
+<assistant>A string is text, an int is a whole number, and a float is a decimal number.
+<end>
+<mem>
+</mem>
+<user>what is image resolution
+<assistant>Resolution is the pixel width and height; more pixels mean sharper detail for print or screens.
+<end>
+<mem>
+</mem>
+<user>شنو التكوين
+<assistant>التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم.
+<end>
+<mem>
+الاسم: حسن
+يحب: السفر
+</mem>
+<user>what is my name
+<assistant>Your name is حسن.
+<end>
+<mem>
+</mem>
+<user>what is minimalism in design
+<assistant>Minimal design removes extra elements and uses whitespace so the message is clearer.
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شنو هو الـ API
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>مع السلامة
+<assistant>باي! راسلني باي وقت.
+<end>
+<mem>
+الاسم: Salma
+يحب: البيتزا
+</mem>
+<user>شنو تعرف عني
+<assistant>اعرف ان اسمك Salma وانك تحب البيتزا.
+<end>
+<mem>
+</mem>
+<user>شنو الفرق بين RAW و JPEG
+<assistant>RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة.
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>what is object oriented programming
+<assistant>OOP organizes code into classes and objects that hold data and methods together.
+<end>
+<mem>
+</mem>
+<user>what is a loop
+<assistant>A loop repeats code: for repeats a known number of times, while repeats until a condition is false.
+<end>
+<mem>
+</mem>
+<user>شنو JSON
+<assistant>JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج.
+<end>
+<mem>
+</mem>
+<user>شنو قاعدة الاثلاث
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شنو هو الـ API
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>شنو اول شي اتعلمه بالبرمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+الاسم: ملاك
+</mem>
+<user>تتذكر اسمي؟
+<assistant>انت ملاك.
+<end>
+<mem>
+</mem>
+<user>شنو minimalism
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+</mem>
+<user>شنو الدالة التكرارية
+<assistant>الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر.
+<end>
+<mem>
+</mem>
+<user>what is git
+<assistant>Git tracks code changes and helps teams collaborate; GitHub hosts git repositories.
+<end>
+<mem>
+</mem>
+<user>مساء النور
+<assistant>مساء النور! انا نور، شنو اساعدك؟
+<end>
+<mem>
+</mem>
+<user>شنو القائمة بالبرمجة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>what is a grid in design
+<assistant>A design grid divides the page into columns and spaces to align elements consistently.
+<end>
+<mem>
+</mem>
+<user>شنو front end و back end
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>what is recursion
+<assistant>An algorithm is ordered steps to solve a problem; recursion is when a function calls itself.
+<end>
+<mem>
+الاسم: باسم
+</mem>
+<user>تتذكر اسمي
+<assistant>انت باسم.
+<end>
+<mem>
+</mem>
+<user>ما هو أطول نهر في العالم
+<assistant>أطول نهر في العالم هو النيل.
+<end>
+<mem>
+</mem>
+<user>شنو الطبقات
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+</mem>
+<user>شنو layers
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+</mem>
+<user>شنو موازنة اللون الابيض
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+</mem>
+<user>شنو الالوان الاساسية
+<assistant>الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية.
+<end>
+<mem>
+</mem>
+<user>شنو موازنة اللون الابيض
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+</mem>
+<user>شنو الاضاءة الناعمة
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو soft light
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>remember my name is رضا
+<assistant><tool>remember name=رضا</tool>
+<tool>تم حفظ الاسم: رضا
+<assistant>تمام، اسمك رضا، راح اتذكره.
+<end>
+<mem>
+</mem>
+<user>what is object oriented programming
+<assistant>OOP organizes code into classes and objects that hold data and methods together.
+<end>
+<mem>
+</mem>
+<user>شنو متغير نصي
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+</mem>
+<user>شنو front end و back end
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>شنو OOP
+<assistant>OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال.
+<end>
+<mem>
+</mem>
+<user>are you hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>شنو عاصمة العراق
+<assistant>بغداد عاصمة العراق وتقع على نهر دجلة.
+<end>
+<mem>
+</mem>
+<user>شنو واجهة برمجة التطبيقات
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>my name is ملاك
+<assistant><tool>remember name=ملاك</tool>
+<tool>تم حفظ الاسم: ملاك
+<assistant>تذكرت اسمك ملاك.
+<end>
+<mem>
+</mem>
+<user>شنو موازنة اللون الابيض
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+</mem>
+<user>شنو class
+<assistant>OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال.
+<end>
+<mem>
+</mem>
+<user>شلون اتعلم برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>شنو int و float
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+يحب: السباحة
+</mem>
+<user>شنو اني احب
+<assistant>انت تحب السباحة.
+<end>
+<mem>
+الاسم: حسن
+</mem>
+<user>ما اسمي
+<assistant>انت حسن.
+<end>
+<mem>
+</mem>
+<user>شنو القائمة بالبرمجة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>first step in graphic design
+<assistant>Start by defining the goal and audience, then choose a simple layout, colors and fonts.
+<end>
+<mem>
+</mem>
+<user>شنو الهوية البصرية
+<assistant>الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية.
+<end>
+<mem>
+</mem>
+<user>شنو واجهة برمجة التطبيقات
+<assistant>API واجهة تسمح لبرنامج يتكلم مع برنامج ثاني، مثل تطبيق يطلب بيانات من سيرفر.
+<end>
+<mem>
+</mem>
+<user>تكدر تحچي عراقي
+<assistant>اكدر! شلونك عيني، شنو تحتاج اليوم؟
+<end>
+<mem>
+</mem>
+<user>شنو الالوان الاساسية
+<assistant>الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية.
+<end>
+<mem>
+</mem>
+<user>شلون ارتب العناصر بالصورة
+<assistant>التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم.
+<end>
+<mem>
+</mem>
+<user>شنو front end و back end
+<assistant>الواجهة الأمامية اللي يشوفها المستخدم، والخلفية السيرفر وقواعد البيانات.
+<end>
+<mem>
+</mem>
+<user>شلون ارتب العناصر بالصورة
+<assistant>التكوين composition هو ترتيب العناصر داخل الصورة حتى عين المشاهد تروح للهدف المهم.
+<end>
+<mem>
+</mem>
+<user>شنو الألوان الأساسية
+<assistant>الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية.
+<end>
+<mem>
+</mem>
+<user>شنو OOP
+<assistant>OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال.
+<end>
+<mem>
+الاسم: سيف
+يحب: السباحة
+</mem>
+<user>شنو تتذكر عني
+<assistant>انت سيف وتحب السباحة.
+<end>
+<mem>
+الاسم: حسن
+يحب: القطط
+</mem>
+<user>شنو احب
+<assistant>انت تحب القطط.
+<end>
+<mem>
+</mem>
+<user>شنو شبكة التصميم
+<assistant>شبكة التصميم grid تقسيم الصفحة لأعمدة ومسافات حتى ترتب العناصر بشكل متناسق.
+<end>
+<mem>
+</mem>
+<user>شنو الطبقات بالتصميم
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+</mem>
+<user>شنو صيغة RAW
+<assistant>RAW صيغة تحفظ بيانات أكثر للتعديل، احسن من JPEG إذا تريد تعدل الصورة.
+<end>
+<mem>
+</mem>
+<user>شنو aperture
+<assistant>فتحة العدسة aperture تتحكم بالضوء وعمق الميدان، رقم أصغر يعني خلفية أضبب.
+<end>
+<mem>
+</mem>
+<user>شلون اسوي شعار
+<assistant>الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض.
+<end>
+<mem>
+</mem>
+<user>ما اسمي
+<assistant>ما اعرف اسمك بعد، كدر تكلي؟
+<end>
+<mem>
+</mem>
+<user>شنو JavaScript
+<assistant>HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل.
+<end>
+<mem>
+</mem>
+<user>شنو الخوارزمية
+<assistant>الخوارزمية خطوات مرتبة لحل مشكلة، وrecursion لما الدالة تنادي نفسها لحل نسخة أصغر.
+<end>
+<mem>
+</mem>
+<user>what is 3^3
+<assistant><tool>calc 3^3</tool>
+<tool>27
+<assistant>The answer is 27.
+<end>
+<mem>
+</mem>
+<user>شنو الحساسية ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>شنو الألوان المتقابلة
+<assistant>الألوان المتكاملة مثل الأزرق والبرتقالي تعطي تباين قوي وتخلي التصميم يبرز.
+<end>
+<mem>
+</mem>
+<user>شنو bug
+<assistant>bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه.
+<end>
+<mem>
+</mem>
+<user>شنو HTML
+<assistant>HTML تبني هيكل الصفحة، CSS تصمم شكلها، JavaScript تضيف تفاعل.
+<end>
+<mem>
+</mem>
+<user>شنو قاعدة الاثلاث
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شنو متغير نصي
+<assistant>النص string سلسلة أحرف، وint رقم صحيح وfloat رقم عشري.
+<end>
+<mem>
+</mem>
+<user>شنو brand identity
+<assistant>الهوية البصرية هي الشعار والألوان والخطوط اللي تعرّف العلامة التجارية.
+<end>
+<mem>
+</mem>
+<user>شنو loop
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شتحچي تسوي
+<assistant>عندي حاسبة دقيقة وذاكرة تحفظ اسمك والشي اللي تحبه، واكلك كم الساعة وشنو التاريخ، واحچي بالعربي والانكليزي.
+<end>
+<mem>
+</mem>
+<user>شنو contrast
+<assistant>التباين contrast هو الفرق بين الفاتح والغامق، تباين عالي يخلي التصميم أقوى وأوضح.
+<end>
+<mem>
+</mem>
+<user>what is if statement
+<assistant>if makes a decision: when the condition is true it runs the code, otherwise it goes to else.
+<end>
+<mem>
+</mem>
+<user>شنو الحلقة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شنو التصميم البسيط
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+</mem>
+<user>شنو جملة if
+<assistant>if تستخدم لاتخاذ قرار: إذا الشرط صحيح ينفذ الكود، وإلا يروح للـ else.
+<end>
+<mem>
+الاسم: عباس
+</mem>
+<user>منو انا
+<assistant>اسمك عباس.
+<end>
+<mem>
+</mem>
+<user>شنو logo
+<assistant>الشعار علامة بسيطة ومميزة تعرّف شركة أو شخص، لازم يكون واضح ويشتغل بالأسود والأبيض.
+<end>
+<mem>
+</mem>
+<user>what is image design
+<assistant>Graphic design arranges elements, colors and type to communicate an idea visually.
+<end>
+<mem>
+</mem>
+<user>شنو تعرف عني
+<assistant>ما عندي معلومات محفوظة عنك بعد.
+<end>
+<mem>
+</mem>
+<user>شنو بايثون
+<assistant>بايثون لغة برمجة سهلة ومشهورة، تستخدم بالذكاء الاصطناعي والويب والأتمتة.
+<end>
+<mem>
+</mem>
+<user>شنو الدالة
+<assistant>الدالة بلوك كود له اسم يستقبل مدخلات ويرجع نتيجة، ونستفيد منها حتى ما نكرر الكود.
+<end>
+<mem>
+</mem>
+<user>شنو نتيجة 8/4
+<assistant><tool>calc 8/4</tool>
+<tool>2
+<assistant>8/4 = 2
+<end>
+<mem>
+</mem>
+<user>شنو ملف JSON
+<assistant>JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج.
+<end>
+<mem>
+</mem>
+<user>what is html css javascript
+<assistant>HTML builds the page structure, CSS styles it, and JavaScript adds interactivity.
+<end>
+<mem>
+</mem>
+<user>عاشت ايدك
+<assistant>العفو! باي وقت تحتاجني انا موجود.
+<end>
+<mem>
+</mem>
+<user>what is your name
+<assistant>My name is Noor. I am a from-scratch AI agent written in Python with NumPy.
+<end>
+<mem>
+</mem>
+<user>شنو اسمي
+<assistant>لسه ما اعرف اسمك، شنو اسمك؟
+<end>
+<mem>
+</mem>
+<user>احسب 472+207
+<assistant><tool>calc 472+207</tool>
+<tool>679
+<assistant>472+207 يساوي 679.
+<end>
+<mem>
+الاسم: زهراء
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك زهراء.
+<end>
+<mem>
+</mem>
+<user>شنو numpy
+<assistant>المكتبة library كود جاهز نستفيد منه، مثل numpy للحسابات وMatplotlib للرسم.
+<end>
+<mem>
+</mem>
+<user>solve (7+3)*9-20
+<assistant><tool>calc (7+3)*9-20</tool>
+<tool>70
+<assistant>That equals 70.
+<end>
+<mem>
+</mem>
+<user>شنو debugging
+<assistant>تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ.
+<end>
+<mem>
+</mem>
+<user>شنو القائمة
+<assistant>القائمة list مجموعة قيم مرتبة، نكدر نضيف ونحذف منها ونوصل للعنصر بالرقم.
+<end>
+<mem>
+</mem>
+<user>what is a database used for
+<assistant>A database stores data in an organized way so we can search and update it.
+<end>
+<mem>
+</mem>
+<user>شنو موازنة اللون الابيض
+<assistant>توازن اللون الأبيض يعدل ألوان الصورة حسب نوع الإضاءة حتى الأبيض يطلع أبيض.
+<end>
+<mem>
+الاسم: Sara
+</mem>
+<user>شنو اسمي
+<assistant>انت Sara.
+<end>
+<mem>
+</mem>
+<user>باي
+<assistant>مع السلامة! الله وياك.
+<end>
+<mem>
+</mem>
+<user>شنو قاعدة الثلث
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شلون اتعلم برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>how many governorates in Iraq
+<assistant>Iraq has 18 governorates.
+<end>
+<mem>
+</mem>
+<user>شنو الوقت
+<assistant><tool>now time</tool>
+<tool>20:51
+<assistant>الوقت الآن 20:51.
+<end>
+<mem>
+</mem>
+<user>شنو الألوان الأساسية
+<assistant>الألوان الأساسية هي الأحمر والأزرق والأصفر، ومن خلطها تطلع ألوان ثانية.
+<end>
+<mem>
+</mem>
+<user>شنو الطبقات بالتصميم
+<assistant>الطبقات layers مثل ورق شفاف نرتب بيه أجزاء التصميم، وكل طبقة تنعدل لحالها.
+<end>
+<mem>
+</mem>
+<user>شنو minimalism
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>
+<mem>
+</mem>
+<user>are you hermes
+<assistant>No, I am Noor, a small from-scratch model. I am not GPT or Hermes, but I am a real agent with tools and memory.
+<end>
+<mem>
+</mem>
+<user>شنو هي الحلقة بالبرمجة
+<assistant>الحلقة تكرر الكود عدة مرات، مثل for للتكرار بعدد معروف وwhile لحين تحقق شرط.
+<end>
+<mem>
+</mem>
+<user>شنو الحساسية ISO
+<assistant>ISO حساسية الكاميرا للضوء، ISO عالي يوضح الصورة بالظلام بس يزيد التحبب.
+<end>
+<mem>
+</mem>
+<user>شلون نصلح خطأ بالكود
+<assistant>تصحيح الأخطاء debugging هو البحث عن سبب الخطأ وإصلاحه بتجربة الكود وقراءة رسائل الخطأ.
+<end>
+<mem>
+</mem>
+<user>what is photoshop
+<assistant>Photoshop is software for photo editing and graphic design with layers, color tools and retouching.
+<end>
+<mem>
+</mem>
+<user>شلون ابدي برمجة
+<assistant>ابدأ ببايثون وتعلم الأساسيات، وبعدها طبق مشاريع صغيرة كل يوم.
+<end>
+<mem>
+</mem>
+<user>شنو rule of thirds
+<assistant>قاعدة الأثلاث تقسم الصورة لتسع أقسام، وتحط الهدف المهم على خطوط التقاطع حتى تكون أحلى.
+<end>
+<mem>
+</mem>
+<user>شنو class
+<assistant>OOP أسلوب ينظم الكود على شكل classes وكائنات، كل واحد بيه بيانات ودوال.
+<end>
+<mem>
+</mem>
+<user>شنو الاضاءة القوية
+<assistant>الإضاءة الناعمة توزع الظل بهدوء، مناسبة للبورتريه؛ والإضاءة القوية تعطي ظلال حادة وتباين.
+<end>
+<mem>
+</mem>
+<user>شنو bug
+<assistant>bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه.
+<end>
+<mem>
+</mem>
+<user>احسبلي 454 زائد 187
+<assistant><tool>calc 454+187</tool>
+<tool>641
+<assistant>الجواب 641.
+<end>
+<mem>
+</mem>
+<user>شنو JSON
+<assistant>JSON صيغة نصية لتبادل البيانات، سهلة للقراءة للبشر والبرامج.
+<end>
+<mem>
+</mem>
+<user>what is a function in programming
+<assistant>A function is a named block of code that takes inputs and returns a result.
+<end>
+<mem>
+يحب: football
+</mem>
+<user>what do I like
+<assistant>You like football.
+<end>
+<mem>
+الاسم: عبدالله
+</mem>
+<user>شنو اسمي
+<assistant>طبعا، اسمك عبدالله.
+<end>
+<mem>
+</mem>
+<user>شنو bug
+<assistant>bug خطأ بالكود يخلي البرنامج يشتغل غلط أو يتوقف، والحل نقراه ونصلحه.
+<end>
+<mem>
+</mem>
+<user>شنو minimalism
+<assistant>التصميم البسيط minimalism يقلل العناصر ويخلي مساحات فارغة حتى الرسالة تطلع أوضح.
+<end>

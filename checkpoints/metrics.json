@@ -1,19 +1,19 @@
 {
   "best": {
-    "step": 80,
-    "val_loss": 0.19833204520302666,
-    "ppl": 1.2193672116423695,
+    "step": 200,
+    "val_loss": 0.23574052024113873,
+    "ppl": 1.2658458061841118,
     "params": 1017856,
-    "tokens_seen": 60131,
-    "elapsed_s": 689.0,
+    "tokens_seen": 181963,
+    "elapsed_s": 508.9,
     "args": {
-      "data": "data/focus",
+      "data": "data/repair2",
       "out": "checkpoints",
-      "steps": 80,
+      "steps": 200,
       "batch": 16,
       "seq_len": 96,
-      "lr": 0.00015,
-      "warmup": 5,
+      "lr": 2.5e-05,
+      "warmup": 15,
       "min_lr_ratio": 0.1,
       "merges": 1024,
       "d_model": 128,
@@ -22,50 +22,50 @@
       "d_ff": 384,
       "max_seq": 128,
       "seed": 42,
-      "eval_every": 20,
-      "log_every": 20,
+      "eval_every": 50,
+      "log_every": 40,
       "reuse_tokenizer": true,
-      "resume": "focus-rehearsal-stage1",
+      "resume": "repair-stage2",
       "init_best": Infinity
     }
   },
   "history": [
     {
-      "step": 20,
-      "train_loss": 0.21164445575312296,
-      "val_loss": 0.22750815999558344,
-      "ppl": 1.2554676843230899,
-      "lr": 0.0001387221837479317,
-      "tokens_seen": 15057,
-      "elapsed_s": 214.7
+      "step": 50,
+      "train_loss": 0.2708814319273479,
+      "val_loss": 0.2463540395400209,
+      "ppl": 1.2793524347191392,
+      "lr": 2.3176363664620078e-05,
+      "tokens_seen": 45558,
+      "elapsed_s": 133.9
     },
     {
-      "step": 40,
-      "train_loss": 0.18107775485101013,
-      "val_loss": 0.20476100709820674,
-      "ppl": 1.2272317302397329,
-      "lr": 9.236060442796278e-05,
-      "tokens_seen": 30094,
-      "elapsed_s": 331.2
+      "step": 100,
+      "train_loss": 0.17748278581439828,
+      "val_loss": 0.23934467273808405,
+      "ppl": 1.2704163390082948,
+      "lr": 1.536823076647137e-05,
+      "tokens_seen": 91023,
+      "elapsed_s": 256.9
     },
     {
-      "step": 60,
-      "train_loss": 0.23256655167374451,
-      "val_loss": 0.2006144305040089,
-      "ppl": 1.2221534558746343,
-      "lr": 3.947388069196344e-05,
-      "tokens_seen": 45172,
-      "elapsed_s": 508.2
+      "step": 150,
+      "train_loss": 0.22982598354602174,
+      "val_loss": 0.23732269344357074,
+      "ppl": 1.267850178711193,
+      "lr": 6.461884663419514e-06,
+      "tokens_seen": 136653,
+      "elapsed_s": 407.3
     },
     {
-      "step": 80,
-      "train_loss": 0.19907640160251427,
-      "val_loss": 0.19833204520302666,
-      "ppl": 1.2193672116423695,
-      "lr": 1.5059208968327057e-05,
-      "tokens_seen": 60131,
-      "elapsed_s": 688.4
+      "step": 200,
+      "train_loss": 0.3563459186100294,
+      "val_loss": 0.23574052024113873,
+      "ppl": 1.2658458061841118,
+      "lr": 2.501622065467977e-06,
+      "tokens_seen": 181963,
+      "elapsed_s": 508.5
     }
   ],
-  "note": "Focused rehearsal stage; val_loss is on data/focus/val.jsonl (not comparable to the base-corpus val_loss). End-to-end eval: 21/21."
+  "note": "Final stage trained on data/repair2 (base + focus + programming/design domains + repeated empty-memory and tool-trigger rehearsal). val_loss is on the mixed base/focus/domain validation set (not comparable to earlier single-set val losses). End-to-end eval: 21/21."
 }
